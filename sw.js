@@ -1,4 +1,4 @@
-const CACHE = 'unstableleaks-2.0.3-lorebound';
+const CACHE = 'unstableleaks-2.0.4';
 const SHELL = [
   '/index.html',
   '/style.css',
@@ -45,11 +45,12 @@ self.addEventListener('fetch', (e) => {
       const c = await caches.open(CACHE);
       try {
         const r = await fetch(req);
-        if (!r.ok) return (await c.match(key)) || r;
-        if (req.mode !== 'navigate') await c.put(key, r.clone()).catch(() => {});
+        if (!r.ok) return (await c.match(req)) || r;
+        if (req.mode !== 'navigate' && url.pathname.endsWith('.js') && !/(javascript|ecmascript)/i.test(r.headers.get('content-type') || '')) return (await c.match(req)) || r;
+        if (req.mode !== 'navigate') await c.put(req, r.clone()).catch(() => {});
         return r;
       } catch {
-        return (await c.match(key)) || Response.error();
+        return (await c.match(req)) || (req.mode === 'navigate' ? await c.match('/index.html') : undefined) || Response.error();
       }
     })(),
   );

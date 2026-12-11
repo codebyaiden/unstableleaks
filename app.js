@@ -1,5 +1,4 @@
 import { data } from './data.js';
-import { playPage, mountPlay } from './play.js';
 import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate } from './model.js';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
@@ -1304,7 +1303,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if (l) return leakDetail(l);
     if (route === '/') return home();
     if (route === '/leaks') return archive();
-    if (route === '/play') return playPage();
+    if (route === '/play') return '<section class="lb" id="lorebound"><div class="lb-scene" aria-hidden="true"></div><div class="lb-inner" id="lb-view"><p role="status">Loading Lorebound…</p></div></section>';
     if (route === '/predictions' || route.startsWith('/predictions/'))
       return predictions(route.split('/')[2]);
     if (route === '/uploads' || route.startsWith('/uploads/')) return uploads(route.split('/')[2]);
@@ -1455,13 +1454,28 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
   }
-  let disposePlay = () => {};
+  let disposePlay = () => {}, playRenderId = 0;
+  function loadPlay() {
+    const id = ++playRenderId;
+    const root = $('#lorebound');
+    if (!root) return;
+    import('./play.js?v=2.0.4').then(({mountPlay}) => {
+      if (id !== playRenderId || route !== '/play' || !root.isConnected) return;
+      disposePlay = mountPlay(root, D);
+    }).catch(error => {
+      console.error('Lorebound startup failed', error);
+      if (id !== playRenderId || !root.isConnected) return;
+      root.querySelector('#lb-view').innerHTML = '<h1>Lorebound could not load</h1><p>The rest of UnstableLeaks is still available.</p><button class="button" type="button">Retry</button> <a class="button" href="/">Home</a>';
+      root.querySelector('button').onclick = () => location.reload();
+    });
+  }
   function render({ animate = false, focus = false } = {}) {
+    ++playRenderId;
     disposePlay();
     disposePlay = () => {};
     clearTimeout(heroTimer);
     main.innerHTML = content();
-    if (route === '/play') disposePlay = mountPlay($('#lorebound'), D);
+    if (route === '/play') loadPlay();
     main.classList.remove('page-enter');
     if (animate && !reduced.matches) {
       void main.offsetWidth;
