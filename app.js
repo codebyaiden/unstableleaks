@@ -1532,6 +1532,12 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         history.replaceState({ seq: sequence }, '', path + target.search + target.hash);
     }
     setMenu(false, false);
+    // Chromium can swallow taps during a whole-document snapshot. Only take
+    // one when an episode or character can actually move between views.
+    const detail = /^\/(wiki|episodes)\/[^/]+$/;
+    const morph = !reduced.matches && document.startViewTransition &&
+      historyMode !== 'replace' && (detail.test(prev) || detail.test(path));
+    document.documentElement.classList.toggle('back', back);
     const commit = () => {
       route = path;
       filter = s?.filter || 'All';
@@ -1541,7 +1547,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       profileTab = s?.profileTab || 'Overview';
       episodeLimit = 12;
       preview = false;
-      render({ focus: true, animate: !document.startViewTransition });
+      render({ focus: true, animate: !morph && historyMode !== "replace" });
       if (s) restore(s);
       else if (target.hash) document.getElementById(target.hash.slice(1))?.scrollIntoView();
       else window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1549,11 +1555,10 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     };
     active?.skipTransition();
     active = null;
-    if (reduced.matches || !document.startViewTransition || historyMode === 'replace') {
+    if (!morph) {
       commit();
       return;
     }
-    document.documentElement.classList.toggle('back', back);
     shared(path);
     const t = (active = document.startViewTransition(() => {
       if (t === active) {
