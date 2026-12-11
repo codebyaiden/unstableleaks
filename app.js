@@ -1,4 +1,5 @@
 import { data } from './data.js';
+import { playPage, mountPlay } from './play.js';
 import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate } from './model.js';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
@@ -109,6 +110,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   const nav = [
     ['/', 'Home'],
     ['/leaks', 'Leaks'],
+    ['/play', 'Play'],
     ['/predictions', 'Predictions'],
     ['/uploads', 'Uploads'],
     ['/wiki', 'Wiki'],
@@ -562,7 +564,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/search', 'Search', 'search', 'secondary')}</div></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section('Latest leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="warning">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${guard() ? date(first.date) : e(first.summary)}</p><span class="feature-link inline">Read leak ${icon('arrow')}</span></div></a><div>${leakList(D.leaks.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/play', 'Play Lorebound', 'play', 'secondary')}${button('/search', 'Search', 'search', 'secondary')}</div></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section('Latest leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="warning">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${guard() ? date(first.date) : e(first.summary)}</p><span class="feature-link inline">Read leak ${icon('arrow')}</span></div></a><div>${leakList(D.leaks.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -1302,6 +1304,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if (l) return leakDetail(l);
     if (route === '/') return home();
     if (route === '/leaks') return archive();
+    if (route === '/play') return playPage();
     if (route === '/predictions' || route.startsWith('/predictions/'))
       return predictions(route.split('/')[2]);
     if (route === '/uploads' || route.startsWith('/uploads/')) return uploads(route.split('/')[2]);
@@ -1406,14 +1409,14 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       path === '/' ? route === '/' : route === path || route.startsWith(path + '/');
     const attr = (path) => (current(path) ? ' aria-current="page"' : '');
     $('#desktop-nav').innerHTML = nav
-      .slice(1, 6)
+      .slice(1, 7)
       .map(([p, n]) => '<a href="' + p + '"' + attr(p) + '>' + n + '</a>')
       .join('');
     const mobile = [
       ['/', 'Home', 'home'],
       ['/leaks', 'Leaks', 'leaks'],
       ['/predictions', 'Predictions', 'poll'],
-      ['/uploads', 'Uploads', 'play'],
+      ['/play', 'Play', 'play'],
       ['/wiki', 'Wiki', 'book'],
     ];
     $('#mobile-nav').innerHTML = mobile
@@ -1441,7 +1444,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     footer.innerHTML =
       '<div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="/">unstable<span>leaks</span></a><p>An independent Unstable Universe fan site.</p></div><div class="footer-column"><strong>Explore</strong>' +
       nav
-        .slice(1, 6)
+        .slice(1, 7)
         .map(([p, n]) => '<a href="' + p + '">' + n + '</a>')
         .join('') +
       '</div><div class="footer-column"><strong>Community</strong>' +
@@ -1452,9 +1455,13 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
   }
+  let disposePlay = () => {};
   function render({ animate = false, focus = false } = {}) {
+    disposePlay();
+    disposePlay = () => {};
     clearTimeout(heroTimer);
     main.innerHTML = content();
+    if (route === '/play') disposePlay = mountPlay($('#lorebound'), D);
     main.classList.remove('page-enter');
     if (animate && !reduced.matches) {
       void main.offsetWidth;

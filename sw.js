@@ -1,10 +1,13 @@
-const CACHE = 'unstableleaks-2.0.2';
+const CACHE = 'unstableleaks-2.0.3-lorebound';
 const SHELL = [
   '/index.html',
   '/style.css',
   '/app.js',
   '/data.js',
   '/model.js',
+  '/play.js',
+  '/play-model.js',
+  '/play.css',
   '/manifest.webmanifest',
   '/assets/icon.svg',
   '/assets/valley.svg',
