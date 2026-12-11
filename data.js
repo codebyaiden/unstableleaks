@@ -1,7 +1,7 @@
 export const data = {
   "config": {
     "discordUrl": "",
-    "heroImage": "",
+    "heroImage": "/assets/hero-placeholder.svg",
     "portraitImage": ""
   },
   "creators": [
@@ -36,20 +36,20 @@ export const data = {
       "status": "Unconfirmed",
       "access": "public",
       "date": "2026-12-10",
-      "summary": "An example report about a recording in an unfamiliar structure.",
+      "summary": "A fictional recording report in an unfamiliar structure.",
       "body": "In this fictional scenario, a recording is reported near an unfamiliar structure. Its location and relevance to the next episode remain unknown.",
       "spoiler": "The structure could be connected to a future storyline in this fictional example."
     },
     {
       "id": 1048,
       "slug": "wemmbu-recording",
-      "title": "Another Wemmbu recording report",
+      "title": "A second Wemmbu recording report",
       "creator": "Wemmbu",
       "topic": "Recording",
       "status": "Unconfirmed",
       "access": "public",
       "date": "2026-12-09",
-      "summary": "A separate example discovery about another recording.",
+      "summary": "A separate fictional report, with its own investigation.",
       "body": "This example shows how separate discoveries about the same topic can have their own permanent links and evidence.",
       "spoiler": "The two recordings may be unrelated in this fictional scenario."
     },
@@ -62,7 +62,7 @@ export const data = {
       "status": "Exclusive",
       "access": "discord",
       "date": "2026-12-08",
-      "summary": "A preview of a discovery reserved for the Discord community."
+      "summary": "Extra findings reserved for the Discord community."
     },
     {
       "id": 1056,
@@ -73,7 +73,7 @@ export const data = {
       "status": "Theory",
       "access": "public",
       "date": "2026-12-07",
-      "summary": "An example of a community theory connecting a clue to an existing storyline.",
+      "summary": "A sample theory connecting a clue to the World Destroyer.",
       "body": "This sample demonstrates how a theory would connect to related encyclopedia entries. No actual evidence or current prediction is implied.",
       "spoiler": "An example of spoiler-controlled information."
     },
