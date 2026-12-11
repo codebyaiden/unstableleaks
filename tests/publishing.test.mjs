@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { data } from '../data.js';
-import { items, sprite } from '../items.js';
+import { items, sprite } from '../model.js';
 import { readFile, access } from 'node:fs/promises';
 
 test('exclusive records contain only public preview fields', () => {
@@ -46,8 +46,6 @@ test('offline shell includes local modules and fonts and all files exist', async
     'app.js',
     'model.js',
     'data.js',
-    'viewer.js',
-    'items.js',
     'assets/geist.woff2',
     'assets/pixelify-sans.woff2',
   ])
