@@ -127,29 +127,236 @@ export const data = {
       "slug": "wemmbu",
       "name": "Wemmbu",
       "kind": "Character",
-      "description": "Wemmbu is one of the four central creator-protagonists of Unstable Universe. His perspective follows his adventures, conflicts and changing alliances across the SMP.",
-      "source": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu"
+      "description": "A founder of civilizations and one of the four central perspectives. His story explores loyalty, conflict and choosing reconciliation over revenge.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu",
+      "ign": "Wemmbu",
+      "role": "Protagonist",
+      "status": "Alive",
+      "debut": "How to Destroy the Unstable SMP",
+      "affiliations": [
+        "District 13",
+        "Pirates",
+        "Wemmbu's Civilization (former)",
+        "Zam Empire (former)",
+        "Skyblock Civilization (former)",
+        "Ice Mountain Civilization (former)",
+        "Egg Civilization (former)",
+        "Capital City 2.0 (former)"
+      ],
+      "allies": [
+        "Eggchan",
+        "Jaden_MAN",
+        "Linnwyrm",
+        "The Codmaster14",
+        "MinuteTech",
+        "FlameFrags (friend and rival)",
+        "SpokeIsHere (partial alliance)"
+      ],
+      "enemies": [
+        "ClownPierce",
+        "JamatoP",
+        "PrinceZam (former)",
+        "Jaden_MAN (former)",
+        "ParrotX2 (reluctant conflict)",
+        "SpokeIsHere (former)"
+      ],
+      "knownFor": [
+        "Wemmbu's Civilization",
+        "Pirates"
+      ],
+      "sourceAge": "Indexed wiki, approximately July 2026",
+      "pronouns": "He/him"
     },
     {
       "slug": "parrot",
       "name": "Parrot",
       "kind": "Character",
-      "description": "One of the four main creator-protagonists of Unstable Universe.",
-      "source": "https://www.youtube.com/@ParrotX2"
+      "description": "A central perspective whose story follows political struggles, alliances and the consequences of becoming king. The indexed wiki describes him as exiled.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/ParrotX2",
+      "ign": "ParrotX2",
+      "role": "Protagonist",
+      "status": "Alive",
+      "debut": "This Button Destroys the World",
+      "affiliations": [
+        "Royal Army",
+        "Newtopia",
+        "District 13 (former)",
+        "End Civilization (former)",
+        "Bounty Assassin Team (former)",
+        "Warriors Council (former)",
+        "Steampunk City",
+        "Highwater City",
+        "Fort Feather",
+        "Ironclad City"
+      ],
+      "allies": [
+        "TheobaldTheBird (best friend)",
+        "Wifies (former best friend)",
+        "ReinaDrop",
+        "FlameFrags"
+      ],
+      "enemies": [
+        "Invisible Mafia",
+        "Ashswagg",
+        "Boosfer",
+        "Saparata",
+        "Arachn1d",
+        "Cindercrest",
+        "Wemmbu",
+        "The Law (destroyed)",
+        "SargeLAW",
+        "SpokeIsHere (former)"
+      ],
+      "knownFor": [
+        "Kingdom",
+        "Civil War"
+      ],
+      "sourceAge": "Indexed wiki, approximately July 2026",
+      "pronouns": "He/him",
+      "condition": "Exiled (indexed wiki)"
     },
     {
       "slug": "spoke",
       "name": "Spoke",
       "kind": "Character",
-      "description": "One of the four main creator-protagonists of Unstable Universe.",
-      "source": "https://www.youtube.com/@Spokeishere"
+      "description": "A central perspective with a history of elaborate plans and unstable alliances. He leads the NULL Hunters in the indexed wiki.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere",
+      "ign": "SpokeIsHere",
+      "role": "Protagonist · NULL Hunters leader",
+      "status": "Alive",
+      "debut": "How to Destroy the Unstable SMP",
+      "affiliations": [
+        "NULL Hunters (leader)",
+        "District 13",
+        "Bounty Assassin Team (former)"
+      ],
+      "allies": [
+        "Quackenstein123",
+        "BeckyTronVIII",
+        "Mapicc",
+        "PlanetLord",
+        "ParrotX2",
+        "Wemmbu (partial alliance)",
+        "PrinceZam"
+      ],
+      "enemies": [
+        "JamatoP (former best friend)",
+        "Ashswagg",
+        "Invisible Mafia",
+        "LettuceK",
+        "The Law",
+        "DylPickleYT",
+        "ItsAli_"
+      ],
+      "knownFor": [
+        "NULL Hunters"
+      ],
+      "sourceAge": "Indexed wiki, approximately July 2026",
+      "pronouns": "He/him"
     },
     {
       "slug": "flamefrags",
       "name": "FlameFrags",
       "kind": "Character",
-      "description": "One of the four main creator-protagonists of Unstable Universe.",
-      "source": "https://www.youtube.com/@FlameFragsMC"
+      "description": "One of the four central perspectives, known for his fighting ability and changing allegiances. His relationships with Wemmbu and former allies remain important to the series.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/FlameFrags",
+      "ign": "FlameFrags",
+      "role": "Protagonist",
+      "status": "Alive",
+      "debut": "How I Stole 10,356,000 Duped Items",
+      "affiliations": [
+        "The Law",
+        "District 13",
+        "Zam Empire (former)",
+        "Invisible Mafia (former)",
+        "Avengers (former)"
+      ],
+      "allies": [
+        "ManePear",
+        "Lomedy",
+        "Spongs",
+        "Willsion",
+        "NotSkrilley",
+        "Wemmbu (friend and rival)",
+        "ParrotX2 (partial alliance)"
+      ],
+      "enemies": [
+        "Jaden_MAN",
+        "LettuceK",
+        "Arachn1d",
+        "Flowtives",
+        "Mist Civilization",
+        "Cindercrest",
+        "Saparata",
+        "ShoeBilly_"
+      ],
+      "knownFor": [
+        "The Law",
+        "Invisible Mafia"
+      ],
+      "sourceAge": "Indexed wiki, approximately July 2026",
+      "pronouns": "He/him"
+    },
+    {
+      "slug": "jaden-man",
+      "name": "Jaden_MAN",
+      "kind": "Character",
+      "ign": "Jaden_MAN",
+      "role": "Supporting character · Former antagonist",
+      "status": "Alive",
+      "debut": "I Created Minecraft's Greatest Civilization",
+      "description": "Known as the Pirate King, Jaden leads the Pirates and uses a trident and mace. Originally opposed to Wemmbu, he later allies with him; his relationship with FlameFrags also changes across the story.",
+      "affiliations": [
+        "Pirates (leader)",
+        "District 13",
+        "Kingdom of the Caves",
+        "Avengers"
+      ],
+      "allies": [
+        "Wemmbu",
+        "The Codmaster14",
+        "Yungyx",
+        "Arcn",
+        "Linnwyrm",
+        "Spongs",
+        "FlameFrags (former best friend)",
+        "TheobaldTheBird (former)",
+        "ClownPierce (former)",
+        "LettuceK (former)",
+        "Mixiku (former)",
+        "loppezz (former)"
+      ],
+      "enemies": [
+        "Wemmbu (former)",
+        "The Law (captured him)"
+      ],
+      "knownFor": [
+        "Pirate King",
+        "Trident and mace"
+      ],
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN",
+      "sourceAge": "Indexed wiki, approximately July 2026",
+      "pronouns": "He/him",
+      "alias": "Pirate King",
+      "banHistory": {
+        "label": "Chunk-banned in debut episode",
+        "source": "https://unstable-universe-mc.fandom.com/wiki/I_Created_Minecraft's_Greatest_Civilization"
+      },
+      "appearances": [
+        {
+          "title": "I Created Minecraft's Greatest Civilization"
+        },
+        {
+          "title": "I Joined a PIRATE CIVILIZATION in Minecraft"
+        },
+        {
+          "title": "Unstable SMP: The Battle for The Great Sea",
+          "date": "2025-12-28"
+        },
+        {
+          "title": "I Became King of the Unstable SMP"
+        }
+      ]
     },
     {
       "slug": "forge",
@@ -181,36 +388,29 @@ export const data = {
       "avatar": "https://yt3.ggpht.com/HOwC6zZhVGf3ratIY9C4GHcNaRH88EfLlli5fDIp7vMF_6FFOoKrPR0OYtGohwIqdEjo4wAW=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
-          "id": "rRcSULCJcAI",
-          "title": "I Explored Beyond the Minecraft Nether",
-          "date": "2026-12-05"
-        },
-        {
-          "id": "5hG_nAYEC2g",
-          "title": "How I Saved the World's Largest Minecraft Server",
-          "date": "2026-09-20"
-        },
-        {
-          "id": "Ytm8WiQLNZA",
-          "title": "How I Destroyed an Entire Minecraft Civilization",
-          "date": "2026-08-22"
-        },
-        {
-          "id": "4v_jk0w7wR0",
           "title": "1000 Players Simulate THE PURGE in Minecraft",
-          "date": "2026-06-06"
+          "date": "2026-06-06",
+          "id": "4v_jk0w7wR0",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/1000_Players_Simulate_THE_PURGE_in_Minecraft"
         },
         {
-          "id": "_hyFGrcVv5U",
           "title": "I Went to WAR on a Hardcore Minecraft SMP",
-          "date": "2026-05-30"
+          "date": "2026-05-30",
+          "id": "_hyFGrcVv5U",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Went_to_WAR_on_a_Hardcore_Minecraft_SMP"
         },
         {
-          "id": "_6ucSC1-7ZI",
-          "title": "1000 Players Simulate UNDERGROUND Civilization in Minecraft",
-          "date": "2026-05-21"
+          "title": "Unstable SMP: The LAW",
+          "date": "2026-02-14",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_The_LAW"
+        },
+        {
+          "title": "Unstable SMP: The Battle for The Great Sea",
+          "date": "2025-12-28",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_The_Battle_for_The_Great_Sea"
         }
-      ]
+      ],
+      "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu%2FVideos"
     },
     "parrot": {
       "name": "Parrot",
@@ -221,36 +421,21 @@ export const data = {
       "avatar": "https://yt3.ggpht.com/j6uMPL4f7ORDgO-JUxQt2KDblU3n_ouNB5VP4pHh5dRh--5vCtkORlBmWbzKyk61YI-SMkXj=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
-          "id": "-YEo4K3UcRk",
-          "title": "50,000 Player Minecraft War: Nether VS Overworld",
-          "date": "2026-11-28"
+          "title": "Unstable SMP: Civil War FINALE",
+          "date": "2026-06-03",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_Civil_War_FINALE"
         },
         {
-          "id": "bHxLy6Qza3M",
-          "title": "10,000 Player Minecraft War: Nether VS Overworld",
-          "date": "2026-11-01"
+          "title": "Unstable SMP: Civil War",
+          "date": "2026-05-16",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_Civil_War"
         },
         {
-          "id": "9-j9GWjyWpY",
-          "title": "1000 Players Simulate End Prison in Minecraft",
-          "date": "2026-10-15"
-        },
-        {
-          "id": "BWmWZTDxFrk",
-          "title": "Escaping the Minecraft Underworld",
-          "date": "2026-09-22"
-        },
-        {
-          "id": "we2dBzQxtgQ",
-          "title": "1000 Players Simulate Mining Prison in Minecraft",
-          "date": "2026-09-05"
-        },
-        {
-          "id": "1EgS0othQe4",
-          "title": "I Built Minecraft's Most Advanced Civilization",
-          "date": "2026-08-12"
+          "title": "This Button Destroys the World",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/This_Button_Destroys_the_World"
         }
-      ]
+      ],
+      "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/ParrotX2%2FVideos"
     },
     "spoke": {
       "name": "Spoke",
@@ -261,36 +446,23 @@ export const data = {
       "avatar": "https://yt3.ggpht.com/Xls_oFpSqL_YCMu6tgcewrKN008u2FFLJ1eBdH5hv9W9jlRzpTquMlXa-wJWbP7In7vBNIpC8k0=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
-          "id": "FZcTjE_PdBU",
-          "title": "10,000 Minecraft Player War: END vs NETHER",
-          "date": "2026-12-11"
+          "title": "Unstable SMP: Purgatory",
+          "date": "2026-06-23",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_Purgatory"
         },
         {
-          "id": "qvR50Jh7OmU",
-          "title": "10,000 Players Simulate WORLD WAR in Minecraft",
-          "date": "2026-11-23"
+          "title": "How I Stole 10,356,000 Duped Items",
+          "date": "2024-05-13",
+          "id": "E5jfdzB6RnY",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10%2C356%2C000_Duped_Items"
         },
         {
-          "id": "y5IdSoHdkgg",
-          "title": "10,000 Players Simulate COLD WAR in Minecraft",
-          "date": "2026-10-23"
-        },
-        {
-          "id": "IOS7FKtiyxE",
-          "title": "I Created Minecraft's Greatest Empire",
-          "date": "2026-09-20"
-        },
-        {
-          "id": "lA1ohDqw8XA",
-          "title": "Exploring Minecraft's Forgotten Dimension",
-          "date": "2026-09-07"
-        },
-        {
-          "id": "V9HzAdwgf-I",
-          "title": "I Created Minecraft's Greatest Military",
-          "date": "2026-08-13"
+          "title": "How to Destroy the Unstable SMP",
+          "date": "2024-04-21",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
         }
-      ]
+      ],
+      "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere%2FVideos"
     },
     "flamefrags": {
       "name": "FlameFrags",
@@ -301,37 +473,27 @@ export const data = {
       "avatar": "https://yt3.ggpht.com/18z7udGc2e2xtDRvTh853r7Tm_R8iUdKiIAIFXPQEEzYhjbTdPOYqWdj5XcZS7kS9GKvAPZUXw=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
-          "id": "XbNyc7Azh7A",
-          "title": "Protecting the Tomb of the Minecraft Mafia",
-          "date": "2026-12-07"
+          "title": "I Became the Strongest on the Unstable SMP",
+          "date": "2026-06-09",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Became_the_Strongest_on_the_Unstable_SMP"
         },
         {
-          "id": "ZT-k42SC7L0",
-          "title": "10,000 VS 10,000 Player Minecraft War",
-          "date": "2026-10-31"
-        },
-        {
-          "id": "8t8YBu7bdT0",
-          "title": "Escaping Terminus: The Deadliest Minecraft Prison",
-          "date": "2026-10-06"
-        },
-        {
-          "id": "h68WUZ8b0O0",
-          "title": "Searching for a Vault that Doesn't Exist",
-          "date": "2026-09-11"
-        },
-        {
-          "id": "BkYekSPynVo",
-          "title": "I Exposed Minecraft's \"Strongest\" Player",
-          "date": "2026-08-14"
-        },
-        {
-          "id": "BCiRLHaeHkI",
-          "title": "Minecraft's Best Players Simulate PVP Tournament",
-          "date": "2026-07-21"
+          "title": "Unstable SMP: The Great Farm War",
+          "date": "2025-08-12",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_The_Great_Farm_War"
         }
-      ]
+      ],
+      "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/FlameFrags%2FVideos"
+    },
+    "jaden-man": {
+      "name": "Jaden_MAN",
+      "color": "#e9bf91",
+      "mid": "#82583b",
+      "deep": "#2b211c",
+      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lEiXzIge1uOn3zJqbPfIAFw9LLkAIOD4I13aWtaqWj8w=s800-c-k-c0x00ffffff-no-rj",
+      "videos": []
     }
   },
-  "uploadsChecked": "2026-12-11"
+  "uploadsChecked": null,
+  "wikiSource": "https://unstable-universe-mc.fandom.com/wiki/Unstable_Universe_Wiki"
 };
