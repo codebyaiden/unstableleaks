@@ -4944,18 +4944,29 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "olL0XFoPRZk"
+        "olL0XFoPRZk",
+        "proton-arc",
+        "proton",
+        "map-morse-code",
+        "honey-block-stasis"
       ],
       "imported": [
-        "olL0XFoPRZk: index metadata only"
+        "olL0XFoPRZk: index metadata only",
+        "Contributor Batch 2: 6 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
       "artwork": [],
-      "conflicts": []
+      "conflicts": [],
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=olL0XFoPRZk",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
+      }
     },
     {
       "title": "Escaping Terminus: The Deadliest Minecraft Prison",
@@ -6442,18 +6453,28 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "76GgWa0Lb-E"
+        "76GgWa0Lb-E",
+        "proton-arc",
+        "proton",
+        "proton-pearl-launcher"
       ],
       "imported": [
-        "76GgWa0Lb-E: index metadata only"
+        "76GgWa0Lb-E: index metadata only",
+        "Contributor Batch 2: 6 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
       "artwork": [],
-      "conflicts": []
+      "conflicts": [],
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=umgRNJBOn7w",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
+      }
     },
     {
       "title": "How I HUNTED a Hardcore Minecraft SMP",
@@ -7151,7 +7172,11 @@
         "therealsquiddo",
         "roshambogames",
         "jepexx",
-        "planetlord"
+        "planetlord",
+        "empire-arc",
+        "invisible-mafia-arc",
+        "farm-coordinate-book",
+        "spoke-end-base"
       ],
       "imported": [
         "KyLqZkfv3BU: index and synopsis",
@@ -7161,10 +7186,12 @@
         "therealsquiddo / The list of farms",
         "roshambogames / The flower farm",
         "jepexx / Return to the trading hall",
-        "planetlord / Return of the stockpiles"
+        "planetlord / Return of the stockpiles",
+        "Contributor Batch 2: 8 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -7182,6 +7209,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=KyLqZkfv3BU",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {
@@ -7541,13 +7573,19 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "6dtNsa-MGs8"
+        "6dtNsa-MGs8",
+        "empire-arc",
+        "zam-prison-network",
+        "chunk-ban",
+        "memory-ban"
       ],
       "imported": [
-        "6dtNsa-MGs8: index metadata only"
+        "6dtNsa-MGs8: index metadata only",
+        "Contributor Batch 2: 6 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -7566,6 +7604,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {
@@ -7630,13 +7673,17 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "wbTIN42an0o"
+        "wbTIN42an0o",
+        "empire-arc",
+        "wemmbu-civilization"
       ],
       "imported": [
-        "wbTIN42an0o: index metadata only"
+        "wbTIN42an0o: index metadata only",
+        "Contributor Batch 2: 6 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -7654,6 +7701,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=wbTIN42an0o",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {
@@ -8553,13 +8605,17 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "VSI12NnAnAY"
+        "VSI12NnAnAY",
+        "empire-arc",
+        "proton-arc"
       ],
       "imported": [
-        "VSI12NnAnAY: index metadata only"
+        "VSI12NnAnAY: index metadata only",
+        "Contributor Batch 2: 5 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -8578,6 +8634,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=VSI12NnAnAY",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {
@@ -9708,13 +9769,17 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "J0Jj6A72OoE"
+        "J0Jj6A72OoE",
+        "empire-arc",
+        "chunk-ban"
       ],
       "imported": [
-        "J0Jj6A72OoE: index and synopsis"
+        "J0Jj6A72OoE: index and synopsis",
+        "Contributor Batch 2: 7 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -9731,6 +9796,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=J0Jj6A72OoE",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {
@@ -10170,13 +10240,17 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "o8ocybrrdfw"
+        "o8ocybrrdfw",
+        "empire-arc",
+        "chunk-ban"
       ],
       "imported": [
-        "o8ocybrrdfw: index metadata only"
+        "o8ocybrrdfw: index metadata only",
+        "Contributor Batch 2: 5 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -10195,6 +10269,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=o8ocybrrdfw",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {
@@ -10209,18 +10288,29 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "ybh0HAC88MA"
+        "ybh0HAC88MA",
+        "proton-arc",
+        "treasure-hunters",
+        "quest-pantheons",
+        "proton"
       ],
       "imported": [
-        "ybh0HAC88MA: index metadata only"
+        "ybh0HAC88MA: index metadata only",
+        "Contributor Batch 2: 8 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
       "artwork": [],
-      "conflicts": []
+      "conflicts": [],
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=ybh0HAC88MA",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
+      }
     },
     {
       "title": "ItsAli",
@@ -19801,18 +19891,28 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "3N712OoF_FY"
+        "3N712OoF_FY",
+        "empire-arc",
+        "proton-arc",
+        "wemmbu-civilization"
       ],
       "imported": [
-        "3N712OoF_FY: index metadata only"
+        "3N712OoF_FY: index metadata only",
+        "Contributor Batch 2: 6 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
       "artwork": [],
-      "conflicts": []
+      "conflicts": [],
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=3N712OoF_FY",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
+      }
     },
     {
       "title": "Unstable SMP wiki",
@@ -20471,13 +20571,19 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "_qc8ZF2KyeQ"
+        "_qc8ZF2KyeQ",
+        "empire-arc",
+        "treasure-hunters",
+        "spoke-end-base",
+        "orbital-strike-cannon"
       ],
       "imported": [
-        "_qc8ZF2KyeQ: index metadata only"
+        "_qc8ZF2KyeQ: index metadata only",
+        "Contributor Batch 2: 6 episode chapters"
       ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "review article, sources, media and linked pages",
+        "Verify report facts, metadata and visual identities"
       ],
       "links": [],
       "limitations": [],
@@ -20494,6 +20600,11 @@
           "scene verification",
           "full article review"
         ]
+      },
+      "transcriptEvidence": {
+        "url": "https://www.youtube.com/watch?v=_qc8ZF2KyeQ",
+        "kind": "contributor-transcript-report",
+        "receivedAt": "2026-12-12"
       }
     },
     {

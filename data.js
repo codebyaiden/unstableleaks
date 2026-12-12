@@ -229,7 +229,15 @@ export const data = {
         "soYelcGVPac",
         "s4Qm81fKfyk",
         "J0Jj6A72OoE",
-        "KyLqZkfv3BU"
+        "KyLqZkfv3BU",
+        "o8ocybrrdfw",
+        "wbTIN42an0o",
+        "VSI12NnAnAY",
+        "_qc8ZF2KyeQ",
+        "ybh0HAC88MA",
+        "3N712OoF_FY",
+        "76GgWa0Lb-E",
+        "olL0XFoPRZk"
       ],
       "condition": "Searching for the Forge",
       "equipment": [
@@ -268,7 +276,14 @@ export const data = {
         "realreeon",
         "sharkilz",
         "only-a-squid",
-        "spoke-prison-vault"
+        "spoke-prison-vault",
+        "princezam",
+        "eggchan",
+        "wemmbu-civilization",
+        "treasure-hunters",
+        "clownpierce",
+        "kenadian",
+        "proton"
       ],
       "skinReference": "https://namemc.com/profile/Wemmbu.1",
       "roster": {
@@ -343,6 +358,94 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1036s",
           "timestampStart": 1036,
           "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-6-wemmbu-0",
+          "title": "Alliance with Zam",
+          "summary": "Joins Zam's hunt for Spoke and captures associates.",
+          "season": "Season 1",
+          "episodeId": "o8ocybrrdfw",
+          "source": "https://www.youtube.com/watch?v=o8ocybrrdfw&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "princezam",
+            "spoke"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-8-wemmbu-0",
+          "title": "The colony",
+          "summary": "Builds and defends a town with Eggchan until Zam destroys it.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "eggchan",
+            "princezam",
+            "wemmbu-civilization"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-10-wemmbu-255",
+          "title": "Mercenary and rebel",
+          "summary": "Takes demolition contracts, raids the Treasure Hunters and declares war on Zam.",
+          "season": "Season 1",
+          "episodeId": "_qc8ZF2KyeQ",
+          "source": "https://www.youtube.com/watch?v=_qc8ZF2KyeQ&t=255s",
+          "timestampStart": 255,
+          "relatedIds": [
+            "eggchan",
+            "princezam",
+            "treasure-hunters"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-13-wemmbu-10873",
+          "title": "Victory and capture",
+          "summary": "Frees Eggchan, destroys Zam's city and is abducted.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=10873s",
+          "timestampStart": 10873,
+          "relatedIds": [
+            "eggchan",
+            "princezam",
+            "clownpierce"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-14-wemmbu-10680",
+          "title": "Proton escape",
+          "summary": "Escapes with Kenadian's assistance while Eggchan stays behind.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=10680s",
+          "timestampStart": 10680,
+          "relatedIds": [
+            "kenadian",
+            "eggchan",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-wemmbu-9826",
+          "title": "Outside assistance",
+          "summary": "Provides contraband to support the escape.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=9826s",
+          "timestampStart": 9826,
+          "relatedIds": [
+            "parrot",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
@@ -403,7 +506,14 @@ export const data = {
         "-YEo4K3UcRk",
         "soYelcGVPac",
         "s4Qm81fKfyk",
-        "J0Jj6A72OoE"
+        "J0Jj6A72OoE",
+        "o8ocybrrdfw",
+        "6dtNsa-MGs8",
+        "wbTIN42an0o",
+        "VSI12NnAnAY",
+        "_qc8ZF2KyeQ",
+        "ybh0HAC88MA",
+        "olL0XFoPRZk"
       ],
       "relatedIds": [
         "theobaldthebird",
@@ -415,7 +525,15 @@ export const data = {
         "wonders",
         "orbital-strike-cannon",
         "wemmbu",
-        "roshambogames"
+        "roshambogames",
+        "wifies",
+        "spoke",
+        "rekrap2",
+        "kenadian",
+        "clownpierce",
+        "leow0ok",
+        "branzycraft",
+        "proton"
       ],
       "skinReference": "https://namemc.com/profile/ParrotX2.1",
       "roster": {
@@ -465,6 +583,79 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=2s",
           "timestampStart": 2,
           "evidenceType": "disputed-reupload-report"
+        },
+        {
+          "researchKey": "batch02-5-parrot-9116",
+          "title": "Wifies's sacrifice",
+          "summary": "Parrot survives Spoke's quest when Wifies accepts imprisonment; resolves to rescue him.",
+          "season": "Season 1",
+          "episodeId": "J0Jj6A72OoE",
+          "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE&t=9116s",
+          "timestampStart": 9116,
+          "relatedIds": [
+            "wifies",
+            "spoke"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-7-parrot-8820",
+          "title": "Rescuing Wifies",
+          "summary": "Leads the final prison assault and frees Wifies.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=8820s",
+          "timestampStart": 8820,
+          "relatedIds": [
+            "wifies",
+            "rekrap2",
+            "kenadian"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-9-parrot-2",
+          "title": "Clown's hunt",
+          "summary": "Survives the hunt with assistance from Leo's team and chooses to spare Branzy.",
+          "season": "Season 1",
+          "episodeId": "VSI12NnAnAY",
+          "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=2s",
+          "timestampStart": 2,
+          "relatedIds": [
+            "clownpierce",
+            "leow0ok",
+            "branzycraft"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-12-parrot-0",
+          "title": "Search for missing friends",
+          "summary": "Completes Clown's quest with Wifies and enters Proton knowingly.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wifies",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-parrot-1",
+          "title": "Proton breakout",
+          "summary": "Coordinates communication and the escape and helps recover Kenadian.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=1s",
+          "timestampStart": 1,
+          "relatedIds": [
+            "wifies",
+            "kenadian",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
@@ -517,7 +708,10 @@ export const data = {
         "E5jfdzB6RnY",
         "J0Jj6A72OoE",
         "KyLqZkfv3BU",
-        "FZcTjE_PdBU"
+        "FZcTjE_PdBU",
+        "o8ocybrrdfw",
+        "6dtNsa-MGs8",
+        "_qc8ZF2KyeQ"
       ],
       "equipment": [
         {
@@ -581,7 +775,11 @@ export const data = {
         "grim-nether-titan",
         "clownpierce",
         "newtopia",
-        "nether-defense-machine"
+        "nether-defense-machine",
+        "parrot",
+        "wifies",
+        "ashswagg",
+        "farm-coordinate-book"
       ],
       "skinReference": "https://namemc.com/profile/SpokeIsHere.1",
       "roster": {
@@ -689,6 +887,48 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s",
           "timestampStart": 12052,
           "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-5-spoke-9116",
+          "title": "The secret is a trap",
+          "summary": "Forces the friends to choose and enters the ban when cornered.",
+          "season": "Season 1",
+          "episodeId": "J0Jj6A72OoE",
+          "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE&t=9116s",
+          "timestampStart": 9116,
+          "relatedIds": [
+            "parrot",
+            "wifies"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-7-spoke-8820",
+          "title": "Escape",
+          "summary": "Escapes during the operation to rescue Wifies.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=8820s",
+          "timestampStart": 8820,
+          "relatedIds": [
+            "parrot"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-11-spoke-690",
+          "title": "Farm campaign",
+          "summary": "Takes Squiddo's coordinate book and is framed by Ash.",
+          "season": "Season 1",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=690s",
+          "timestampStart": 690,
+          "relatedIds": [
+            "mapicc",
+            "ashswagg",
+            "farm-coordinate-book"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
@@ -755,7 +995,9 @@ export const data = {
       "appearanceIds": [
         "XbNyc7Azh7A",
         "E5jfdzB6RnY",
-        "J0Jj6A72OoE"
+        "J0Jj6A72OoE",
+        "wbTIN42an0o",
+        "3N712OoF_FY"
       ],
       "skinReference": "https://namemc.com/skin/e8e39aeae7221b72",
       "roster": {
@@ -799,12 +1041,28 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=1155s",
           "timestampStart": 1155,
           "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-8-flamefrags-0",
+          "title": "Attacks the colony",
+          "summary": "Attacks its founders and later pursues Wemmbu.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "eggchan"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "relatedIds": [
         "zam-empire",
         "spoke",
-        "mapicc"
+        "mapicc",
+        "wemmbu",
+        "eggchan"
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
@@ -899,7 +1157,9 @@ export const data = {
         "nitenly",
         "jaden-mace",
         "pirates",
-        "law"
+        "law",
+        "spongs",
+        "quest-pantheons"
       ],
       "history": [
         {
@@ -970,6 +1230,20 @@ export const data = {
             "null"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2.2B"
+        },
+        {
+          "researchKey": "batch02-12-jaden-man-0",
+          "title": "Quest game master",
+          "summary": "Oversees the pantheons with Spongs.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "spongs",
+            "quest-pantheons"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "equipment": [
@@ -1020,7 +1294,8 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/0/0b/Jadenman.png/revision/latest/scale-to-width-down/139?cb=20251207181202",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "eggchan",
@@ -1117,7 +1392,11 @@ export const data = {
         "crucible",
         "pirates",
         "law",
-        "underworld-arc"
+        "underworld-arc",
+        "wemmbu",
+        "wemmbu-civilization",
+        "princezam",
+        "proton"
       ],
       "history": [
         {
@@ -1185,6 +1464,74 @@ export const data = {
             "underworld"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_2.2B"
+        },
+        {
+          "researchKey": "batch02-8-eggchan-0",
+          "title": "Founding partner",
+          "summary": "Helps build and defend Wemmbu's town.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "wemmbu-civilization"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-10-eggchan-255",
+          "title": "Mercenary partner",
+          "summary": "Assists Wemmbu with demolition contracts.",
+          "season": "Season 1",
+          "episodeId": "_qc8ZF2KyeQ",
+          "source": "https://www.youtube.com/watch?v=_qc8ZF2KyeQ&t=255s",
+          "timestampStart": 255,
+          "relatedIds": [
+            "wemmbu"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-13-eggchan-8290",
+          "title": "Imprisonment and rescue",
+          "summary": "Imprisoned after the counterattack and freed by Wemmbu.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=8290s",
+          "timestampStart": 8290,
+          "relatedIds": [
+            "wemmbu",
+            "princezam"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-14-eggchan-10680",
+          "title": "Stays behind",
+          "summary": "Holds off guards during Wemmbu's escape; no death inferred.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=10680s",
+          "timestampStart": 10680,
+          "relatedIds": [
+            "wemmbu",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-eggchan-9461",
+          "title": "Missing from solitary",
+          "summary": "Absence is reported; death is not established.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=9461s",
+          "timestampStart": 9461,
+          "relatedIds": [
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "equipment": [
@@ -1227,7 +1574,8 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/5/5d/Eggchan.png/revision/latest/scale-to-width-down/139?cb=20251207180604",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "wifies",
@@ -1316,7 +1664,56 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/8/88/Wifies.png/revision/latest/scale-to-width-down/139?cb=20251207223300",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-5-wifies-9116",
+          "title": "Chunk-ban sacrifice",
+          "summary": "Accepts a chunk ban for Parrot, not a death.",
+          "season": "Season 1",
+          "episodeId": "J0Jj6A72OoE",
+          "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE&t=9116s",
+          "timestampStart": 9116,
+          "relatedIds": [
+            "parrot",
+            "spoke"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-7-wifies-8820",
+          "title": "Rescued",
+          "summary": "Freed from Zam's prison.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=8820s",
+          "timestampStart": 8820,
+          "relatedIds": [
+            "parrot"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-12-wifies-13440",
+          "title": "Accepts the trap",
+          "summary": "Enters Proton with Parrot to find missing friends.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=13440s",
+          "timestampStart": 13440,
+          "relatedIds": [
+            "parrot",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "parrot",
+        "spoke",
+        "proton"
+      ]
     },
     {
       "slug": "lettucek",
@@ -1498,7 +1895,28 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/9/99/Ashswagg.png/revision/latest/scale-to-width-down/139?cb=20251207235331",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-11-ashswagg-11240",
+          "title": "Betrayal",
+          "summary": "Uses copied coordinates to frame Spoke and Mapicc.",
+          "season": "Season 1",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=11240s",
+          "timestampStart": 11240,
+          "relatedIds": [
+            "spoke",
+            "mapicc"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "spoke",
+        "mapicc"
+      ]
     },
     {
       "slug": "clownpierce",
@@ -1590,7 +2008,11 @@ export const data = {
         "spoke",
         "ten",
         "grim-nether-titan",
-        "vortex"
+        "vortex",
+        "parrot",
+        "princezam",
+        "wemmbu",
+        "proton"
       ],
       "history": [
         {
@@ -1607,6 +2029,35 @@ export const data = {
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12862s",
           "timestampStart": 12862,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-9-clownpierce-2",
+          "title": "Assassination contract",
+          "summary": "Hunts Parrot for Zam; final confrontation does not establish death.",
+          "season": "Season 1",
+          "episodeId": "VSI12NnAnAY",
+          "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=2s",
+          "timestampStart": 2,
+          "relatedIds": [
+            "parrot",
+            "princezam"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-13-clownpierce-10873",
+          "title": "Captures rivals",
+          "summary": "Abducts Zam and Wemmbu after their duel.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=10873s",
+          "timestampStart": 10873,
+          "relatedIds": [
+            "princezam",
+            "wemmbu",
+            "proton"
+          ],
           "evidenceType": "contributor-transcript-report"
         }
       ],
@@ -1698,7 +2149,73 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/3/3f/PrinceZam.png/revision/latest/scale-to-width-down/139?cb=20251207181637",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-6-princezam-0",
+          "title": "The pursuit",
+          "summary": "Recruits Wemmbu and helps imprison Spoke's associates.",
+          "season": "Season 1",
+          "episodeId": "o8ocybrrdfw",
+          "source": "https://www.youtube.com/watch?v=o8ocybrrdfw&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "zam-prison-network"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-8-princezam-10965",
+          "title": "Betrayal",
+          "summary": "Reveals the colony was a distraction and destroys it.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=10965s",
+          "timestampStart": 10965,
+          "relatedIds": [
+            "wemmbu",
+            "wemmbu-civilization"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-13-princezam-10873",
+          "title": "Fall of the Empire",
+          "summary": "Loses his city and is abducted by Clown with Wemmbu.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=10873s",
+          "timestampStart": 10873,
+          "relatedIds": [
+            "wemmbu",
+            "clownpierce"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-14-princezam-0",
+          "title": "Proton captive",
+          "summary": "Breaks his truce with Wemmbu and remains a prisoner.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "zam-prison-network",
+        "wemmbu-civilization",
+        "clownpierce",
+        "proton"
+      ]
     },
     {
       "slug": "forge",
@@ -3745,7 +4262,8 @@ export const data = {
         "eggchan",
         "flamefrags",
         "tyrad",
-        "leow0ok"
+        "leow0ok",
+        "proton"
       ],
       "history": [
         {
@@ -3825,9 +4343,25 @@ export const data = {
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "researchKey": "batch02-13-empire-arc-10873",
+          "title": "Empire falls",
+          "summary": "Wemmbu destroys Zam's city; both are captured by Clown.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=10873s",
+          "timestampStart": 10873,
+          "relatedIds": [
+            "wemmbu",
+            "princezam",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
-      "linkedEpisodeLabel": "Related episodes"
+      "linkedEpisodeLabel": "Related episodes",
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "story-chronology",
@@ -3847,7 +4381,8 @@ export const data = {
         "world-destroyer",
         "forge",
         "dimensional-war-spoke",
-        "dimensional-war-parrot"
+        "dimensional-war-parrot",
+        "proton-arc"
       ],
       "history": [
         {
@@ -4026,8 +4561,41 @@ export const data = {
       "relatedIds": [
         "wemmbu",
         "eggchan",
-        "zam-empire"
-      ]
+        "zam-empire",
+        "princezam"
+      ],
+      "history": [
+        {
+          "researchKey": "batch02-8-wemmbu-civilization-0",
+          "title": "The colony's rise and destruction",
+          "summary": "Founded by Wemmbu and Eggchan, then destroyed by Zam.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "eggchan",
+            "princezam"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-13-wemmbu-civilization-8290",
+          "title": "Second destruction",
+          "summary": "The rebuilt town is destroyed by the Empire counterattack.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=8290s",
+          "timestampStart": 8290,
+          "relatedIds": [
+            "wemmbu",
+            "princezam"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "mapicc",
@@ -4045,12 +4613,16 @@ export const data = {
         "district-13",
         "mafia",
         "jepexx",
-        "roshambo-vault-network"
+        "roshambo-vault-network",
+        "el-macho",
+        "ashswagg"
       ],
       "appearanceIds": [
         "x9-V64fR9sU",
         "E5jfdzB6RnY",
-        "KyLqZkfv3BU"
+        "KyLqZkfv3BU",
+        "o8ocybrrdfw",
+        "_qc8ZF2KyeQ"
       ],
       "history": [
         {
@@ -4102,6 +4674,21 @@ export const data = {
           "title": "The Far Lands",
           "summary": "Spoke later found Mapicc in the company of JamatoP, who had attempted to separate the two friends.",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
+        },
+        {
+          "researchKey": "batch02-11-mapicc-5535",
+          "title": "Farm raids",
+          "summary": "Reportedly kills El Macho accidentally and later faces Ash's betrayal.",
+          "season": "Season 1",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=5535s",
+          "timestampStart": 5535,
+          "relatedIds": [
+            "spoke",
+            "el-macho",
+            "ashswagg"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "relationships": [
@@ -4258,7 +4845,9 @@ export const data = {
         "bounty-assassin-team",
         "spoke",
         "jungle-sky-vault",
-        "planetlord"
+        "planetlord",
+        "parrot",
+        "clownpierce"
       ],
       "relationships": [
         {
@@ -4270,7 +4859,9 @@ export const data = {
         }
       ],
       "appearanceIds": [
-        "E5jfdzB6RnY"
+        "E5jfdzB6RnY",
+        "VSI12NnAnAY",
+        "olL0XFoPRZk"
       ],
       "history": [
         {
@@ -4297,6 +4888,20 @@ export const data = {
           ],
           "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=2721s",
           "timestampStart": 2721,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-9-leow0ok-2",
+          "title": "Protects Parrot",
+          "summary": "His squad intervenes at the circus and builds a defensive vault.",
+          "season": "Season 1",
+          "episodeId": "VSI12NnAnAY",
+          "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=2s",
+          "timestampStart": 2,
+          "relatedIds": [
+            "parrot",
+            "clownpierce"
+          ],
           "evidenceType": "contributor-transcript-report"
         }
       ],
@@ -4382,7 +4987,10 @@ export const data = {
         "garlic-hamster",
         "master-builders",
         "wonders",
-        "squiddo-wooden-castle"
+        "squiddo-wooden-castle",
+        "wemmbu",
+        "princezam",
+        "farm-coordinate-book"
       ],
       "history": [
         {
@@ -4438,6 +5046,34 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        },
+        {
+          "researchKey": "batch02-6-therealsquiddo-1201",
+          "title": "Captured",
+          "summary": "Questioned and chunk-banned by Wemmbu and Zam.",
+          "season": "Season 1",
+          "episodeId": "o8ocybrrdfw",
+          "source": "https://www.youtube.com/watch?v=o8ocybrrdfw&t=1201s",
+          "timestampStart": 1201,
+          "relatedIds": [
+            "wemmbu",
+            "princezam"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-11-therealsquiddo-690",
+          "title": "Stolen book",
+          "summary": "Spoke takes her farm list.",
+          "season": "Season 1",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=690s",
+          "timestampStart": 690,
+          "relatedIds": [
+            "farm-coordinate-book",
+            "spoke"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "relationships": [
@@ -4459,7 +5095,9 @@ export const data = {
       "appearanceIds": [
         "wG9dbWNsems",
         "E5jfdzB6RnY",
-        "KyLqZkfv3BU"
+        "KyLqZkfv3BU",
+        "o8ocybrrdfw",
+        "wbTIN42an0o"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/TheRealSquiddo",
@@ -4593,7 +5231,9 @@ export const data = {
       "appearanceIds": [
         "wG9dbWNsems",
         "E5jfdzB6RnY",
-        "KyLqZkfv3BU"
+        "KyLqZkfv3BU",
+        "_qc8ZF2KyeQ",
+        "3N712OoF_FY"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Roshambogames",
@@ -4806,7 +5446,9 @@ export const data = {
         "spoke",
         "jamato-p",
         "roshambogames",
-        "wonder-guardians"
+        "wonder-guardians",
+        "parrot",
+        "proton"
       ],
       "relationships": [
         {
@@ -4819,7 +5461,12 @@ export const data = {
         }
       ],
       "appearanceIds": [
-        "wG9dbWNsems"
+        "wG9dbWNsems",
+        "o8ocybrrdfw",
+        "6dtNsa-MGs8",
+        "VSI12NnAnAY",
+        "KyLqZkfv3BU",
+        "olL0XFoPRZk"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/JumperWho",
@@ -4861,6 +5508,33 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s",
           "timestampStart": 1596,
           "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-7-jumperwho-6320",
+          "title": "Freed in the End",
+          "summary": "Joins the final rescue raid.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=6320s",
+          "timestampStart": 6320,
+          "relatedIds": [
+            "parrot"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-jumperwho-1940",
+          "title": "Solitary and rescue",
+          "summary": "Enters solitary to extend communication and is freed in the raid.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=1940s",
+          "timestampStart": 1940,
+          "relatedIds": [
+            "parrot",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
@@ -4886,7 +5560,10 @@ export const data = {
         "spoke",
         "jamato-p",
         "roshambogames",
-        "wonder-guardians"
+        "wonder-guardians",
+        "parrot",
+        "rekrap2",
+        "proton"
       ],
       "relationships": [
         {
@@ -4899,7 +5576,11 @@ export const data = {
         }
       ],
       "appearanceIds": [
-        "wG9dbWNsems"
+        "wG9dbWNsems",
+        "o8ocybrrdfw",
+        "6dtNsa-MGs8",
+        "VSI12NnAnAY",
+        "olL0XFoPRZk"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Derapchu",
@@ -4936,6 +5617,34 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s",
           "timestampStart": 1596,
           "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-7-derapchu-905",
+          "title": "Rescued from Atlantis",
+          "summary": "Joins Parrot's raid team after being freed.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=905s",
+          "timestampStart": 905,
+          "relatedIds": [
+            "parrot",
+            "rekrap2"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-derapchu-1940",
+          "title": "Prison breakout",
+          "summary": "Reunites with Parrot and escapes.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=1940s",
+          "timestampStart": 1940,
+          "relatedIds": [
+            "parrot",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
@@ -4961,7 +5670,8 @@ export const data = {
         "spoke",
         "jamato-p",
         "roshambogames",
-        "wonder-guardians"
+        "wonder-guardians",
+        "parrot"
       ],
       "relationships": [
         {
@@ -4974,7 +5684,9 @@ export const data = {
         }
       ],
       "appearanceIds": [
-        "wG9dbWNsems"
+        "wG9dbWNsems",
+        "6dtNsa-MGs8",
+        "wbTIN42an0o"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Fantst",
@@ -5004,6 +5716,19 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=2048s",
           "timestampStart": 2048,
           "evidenceType": "disputed-reupload-report"
+        },
+        {
+          "researchKey": "batch02-7-fantst-6320",
+          "title": "Released and imprisoned again",
+          "summary": "Voluntarily enters another chunk ban after rescue.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=6320s",
+          "timestampStart": 6320,
+          "relatedIds": [
+            "parrot"
+          ],
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
@@ -5085,7 +5810,8 @@ export const data = {
       ],
       "appearanceIds": [
         "KyLqZkfv3BU"
-      ]
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "underscore",
@@ -5279,7 +6005,6 @@ export const data = {
       "name": "Falconu",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Falconu",
         "group": "Tritagonist",
@@ -5305,14 +6030,17 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/c/c1/Falconu.png/revision/latest/scale-to-width-down/139?cb=20260823183430",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "manepear",
       "name": "ManePear",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/ManePear",
         "group": "Tritagonist",
@@ -5338,7 +6066,49 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/3/33/ManePear.png/revision/latest/scale-to-width-down/139?cb=20260108205254",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "_qc8ZF2KyeQ",
+        "KyLqZkfv3BU",
+        "3N712OoF_FY"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-10-manepear-5500",
+          "title": "Secret assistance",
+          "summary": "Provides Wemmbu the Treasure Hunters' location.",
+          "season": "Season 1",
+          "episodeId": "_qc8ZF2KyeQ",
+          "source": "https://www.youtube.com/watch?v=_qc8ZF2KyeQ&t=5500s",
+          "timestampStart": 5500,
+          "relatedIds": [
+            "wemmbu",
+            "treasure-hunters"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-13-manepear-2067",
+          "title": "Defection",
+          "summary": "Wemmbu rescues ManePear, who provides intelligence.",
+          "season": "Season 1",
+          "episodeId": "3N712OoF_FY",
+          "source": "https://www.youtube.com/watch?v=3N712OoF_FY&t=2067s",
+          "timestampStart": 2067,
+          "relatedIds": [
+            "wemmbu",
+            "princezam"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "treasure-hunters",
+        "princezam"
+      ],
+      "description": "Empire guard who defects and assists Wemmbu."
     },
     {
       "slug": "reinadrop",
@@ -5396,7 +6166,6 @@ export const data = {
       "name": "Spongs",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Spongs",
         "group": "Tritagonist",
@@ -5422,7 +6191,33 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/1/18/Spongs.png/revision/latest/scale-to-width-down/139?cb=20260106214832",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "ybh0HAC88MA",
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-12-spongs-0",
+          "title": "Quest game master",
+          "summary": "Oversees the challenges with Jaden.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "jaden-man",
+            "quest-pantheons"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "jaden-man",
+        "quest-pantheons"
+      ],
+      "description": "Quest game master and reported Proton guard."
     },
     {
       "slug": "shoebilly",
@@ -5452,7 +6247,6 @@ export const data = {
       "name": "Boosfer",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Boosfer",
         "group": "Antagonists",
@@ -5468,7 +6262,33 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/e/e6/Boosfer.png/revision/latest/scale-to-width-down/139?cb=20251210143313",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "_qc8ZF2KyeQ",
+        "ybh0HAC88MA"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-12-boosfer-675",
+          "title": "Treasure hunter",
+          "summary": "Competes for rare quest items.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=675s",
+          "timestampStart": 675,
+          "relatedIds": [
+            "treasure-hunters",
+            "parrot"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "treasure-hunters",
+        "parrot"
+      ],
+      "description": "Treasure Hunter seeking rare quest items."
     },
     {
       "slug": "cloudwatch",
@@ -5838,7 +6658,6 @@ export const data = {
       "name": "BranzyCraft",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/BranzyCraft",
         "group": "Supporting Cast",
@@ -5854,7 +6673,32 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/6/62/BranzyCraft.png/revision/latest/scale-to-width-down/139?cb=20251210143423",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "VSI12NnAnAY"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-9-branzycraft-5860",
+          "title": "Hostage",
+          "summary": "Captured and exchanged; Parrot later spares him.",
+          "season": "Season 1",
+          "episodeId": "VSI12NnAnAY",
+          "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=5860s",
+          "timestampStart": 5860,
+          "relatedIds": [
+            "parrot",
+            "clownpierce"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "parrot",
+        "clownpierce"
+      ],
+      "description": "ClownPierce's associate, taken hostage and spared by Parrot."
     },
     {
       "slug": "baablu",
@@ -5953,7 +6797,6 @@ export const data = {
       "name": "Dione4K",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Dione4K",
         "group": "Supporting Cast",
@@ -5979,7 +6822,30 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/7/7a/Dione4k.png/revision/latest/scale-to-width-down/139?cb=20260111220905",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "wbTIN42an0o"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-8-dione4k-3570",
+          "title": "Citizenship",
+          "summary": "Joins Wemmbu's settlement.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=3570s",
+          "timestampStart": 3570,
+          "relatedIds": [
+            "wemmbu-civilization"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu-civilization"
+      ],
+      "description": "Citizen of Wemmbu's settlement."
     },
     {
       "slug": "drmae",
@@ -6241,7 +7107,6 @@ export const data = {
       "name": "Horace_Altman",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Horace_Altman",
         "group": "Supporting Cast",
@@ -6267,7 +7132,31 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/9/94/Horace_Altman.png/revision/latest/scale-to-width-down/139?cb=20260103192458",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "wbTIN42an0o",
+        "3N712OoF_FY"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-8-horace-altman-3570",
+          "title": "Town builder",
+          "summary": "Constructs the medieval settlement and later its wall.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=3570s",
+          "timestampStart": 3570,
+          "relatedIds": [
+            "wemmbu-civilization"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu-civilization"
+      ],
+      "description": "Builder of Wemmbu's settlement."
     },
     {
       "slug": "itzrealme",
@@ -6325,7 +7214,6 @@ export const data = {
       "name": "_Kenadian_",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Kenadian",
         "group": "Supporting Cast",
@@ -6346,7 +7234,50 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/e/e9/Kenadian_Skin.webp/revision/latest/scale-to-width-down/139?cb=20240914100226",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "6dtNsa-MGs8",
+        "76GgWa0Lb-E",
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-14-kenadian-10680",
+          "title": "Escape mechanism",
+          "summary": "Builds the launcher that helps Wemmbu escape.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=10680s",
+          "timestampStart": 10680,
+          "relatedIds": [
+            "wemmbu",
+            "proton-pearl-launcher"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-kenadian-11070",
+          "title": "Sacrifice and rescue",
+          "summary": "Gives Parrot the last elytra, then is recovered through outside stasis.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=11070s",
+          "timestampStart": 11070,
+          "relatedIds": [
+            "parrot",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "proton-pearl-launcher",
+        "parrot",
+        "proton"
+      ],
+      "description": "Prison architect and redstone specialist who helps prisoners escape Proton."
     },
     {
       "slug": "lakerek",
@@ -6603,7 +7534,6 @@ export const data = {
       "name": "Pangi",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Pangi",
         "group": "Supporting Cast",
@@ -6624,7 +7554,29 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/c/c0/Pangi.png/revision/latest/scale-to-width-down/138?cb=20241126170806",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "76GgWa0Lb-E"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-14-pangi-4527",
+          "title": "Chunk-banned",
+          "summary": "Reported imprisoned through a Nether portal.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=4527s",
+          "timestampStart": 4527,
+          "relatedIds": [
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "proton"
+      ]
     },
     {
       "slug": "pestopasta2009",
@@ -6722,7 +7674,6 @@ export const data = {
       "name": "Rekrap2",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Rekrap2",
         "group": "Supporting Cast",
@@ -6738,7 +7689,48 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/5/5c/Rekrap.PNG.png/revision/latest/scale-to-width-down/139?cb=20250113040335",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "6dtNsa-MGs8",
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-7-rekrap2-3",
+          "title": "Prison rescue partner",
+          "summary": "Helps Parrot raid Zam's prison network.",
+          "season": "Season 1",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=3s",
+          "timestampStart": 3,
+          "relatedIds": [
+            "parrot",
+            "zam-prison-network"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-rekrap2-5360",
+          "title": "Stasis project",
+          "summary": "Helps prepare the stasis system and escapes.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=5360s",
+          "timestampStart": 5360,
+          "relatedIds": [
+            "parrot",
+            "honey-block-stasis"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "parrot",
+        "zam-prison-network",
+        "honey-block-stasis"
+      ],
+      "description": "Parrot's ally in the prison rescue campaign and redesigned Proton breakout."
     },
     {
       "slug": "imajesticrose",
@@ -6992,7 +7984,6 @@ export const data = {
       "name": "Spepticle",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Spepticle",
         "group": "Supporting Cast",
@@ -7013,7 +8004,31 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/e/ee/Spepticle.png/revision/latest/scale-to-width-down/139?cb=20251224104719",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "76GgWa0Lb-E"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-14-spepticle-10680",
+          "title": "Reported death",
+          "summary": "Report says Zam kills Spepticle; no global status inferred.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=10680s",
+          "timestampStart": 10680,
+          "relatedIds": [
+            "princezam",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "princezam",
+        "proton"
+      ]
     },
     {
       "slug": "beckytronviii",
@@ -7134,7 +8149,6 @@ export const data = {
       "name": "Willsion",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Willsion",
         "group": "Supporting Cast",
@@ -7160,7 +8174,11 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/e/ef/Willsion.png/revision/latest/scale-to-width-down/139?cb=20251018190217",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "VSI12NnAnAY"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "ajthebold",
@@ -7481,7 +8499,6 @@ export const data = {
       "name": "Peentar",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Peentar",
         "group": "Supporting Cast",
@@ -7497,7 +8514,11 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/8/8d/Peentar.png/revision/latest/scale-to-width-down/139?cb=20241223002104",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "3N712OoF_FY"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "princetetra",
@@ -7624,7 +8645,6 @@ export const data = {
       "name": "FerreMC",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/FerreMC",
         "group": "Supporting Antagonists",
@@ -7640,7 +8660,49 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/b/b0/FerreMC.png/revision/latest/scale-to-width-down/139?cb=20260105015957",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "appearanceIds": [
+        "VSI12NnAnAY",
+        "_qc8ZF2KyeQ",
+        "76GgWa0Lb-E"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-9-ferremc-3215",
+          "title": "Rescues Clown",
+          "summary": "Frees Clown from a chunk ban and takes Wifies as leverage.",
+          "season": "Season 1",
+          "episodeId": "VSI12NnAnAY",
+          "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=3215s",
+          "timestampStart": 3215,
+          "relatedIds": [
+            "clownpierce",
+            "wifies"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-14-ferremc-2832",
+          "title": "Juggernaut",
+          "summary": "Fights Proton's prisoners on Clown's behalf.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=2832s",
+          "timestampStart": 2832,
+          "relatedIds": [
+            "clownpierce",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "clownpierce",
+        "wifies",
+        "proton"
+      ],
+      "description": "ClownPierce's ally and Proton Juggernaut."
     },
     {
       "slug": "thelobsterman",
@@ -8365,7 +9427,6 @@ export const data = {
       "name": "Woogiex",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Woogiex",
         "credits": [
@@ -8375,14 +9436,17 @@ export const data = {
             "kind": "listed"
           }
         ]
-      }
+      },
+      "appearanceIds": [
+        "VSI12NnAnAY"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     },
     {
       "slug": "block-facts",
       "name": "Block_Facts",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Block_Facts",
         "credits": [
@@ -8392,7 +9456,30 @@ export const data = {
             "kind": "listed"
           }
         ]
-      }
+      },
+      "appearanceIds": [
+        "wbTIN42an0o"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-8-block-facts-3570",
+          "title": "Citizenship",
+          "summary": "Joins the settlement.",
+          "season": "Season 1",
+          "episodeId": "wbTIN42an0o",
+          "source": "https://www.youtube.com/watch?v=wbTIN42an0o&t=3570s",
+          "timestampStart": 3570,
+          "relatedIds": [
+            "wemmbu-civilization"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu-civilization"
+      ],
+      "description": "Citizen of Wemmbu's settlement."
     },
     {
       "slug": "dol9hin",
@@ -10364,6 +11451,333 @@ export const data = {
           "evidenceType": "contributor-transcript-report"
         }
       ]
+    },
+    {
+      "slug": "proton-arc",
+      "name": "Proton Arc",
+      "kind": "Storyline",
+      "description": "The hunt for Parrot, Clown's quest and the escapes from Proton.",
+      "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=0s",
+      "relatedIds": [
+        "parrot",
+        "clownpierce",
+        "wifies",
+        "proton",
+        "wemmbu",
+        "kenadian"
+      ],
+      "appearanceIds": [
+        "VSI12NnAnAY",
+        "ybh0HAC88MA",
+        "76GgWa0Lb-E",
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-9-proton-arc-2",
+          "title": "Clown's hunt",
+          "summary": "Parrot survives Clown's pursuit with Leo's assistance.",
+          "season": "Season 1",
+          "episodeId": "VSI12NnAnAY",
+          "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=2s",
+          "timestampStart": 2,
+          "relatedIds": [
+            "parrot",
+            "clownpierce"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-12-proton-arc-0",
+          "title": "Quest for missing friends",
+          "summary": "Parrot and Wifies deliberately enter Proton.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "parrot",
+            "wifies",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-14-proton-arc-0",
+          "title": "Original Proton",
+          "summary": "Wemmbu escapes with Kenadian's help.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "kenadian",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-proton-arc-1",
+          "title": "Redesigned Proton escape",
+          "summary": "Parrot's group escapes and retrieves Kenadian.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=1s",
+          "timestampStart": 1,
+          "relatedIds": [
+            "parrot",
+            "kenadian",
+            "proton"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "proton",
+      "name": "Proton",
+      "kind": "Location",
+      "description": "ClownPierce's prison, first a miniature world and later a redesigned rotating-cell complex.",
+      "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+      "relatedIds": [
+        "wemmbu",
+        "kenadian",
+        "parrot"
+      ],
+      "appearanceIds": [
+        "76GgWa0Lb-E",
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-14-proton-0",
+          "title": "Original prison",
+          "summary": "A miniature world with limited resources; Wemmbu escapes.",
+          "season": "Season 1",
+          "episodeId": "76GgWa0Lb-E",
+          "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+          "timestampStart": 0,
+          "relatedIds": [
+            "wemmbu",
+            "kenadian"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "batch02-15-proton-1",
+          "title": "Redesigned prison",
+          "summary": "Rotating cells and solitary confinement; six prisoners escape.",
+          "season": "Season 1",
+          "episodeId": "olL0XFoPRZk",
+          "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=1s",
+          "timestampStart": 1,
+          "relatedIds": [
+            "parrot",
+            "kenadian"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "zam-prison-network",
+      "name": "Zam's Chunk-Ban Prison Network",
+      "kind": "Location",
+      "description": "Eight prisons holding Spoke's associates; Parrot and his allies raid them to rescue Wifies.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "6dtNsa-MGs8"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "chunk-ban",
+      "name": "Chunk Ban",
+      "kind": "Item",
+      "description": "An in-world imprisonment mechanic, not character death.",
+      "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "J0Jj6A72OoE"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "memory-ban",
+      "name": "Memory Ban",
+      "kind": "Item",
+      "description": "A server-crashing prison perimeter defense described during the rescue campaign.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "6dtNsa-MGs8"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "treasure-hunters",
+      "name": "Treasure Hunters",
+      "kind": "Faction",
+      "description": "Boosfer, Kier and a reported Dev identity seek rare quest items for profit.",
+      "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+      "relatedIds": [
+        "parrot",
+        "wifies",
+        "wemmbu"
+      ],
+      "appearanceIds": [
+        "ybh0HAC88MA",
+        "_qc8ZF2KyeQ"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-12-treasure-hunters-9584",
+          "title": "Headquarters raided",
+          "summary": "Parrot, Wifies and Wemmbu raid the group, also shown in episode 10.",
+          "season": "Season 1",
+          "episodeId": "ybh0HAC88MA",
+          "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=9584s",
+          "timestampStart": 9584,
+          "relatedIds": [
+            "parrot",
+            "wifies",
+            "wemmbu"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "spoke-end-base",
+      "name": "Spoke and Mapicc's End Base",
+      "kind": "Location",
+      "description": "Destroyed by Wemmbu and Eggchan in overlapping perspectives from episodes 10 and 11.",
+      "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=0s",
+      "relatedIds": [
+        "wemmbu",
+        "eggchan",
+        "spoke",
+        "mapicc"
+      ],
+      "appearanceIds": [
+        "KyLqZkfv3BU",
+        "_qc8ZF2KyeQ"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-11-spoke-end-base-11240",
+          "title": "Shared destruction",
+          "summary": "Destroyed in the overlapping episodes 10 and 11.",
+          "season": "Season 1",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=11240s",
+          "timestampStart": 11240,
+          "relatedIds": [
+            "wemmbu",
+            "eggchan",
+            "spoke",
+            "mapicc"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "farm-coordinate-book",
+      "name": "Farm Coordinate Book",
+      "kind": "Item",
+      "description": "Squiddo's farm list, stolen by Spoke and copied by Ashswagg to frame the pair.",
+      "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=0s",
+      "relatedIds": [
+        "spoke",
+        "ashswagg",
+        "therealsquiddo"
+      ],
+      "appearanceIds": [
+        "KyLqZkfv3BU"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
+      "history": [
+        {
+          "researchKey": "batch02-11-farm-coordinate-book-690",
+          "title": "Stolen and copied",
+          "summary": "Ash exploits the stolen coordinate list.",
+          "season": "Season 1",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=690s",
+          "timestampStart": 690,
+          "relatedIds": [
+            "spoke",
+            "ashswagg",
+            "therealsquiddo"
+          ],
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "quest-pantheons",
+      "name": "ClownPierce's Quest Pantheons",
+      "kind": "Location",
+      "description": "Sky-island quest hub overseen by Jaden and Spongs.",
+      "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "ybh0HAC88MA"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "proton-pearl-launcher",
+      "name": "Proton Pearl Launcher",
+      "kind": "Artifact",
+      "description": "Kenadian's escape mechanism used by Wemmbu.",
+      "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "76GgWa0Lb-E"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "map-morse-code",
+      "name": "Map-Based Morse Code",
+      "kind": "Item",
+      "description": "The prison communication method using map signals.",
+      "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "honey-block-stasis",
+      "name": "Honey-Block Stasis Chamber",
+      "kind": "Artifact",
+      "description": "A hidden stasis system used for outside assistance.",
+      "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [
+        "olL0XFoPRZk"
+      ],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "el-macho",
+      "name": "El Macho",
+      "kind": "Character",
+      "description": "Squiddo's named sheep, reportedly killed accidentally during the farm campaign; visual confirmation pending.",
+      "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=0s",
+      "relatedIds": [],
+      "appearanceIds": [],
+      "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
     }
   ],
   "events": [],
@@ -11099,7 +12513,72 @@ export const data = {
           "characters": [
             "eggchan",
             "clownpierce",
-            "princezam"
+            "princezam",
+            "wemmbu",
+            "pangi",
+            "ferremc",
+            "kenadian",
+            "spepticle"
+          ],
+          "wikiEpisodeNumber": 14,
+          "summary": "Wemmbu and Zam are imprisoned in Proton's miniature world. After surviving two Juggernaut rounds, Wemmbu escapes with Kenadian's assistance while Eggchan stays behind.",
+          "summarySource": "https://www.youtube.com/watch?v=umgRNJBOn7w",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:15:07",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "umgRNJBOn7w",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:09:40",
+                "title": "Proton prisoners",
+                "summary": "Clown drops Wemmbu and Zam into Proton; Eggchan and Pangi arrive."
+              },
+              {
+                "start": "00:09:50",
+                "end": "00:45:10",
+                "title": "The sky base",
+                "summary": "Wemmbu and Eggchan explore the biomes and discover Nether travel is blocked."
+              },
+              {
+                "start": "00:47:12",
+                "end": "01:15:20",
+                "title": "First Juggernaut round",
+                "summary": "The prisoners cooperate against FerreMC."
+              },
+              {
+                "start": "01:15:27",
+                "end": "02:02:10",
+                "title": "Pangi's imprisonment",
+                "summary": "Pangi is chunk-banned and Zam's settlement is destroyed."
+              },
+              {
+                "start": "02:04:50",
+                "end": "02:53:05",
+                "title": "Second round",
+                "summary": "FerreMC returns; new prisoners include Kenadian and Spepticle."
+              },
+              {
+                "start": "02:58:00",
+                "end": "03:15:07",
+                "title": "Escape",
+                "summary": "Kenadian constructs the escape mechanism; Eggchan holds back guards while Wemmbu escapes."
+              }
+            ],
+            "unresolved": [
+              [
+                "Archive upload",
+                "00:00:00",
+                "Timestamps refer to umgRNJBOn7w, not the canonical video."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "proton-arc",
+            "proton",
+            "proton-pearl-launcher"
           ]
         },
         {
@@ -11117,7 +12596,73 @@ export const data = {
             "wifies",
             "clownpierce",
             "princezam",
-            "yungyx"
+            "yungyx",
+            "wemmbu",
+            "flamefrags",
+            "manepear",
+            "horace-altman",
+            "roshambogames",
+            "peentar"
+          ],
+          "wikiEpisodeNumber": 13,
+          "summary": "Wemmbu's initial attack on Zam fails. ManePear defects, the town is rebuilt and destroyed again, Eggchan is imprisoned and rescued, and Wemmbu destroys Zam's city before Clown abducts both rivals.",
+          "summarySource": "https://www.youtube.com/watch?v=3N712OoF_FY",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:36:57",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "3N712OoF_FY",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:34:00",
+                "title": "The failed assault",
+                "summary": "Zam's roof defeats the orbital attack and the mercenary assault fails."
+              },
+              {
+                "start": "00:34:27",
+                "end": "01:00:00",
+                "title": "ManePear defects",
+                "summary": "Wemmbu rescues ManePear, who reveals Empire intelligence; Horace rebuilds the town."
+              },
+              {
+                "start": "01:00:24",
+                "end": "01:30:10",
+                "title": "Defending Roshambo",
+                "summary": "Wemmbu fights FlameFrags and gains more intelligence."
+              },
+              {
+                "start": "01:30:10",
+                "end": "02:18:10",
+                "title": "Captured officers",
+                "summary": "Wemmbu captures Zam's officers."
+              },
+              {
+                "start": "02:18:10",
+                "end": "03:00:16",
+                "title": "The second destruction",
+                "summary": "Zam counterattacks, defeats ManePear and imprisons Eggchan."
+              },
+              {
+                "start": "03:01:13",
+                "end": "03:36:57",
+                "title": "The Empire falls",
+                "summary": "Wemmbu frees Eggchan and destroys Zam's city; Clown abducts both rivals."
+              }
+            ],
+            "unresolved": [
+              [
+                "yungwillx / WyLL_ / Yungyx",
+                "01:30:10",
+                "Do not merge identities without further evidence."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "empire-arc",
+            "proton-arc",
+            "wemmbu-civilization"
           ]
         },
         {
@@ -11133,7 +12678,15 @@ export const data = {
           "characters": [
             "eggchan",
             "wifies",
-            "princezam"
+            "princezam",
+            "wemmbu",
+            "roshambogames",
+            "spoke",
+            "mapicc",
+            "ferremc",
+            "manepear",
+            "boosfer",
+            "parrot"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -11158,7 +12711,68 @@ export const data = {
                 ]
               }
             ]
-          }
+          },
+          "wikiEpisodeNumber": 10,
+          "summary": "Wemmbu and Eggchan become mercenaries, gain ManePear's help, cooperate with Parrot and Wifies against the Treasure Hunters and declare war on Zam.",
+          "summarySource": "https://www.youtube.com/watch?v=_qc8ZF2KyeQ",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:12:01",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "_qc8ZF2KyeQ",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:04:15",
+                "title": "The ruins",
+                "summary": "The founders find their town and old cannon destroyed."
+              },
+              {
+                "start": "00:04:15",
+                "end": "00:26:50",
+                "title": "Mercenary work",
+                "summary": "Roshambo hires them to destroy Spoke and Mapicc's End base."
+              },
+              {
+                "start": "00:27:09",
+                "end": "01:31:35",
+                "title": "FerreMC's tower",
+                "summary": "Wifies hires them to attack the tower; they learn of missing players."
+              },
+              {
+                "start": "01:31:40",
+                "end": "01:44:30",
+                "title": "ManePear's leak",
+                "summary": "ManePear provides the Treasure Hunters' location."
+              },
+              {
+                "start": "01:44:50",
+                "end": "02:37:15",
+                "title": "Rekrap2's valley",
+                "summary": "Parrot and Wifies persuade Wemmbu to spare the important site and cooperate."
+              },
+              {
+                "start": "02:37:45",
+                "end": "03:11:46",
+                "title": "War declared",
+                "summary": "They build a replacement cannon, raid the Treasure Hunters and Wemmbu declares war."
+              }
+            ],
+            "unresolved": [
+              [
+                "Dev and old cannon",
+                "01:44:50",
+                "Exact Dev identity and destroyer of the old cannon unresolved."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "empire-arc",
+            "treasure-hunters",
+            "spoke-end-base",
+            "orbital-strike-cannon"
+          ]
         },
         {
           "episodeKey": "wbTIN42an0o",
@@ -11176,7 +12790,15 @@ export const data = {
             "wifies",
             "lettucek",
             "clownpierce",
-            "princezam"
+            "princezam",
+            "wemmbu",
+            "flamefrags",
+            "horace-altman",
+            "therealsquiddo",
+            "dione4k",
+            "block-facts",
+            "parrot",
+            "fantst"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -11214,7 +12836,66 @@ export const data = {
                 ]
               }
             ]
-          }
+          },
+          "wikiEpisodeNumber": 8,
+          "summary": "Wemmbu and Eggchan build a colony for Zam, survive sieges, shelter Parrot and discover the guarded vault is empty. Zam betrays them and destroys the settlement.",
+          "summarySource": "https://www.youtube.com/watch?v=wbTIN42an0o",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:31:11",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "wbTIN42an0o",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:16:50",
+                "title": "The colony assignment",
+                "summary": "Zam commissions a settlement around a forbidden vault; FlameFrags attacks its founders."
+              },
+              {
+                "start": "00:16:51",
+                "end": "00:52:45",
+                "title": "Rebuilding",
+                "summary": "A villager economy helps the town survive its first siege."
+              },
+              {
+                "start": "00:59:30",
+                "end": "01:40:40",
+                "title": "The growing town",
+                "summary": "Horace builds a medieval town; new citizens arrive and ClownPierce searches for Parrot."
+              },
+              {
+                "start": "01:40:41",
+                "end": "02:16:25",
+                "title": "The empty vault",
+                "summary": "The founders rescue Fantst, commission a wall and uncover sabotage."
+              },
+              {
+                "start": "02:16:30",
+                "end": "02:59:50",
+                "title": "Sheltering Parrot",
+                "summary": "Parrot trades defenses for sanctuary during another assault."
+              },
+              {
+                "start": "03:02:45",
+                "end": "03:31:11",
+                "title": "Zam's betrayal",
+                "summary": "Zam admits the colony was a distraction and destroys it."
+              }
+            ],
+            "unresolved": [
+              [
+                "Dylan, expchan and YouriBuilds",
+                "00:29:42",
+                "Provisional identities; no profile merge."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "empire-arc",
+            "wemmbu-civilization"
+          ]
         },
         {
           "episodeKey": "o8ocybrrdfw",
@@ -11229,7 +12910,14 @@ export const data = {
           "characters": [
             "wifies",
             "princezam",
-            "yungyx"
+            "yungyx",
+            "wemmbu",
+            "spoke",
+            "parrot",
+            "therealsquiddo",
+            "jumperwho",
+            "derapchu",
+            "mapicc"
           ],
           "premise": "Wemmbu sets out for revenge. His target keeps slipping away.",
           "uploadNotes": {
@@ -11274,7 +12962,60 @@ export const data = {
                 ]
               }
             ]
-          }
+          },
+          "wikiEpisodeNumber": 6,
+          "summary": "Wemmbu allies with Zam to hunt Spoke, captures associates and eventually corners Spoke at the chunk-ban chamber.",
+          "summarySource": "https://www.youtube.com/watch?v=o8ocybrrdfw",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:00:12",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "o8ocybrrdfw",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:19:59",
+                "title": "Alliance with Zam",
+                "summary": "Wemmbu tracks JamatoP's base, joins Zam and witnesses the attack on Zam's castle."
+              },
+              {
+                "start": "00:20:01",
+                "end": "00:32:35",
+                "title": "Squiddo and the hunt",
+                "summary": "They interrogate and imprison Squiddo, then encounter Parrot and Wifies."
+              },
+              {
+                "start": "00:32:40",
+                "end": "01:18:10",
+                "title": "The End base",
+                "summary": "They fight Spoke's associates, obtain a mace and take prisoners."
+              },
+              {
+                "start": "01:18:20",
+                "end": "02:00:50",
+                "title": "Tracking Spoke",
+                "summary": "Wemmbu sacrifices his mace to protect Zam and follows clues through the hunt."
+              },
+              {
+                "start": "02:01:20",
+                "end": "03:00:12",
+                "title": "The final chase",
+                "summary": "A silent guide leads through traps; Spoke ultimately enters the chunk ban."
+              }
+            ],
+            "unresolved": [
+              [
+                "Caleb / TeamKalal and silent guide",
+                "00:09:45",
+                "Identity unresolved."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "empire-arc",
+            "chunk-ban"
+          ]
         },
         {
           "episodeKey": "s4Qm81fKfyk",
@@ -11957,7 +13698,77 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "eggchan",
-            "wifies"
+            "wifies",
+            "parrot",
+            "rekrap2",
+            "kenadian",
+            "derapchu",
+            "jumperwho",
+            "leow0ok",
+            "wemmbu",
+            "falconu",
+            "spongs"
+          ],
+          "wikiEpisodeNumber": 15,
+          "summary": "Parrot and Wifies enter redesigned Proton to rescue friends. The prisoners communicate through maps, receive Wemmbu's help and escape; Kenadian is retrieved from outside stasis. Eggchan remains missing.",
+          "summarySource": "https://www.youtube.com/watch?v=olL0XFoPRZk",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:47:06",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "olL0XFoPRZk",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:01",
+                "end": "00:32:10",
+                "title": "Redesigned Proton",
+                "summary": "Rotating cells separate the prisoners; Kenadian explains the prison's design."
+              },
+              {
+                "start": "00:32:20",
+                "end": "01:28:30",
+                "title": "Maps and visitors",
+                "summary": "Prisoners communicate using maps; Leo and Wemmbu visit."
+              },
+              {
+                "start": "01:29:20",
+                "end": "02:43:35",
+                "title": "The stasis plan",
+                "summary": "They gather supplies, face guard interference and discover Eggchan missing from solitary."
+              },
+              {
+                "start": "02:43:46",
+                "end": "03:07:30",
+                "title": "Control room",
+                "summary": "Outside contraband enables the group to breach the control room and free JumperWho."
+              },
+              {
+                "start": "03:04:30",
+                "end": "03:37:40",
+                "title": "The escape",
+                "summary": "The group breaches the perimeter; Kenadian gives Parrot the last elytra and stays behind."
+              },
+              {
+                "start": "03:35:52",
+                "end": "03:47:06",
+                "title": "Rescuing Kenadian",
+                "summary": "The escapees follow a clue to her external stasis and complete the breakout."
+              }
+            ],
+            "unresolved": [
+              [
+                "Eggchan",
+                "02:37:41",
+                "Missing is not dead. Report dates for 14–15 conflict with archive dates."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "proton-arc",
+            "proton",
+            "map-morse-code",
+            "honey-block-stasis"
           ]
         },
         {
@@ -11973,7 +13784,84 @@ export const data = {
           "characters": [
             "jaden-man",
             "wifies",
-            "clownpierce"
+            "clownpierce",
+            "parrot",
+            "spongs",
+            "boosfer",
+            "wemmbu"
+          ],
+          "wikiEpisodeNumber": 12,
+          "summary": "Parrot and Wifies follow Clown's quest to find missing friends, fight Treasure Hunters and knowingly enter the final trap to reach Proton.",
+          "summarySource": "https://www.youtube.com/watch?v=ybh0HAC88MA",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:50:47",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "ybh0HAC88MA",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:11:15",
+                "title": "The water quest",
+                "summary": "Jaden and Spongs oversee the quest; Parrot and Wifies retrieve Derapchu's Heart of the Sea."
+              },
+              {
+                "start": "00:11:15",
+                "end": "00:35:55",
+                "title": "The sky quest",
+                "summary": "They recover JumperWho's boots and confront Boosfer."
+              },
+              {
+                "start": "00:36:00",
+                "end": "01:57:55",
+                "title": "Rekrap2's poppy",
+                "summary": "They persuade Wemmbu to spare the valley and join them against the Treasure Hunters."
+              },
+              {
+                "start": "01:58:00",
+                "end": "02:39:40",
+                "title": "The cave quest",
+                "summary": "The pair retrieves a diamond, but their collected items are stolen."
+              },
+              {
+                "start": "02:39:44",
+                "end": "02:50:25",
+                "title": "The raid",
+                "summary": "They raid the Treasure Hunters' headquarters with Wemmbu."
+              },
+              {
+                "start": "02:51:00",
+                "end": "03:15:55",
+                "title": "Kenadian's rose",
+                "summary": "A Nether library puzzle leads to a wither rose."
+              },
+              {
+                "start": "03:16:00",
+                "end": "03:43:55",
+                "title": "The dragon head",
+                "summary": "They compete for the final End treasure and return to restored beacons."
+              },
+              {
+                "start": "03:44:00",
+                "end": "03:50:43",
+                "title": "Welcome to Proton",
+                "summary": "Clown reveals the final item is Parrot's spyglass; the pair accepts the trap."
+              }
+            ],
+            "unresolved": [
+              [
+                "Dev",
+                "00:29:40",
+                "No confirmed match to an existing account."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "proton-arc",
+            "treasure-hunters",
+            "quest-pantheons",
+            "proton"
           ]
         },
         {
@@ -11992,7 +13880,16 @@ export const data = {
             "wifies",
             "lettucek",
             "clownpierce",
-            "princezam"
+            "princezam",
+            "parrot",
+            "leow0ok",
+            "jumperwho",
+            "woogiex",
+            "derapchu",
+            "willsion",
+            "ferremc",
+            "wemmbu",
+            "branzycraft"
           ],
           "premise": "A team of skilled players is hunting Parrot. He knows how dangerous they are but has yet to figure out why they want him gone.",
           "uploadNotes": {
@@ -12027,7 +13924,60 @@ export const data = {
                 ]
               }
             ]
-          }
+          },
+          "wikiEpisodeNumber": 9,
+          "summary": "ClownPierce hunts Parrot on Zam's behalf. Leow0ok's team helps him, but their defenses fail. Parrot chooses to spare Branzy; Clown's death is not established.",
+          "summarySource": "https://www.youtube.com/watch?v=VSI12NnAnAY",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:44:50",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "VSI12NnAnAY",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:02",
+                "end": "00:20:15",
+                "title": "The circus trap",
+                "summary": "Clown challenges Parrot; Leo's squad intervenes to rescue him and Wifies."
+              },
+              {
+                "start": "00:20:20",
+                "end": "00:53:30",
+                "title": "The layered vault",
+                "summary": "Clown and allies breach Leo's defensive vault."
+              },
+              {
+                "start": "00:53:35",
+                "end": "01:36:10",
+                "title": "The failed chunk ban",
+                "summary": "Clown pursues Parrot and is briefly imprisoned before FerreMC frees him."
+              },
+              {
+                "start": "01:37:40",
+                "end": "02:38:10",
+                "title": "Hostage exchange",
+                "summary": "Parrot captures Branzy; FerreMC captures Wifies, leading to an exchange."
+              },
+              {
+                "start": "02:39:23",
+                "end": "03:44:50",
+                "title": "The confrontation",
+                "summary": "Parrot spares Branzy; the final confrontation leaves Clown's fate unresolved."
+              }
+            ],
+            "unresolved": [
+              [
+                "Clown's fate",
+                "03:38:40",
+                "No confirmed death. Individual report depicts Leo's squad assisting Parrot, unlike consolidated overview."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "empire-arc",
+            "proton-arc"
+          ]
         },
         {
           "episodeKey": "6dtNsa-MGs8",
@@ -12042,7 +13992,14 @@ export const data = {
           "characters": [
             "wifies",
             "clownpierce",
-            "princezam"
+            "princezam",
+            "parrot",
+            "rekrap2",
+            "derapchu",
+            "jumperwho",
+            "kenadian",
+            "spoke",
+            "fantst"
           ],
           "premise": "Parrot’s best friend is being held in the center of a prison. Getting in is only half the job. Parrot has to find a way to bring him back out.",
           "uploadNotes": {
@@ -12081,7 +14038,68 @@ export const data = {
                 ]
               }
             ]
-          }
+          },
+          "wikiEpisodeNumber": 7,
+          "summary": "Parrot and Rekrap2 raid Zam's prison network, recruit freed prisoners and rescue Wifies. Spoke escapes as well; Zam commissions an assassin.",
+          "summarySource": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:25:05",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "6dtNsa-MGs8",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:03",
+                "end": "00:15:00",
+                "title": "First infiltration",
+                "summary": "Parrot and Rekrap2 investigate the eight prisons and fail their initial End raid."
+              },
+              {
+                "start": "00:15:05",
+                "end": "00:33:30",
+                "title": "Atlantis prison",
+                "summary": "They rescue Derapchu from the underwater prison."
+              },
+              {
+                "start": "00:33:40",
+                "end": "01:08:25",
+                "title": "Jungle prison",
+                "summary": "They free another prisoner and encounter the upgraded prison's server-crashing defense."
+              },
+              {
+                "start": "01:08:30",
+                "end": "01:45:15",
+                "title": "Nether volcano",
+                "summary": "The volcano raid fails; Zam inadvertently reveals the Memory Ban defense."
+              },
+              {
+                "start": "01:45:20",
+                "end": "02:26:55",
+                "title": "Snow and End prisons",
+                "summary": "Fantst is freed but returns to a chunk ban; the team later rescues JumperWho."
+              },
+              {
+                "start": "02:27:00",
+                "end": "03:24:42",
+                "title": "Wifies rescued",
+                "summary": "With Kenadian's assistance they bypass the perimeter and free Wifies; Spoke escapes."
+              }
+            ],
+            "unresolved": [
+              [
+                "Guard identities",
+                "00:33:40",
+                "Several names require visual review."
+              ]
+            ]
+          },
+          "relatedIds": [
+            "empire-arc",
+            "zam-prison-network",
+            "chunk-ban",
+            "memory-ban"
+          ]
         },
         {
           "episodeKey": "J0Jj6A72OoE",
@@ -12106,7 +14124,8 @@ export const data = {
           "summary": "A trail left by Spoke leads Parrot and Wifies through the Zam Empire and a series of trials. Wifies takes a chunk ban so Parrot can learn the secret, only for Spoke to reveal that the quest was a setup.",
           "summarySource": "https://unstable-universe-mc.fandom.com/wiki/I_Uncovered_Minecraft%27s_Greatest_Secret",
           "relatedIds": [
-            "empire-arc"
+            "empire-arc",
+            "chunk-ban"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -12131,6 +14150,64 @@ export const data = {
                   "Wato1876"
                 ]
               }
+            ]
+          },
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:06:45",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "J0Jj6A72OoE",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:04:45",
+                "title": "The mysterious disc",
+                "summary": "A custom disc leads Parrot and Wifies into a trapped abandoned city; Parrot entrusts Wifies with his spyglass."
+              },
+              {
+                "start": "00:04:46",
+                "end": "00:16:40",
+                "title": "The lighthouse",
+                "summary": "They evade Zam and Wemmbu and decode the flashing lighthouse."
+              },
+              {
+                "start": "00:16:41",
+                "end": "00:28:45",
+                "title": "The void trap",
+                "summary": "Fishing rods help them escape the void and reach JumperWho's base."
+              },
+              {
+                "start": "00:28:46",
+                "end": "01:06:35",
+                "title": "The vault and labyrinth",
+                "summary": "They recover a compass from Zam's vault and negotiate escape from the maze."
+              },
+              {
+                "start": "01:06:36",
+                "end": "01:48:50",
+                "title": "The graveyard",
+                "summary": "They recover the turtle egg and solve an underwater puzzle."
+              },
+              {
+                "start": "01:48:51",
+                "end": "02:31:55",
+                "title": "The escape room",
+                "summary": "They survive Warden puzzles and escape the obsidian enclosure."
+              },
+              {
+                "start": "02:31:56",
+                "end": "03:06:45",
+                "title": "Wifies's sacrifice",
+                "summary": "Spoke's contest ends with Wifies imprisoned; Spoke also enters the ban."
+              }
+            ],
+            "unresolved": [
+              [
+                "Publication date",
+                "00:00:00",
+                "UTC May 18 versus wiki May 17; retain archive date."
+              ]
             ]
           }
         },
@@ -12861,7 +14938,9 @@ export const data = {
             "jepexx",
             "planetlord",
             "garlic-hamster",
-            "mapicc"
+            "mapicc",
+            "manepear",
+            "jumperwho"
           ],
           "wikiEpisodeNumber": 11,
           "articleVerifiedAt": "2026-12-12",
@@ -12870,7 +14949,9 @@ export const data = {
           "relatedIds": [
             "exploit-arc",
             "empire-arc",
-            "invisible-mafia-arc"
+            "invisible-mafia-arc",
+            "farm-coordinate-book",
+            "spoke-end-base"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -12899,6 +14980,70 @@ export const data = {
                   "wemmbumc"
                 ]
               }
+            ]
+          },
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "03:52:01",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "KyLqZkfv3BU",
+            "disclosure": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification. Individual report runtimes may differ from the batch master inventory; existing archive dates retained.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:10:45",
+                "title": "PlanetLord's stash",
+                "summary": "The pair investigates farm-produced resources and invisible attackers."
+              },
+              {
+                "start": "00:11:30",
+                "end": "00:23:30",
+                "title": "The stolen book",
+                "summary": "Spoke steals Squiddo's farm coordinates while Mapicc distracts her."
+              },
+              {
+                "start": "00:23:55",
+                "end": "00:40:25",
+                "title": "Early farms",
+                "summary": "They inspect damaged farms and encounter ManePear."
+              },
+              {
+                "start": "00:42:15",
+                "end": "01:04:35",
+                "title": "Jepexx's trading hall",
+                "summary": "The pair examines infrastructure as Ash becomes involved."
+              },
+              {
+                "start": "01:06:10",
+                "end": "01:31:55",
+                "title": "ManePear imprisoned",
+                "summary": "They trap ManePear at an ocean monument."
+              },
+              {
+                "start": "01:32:15",
+                "end": "02:11:15",
+                "title": "Sheep and JumperWho",
+                "summary": "Mapicc reportedly kills El Macho accidentally; they later trap JumperWho."
+              },
+              {
+                "start": "02:12:20",
+                "end": "03:07:10",
+                "title": "The copied book",
+                "summary": "ManePear escapes and Ash obtains the list."
+              },
+              {
+                "start": "03:07:20",
+                "end": "03:51:59",
+                "title": "Ash's betrayal",
+                "summary": "Wemmbu and Eggchan destroy the End base; the Mafia's involvement is revealed."
+              }
+            ],
+            "unresolved": [
+              [
+                "Conflicting master overview",
+                "00:00:00",
+                "Individual report describes farm raids and Ash's betrayal, not a Capital City robbery."
+              ]
             ]
           }
         },

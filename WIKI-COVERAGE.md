@@ -149,3 +149,7 @@ Added 25 detailed timestamped chapters and selected uncertainty notes to the fou
 ## Contributor research — entity reconciliation
 
 Integrated reports for episodes 1–4 and corrected episode 166 into 59 wiki entries, including 29 new canonical or provisional records. Added histories, affiliations, relationships, equipment, locations, items and shared arc evidence. Corrected Th4ra, Commander Underscore, TorrinTheTitan, Neverworm and Newtopia while preserving existing routes. Uncertain usernames, early death/debut claims and visual evidence remain pending; no wiki article marked complete and no artwork permissions inferred.
+
+## Contributor Batch 2 — episodes 5–15
+
+Added all eleven episode summaries or chapter supplements, 69 timestamped chapters, 13 new wiki entities and 68 entity history notes. Original IDs, archive dates and existing character statuses retained. Episode 14 uses archive umgRNJBOn7w for timestamps only. Master inventory and individual reports conflict; notes preserve uncertainty. Full source/visual verification and further entity reconciliation pending. Next episode: 16. Data-only release; coordinated version bump needed for cached clients.

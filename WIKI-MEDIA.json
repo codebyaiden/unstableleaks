@@ -5383,6 +5383,149 @@
       "approvalEvidence": null,
       "localPath": null,
       "verifiedAt": null
+    },
+    {
+      "id": "proton-arc",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=VSI12NnAnAY&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "proton",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "zam-prison-network",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "chunk-ban",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "memory-ban",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "treasure-hunters",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "spoke-end-base",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "farm-coordinate-book",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "quest-pantheons",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=ybh0HAC88MA&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "proton-pearl-launcher",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=umgRNJBOn7w&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "map-morse-code",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "honey-block-stasis",
+      "type": "illustration",
+      "source": "https://www.youtube.com/watch?v=olL0XFoPRZk&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
+    },
+    {
+      "id": "el-macho",
+      "type": "portrait",
+      "source": "https://www.youtube.com/watch?v=KyLqZkfv3BU&t=0s",
+      "url": null,
+      "permission": "unverified",
+      "license": null,
+      "approvalEvidence": null,
+      "localPath": null,
+      "verifiedAt": null
     }
   ]
 }
