@@ -27,3 +27,5 @@ Episode `research` can store a user-confirmed transcript report with explicit ac
 Contributor report chapters may be stored directly in `episode.research.chapters` as `{start,end,title,summary}`. Use `research.sourceVideoId` for all report timestamp links, particularly for reuploads; never replace the canonical video ID. Keep existing independently sourced summaries and canon notes intact. Treat report claims as provisional pending review.
 
 Contributor report findings can enrich wiki histories, equipment and affiliations using timestamped YouTube sources. Preserve visible evidence limitations and canonical routes. `additionalSources` links supporting evidence to existing events without duplicating shared chronology. Disputed reupload claims remain disputed.
+
+Optional goals/trivia: [{text,source}]; leadership: [{targetId,state,detail,source}]; trimSets: [{name,color,chest,detail,source}]. Trim illustrations are schematic, not exact textures. Never infer active roles from historical evidence. Current account body previews are not historical skins.

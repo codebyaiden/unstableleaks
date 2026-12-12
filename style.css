@@ -1956,3 +1956,5 @@ p{overflow-wrap:break-word}
 .skin-preview{margin-top:12px}.skin-preview img{display:block;height:180px;max-width:100%;object-fit:contain;image-rendering:pixelated}
 .trim-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}.trim-set{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}.trim-set summary{display:flex;flex-direction:column;gap:8px;text-align:center;min-height:44px}.trim-set p{font-size:14px;margin-top:10px}.armor-figure{display:grid;place-items:center;width:100%;height:118px}.armor-svg{width:64px;height:96px;stroke-linecap:square;stroke-linejoin:miter}
 @media(max-width:480px){.wiki-entity-preview{width:64px}.trim-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.filterbar button svg{width:16px;height:16px;flex:none}.filterbar button{display:inline-flex;align-items:center;gap:7px}.history-links .episode-views,.profile-episode-fact .episode-views,.entity-cover .episode-views{color:var(--muted);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
