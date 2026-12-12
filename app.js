@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.41';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.41';
+import { data } from './data.js?v=2.0.42';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.42';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -190,7 +190,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     if (!w.status || hideStatus(w)) return '';
     const s = w.status.toLowerCase(),
       type = s.includes('banned')
-        ? 'ban'
+        ? 'banned'
         : s.includes('dead') || s.includes('deceased')
           ? 'dead'
           : s === 'alive'
@@ -202,7 +202,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       '<span class="character-status status-' +
       type +
       '">' +
-      icon({ alive: 'alive', ban: 'ban', dead: 'skull', unknown: 'alert', other: 'alert' }[type]) +
+      icon({ alive: 'alive', banned: 'ban', dead: 'skull', unknown: 'alert', other: 'alert' }[type]) +
       e(w.status) +
       '</span>'
     );

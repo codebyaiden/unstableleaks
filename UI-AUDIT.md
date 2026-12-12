@@ -7,7 +7,7 @@ Scope: source-level audit of home, leaks, predictions, uploads, episode index an
 - Bottom navigation: inset dock with safe-area clearance, restrained moving active surface and small active accent; four primary links plus More retained. Reselecting the same route scrolls to the top without creating history entries. More remains accessible and closes with Escape.
 - Episode cards: small source creator avatars, readable three-line mobile titles without empty reserved space, compact metadata separators.
 - Filters: useful monochrome option glyphs, creator photos retained, long selection labels truncate cleanly; only chevron rotates.
-- Wiki: corrected banned-status icon key, contextual links in History biographies.
+- Wiki: preserved existing banned-status icon and styling; added contextual links in History biographies.
 - Preserve existing 16px search input (already avoids iOS zoom), valley artwork, all hero phrases/glyphs, research records, spoiler behavior, canonical URLs, statistics and example labels.
 
 ## Next visual QA
