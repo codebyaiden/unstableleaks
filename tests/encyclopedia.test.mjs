@@ -152,3 +152,18 @@ test('minor roles and named pets resolve in the episode archive without inferred
 });
 
 test('report findings extend wiki entity histories while preserving episode identities',()=>{for(const slug of ['spoke','wemmbu','parrot','underscore','th4ra','grim-nether-titan','tyrad','wonders'])assert(bySlug.get(slug).history.length,slug);assert(!byId.has('XyK-6IF3M50'));assert(!byId.get('FZcTjE_PdBU').characters.includes('ten'));assert(!bySlug.get('tyrad').status);});
+
+test('episode six preserves independent wiki evidence alongside contributor research',()=>{
+  const ep=byId.get('o8ocybrrdfw');
+  assert.equal(ep.summarySource,ep.source+'#Plot');
+  assert.equal(ep.research.sourceVideoId,ep.id);
+  const arc=bySlug.get('empire-arc');
+  for(const eventId of ['castle-attack-spoke-hunt','false-secret','spoke-chooses-chunk-ban']){
+    assert(arc.history.find(ch=>ch.eventId===eventId).episodeIds.includes(ep.id));
+  }
+  const minor=bySlug.get('pungi126');
+  assert(minor.source.endsWith('/Minor_Characters:_Miscellaneous'));
+  assert.equal(minor.debutEpisodeId,undefined);
+  assert.equal(minor.status,undefined);
+  assert.match(minor.description,/flashback/i);
+});

@@ -1000,7 +1000,8 @@ export const data = {
         "E5jfdzB6RnY",
         "J0Jj6A72OoE",
         "wbTIN42an0o",
-        "3N712OoF_FY"
+        "3N712OoF_FY",
+        "o8ocybrrdfw"
       ],
       "skinReference": "https://namemc.com/skin/e8e39aeae7221b72",
       "roster": {
@@ -4540,12 +4541,31 @@ export const data = {
           ]
         },
         {
+          "eventId": "castle-attack-spoke-hunt",
+          "title": "The attack on Zam’s castle turns the hunt into an alliance",
+          "summary": "Wemmbu finds that several of PrinceZam’s guards are already looking for Spoke. While he and Zam discuss working together, Mapicc ambushes them and a TNT attack wrecks the castle. Their search takes them to an End base, but they stop only some of Spoke’s allies; Spoke escapes.",
+          "season": "Season 1",
+          "episodeIds": [
+            "o8ocybrrdfw"
+          ],
+          "relatedIds": [
+            "wemmbu",
+            "princezam",
+            "mapicc",
+            "spoke",
+            "zam-empire"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/It%27s_Impossible_to_Catch_this_Player#Plot",
+          "verifiedAt": "2026-12-12"
+        },
+        {
           "eventId": "false-secret",
           "title": "Spoke’s secret quest is a trap",
           "summary": "Parrot and Wifies follow Spoke’s clues as Wemmbu and PrinceZam pursue the same lead. Wifies enters a chunk ban to let Parrot learn the answer. Spoke has orchestrated the trial as revenge rather than to reveal a secret. A chunk ban is not a death.",
           "season": "Season 1",
           "episodeIds": [
-            "J0Jj6A72OoE"
+            "J0Jj6A72OoE",
+            "o8ocybrrdfw"
           ],
           "relatedIds": [
             "parrot",
@@ -4555,6 +4575,28 @@ export const data = {
             "wemmbu"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc",
+          "verifiedAt": "2026-12-12",
+          "additionalSources": [
+            "https://unstable-universe-mc.fandom.com/wiki/It%27s_Impossible_to_Catch_this_Player#Plot"
+          ]
+        },
+        {
+          "eventId": "spoke-chooses-chunk-ban",
+          "title": "Spoke steps into the chess room’s chunk ban",
+          "summary": "Spoke, disguised during part of the chase, puts Wemmbu through the same parkour and maze that Parrot and Wifies have been investigating. The converging pursuit reaches a room built around a chessboard. Once Merffinn identifies an active chunk ban there, Spoke steps into it himself. This is a ban, not evidence that he dies.",
+          "season": "Season 1",
+          "episodeIds": [
+            "o8ocybrrdfw"
+          ],
+          "relatedIds": [
+            "wemmbu",
+            "spoke",
+            "princezam",
+            "parrot",
+            "wifies",
+            "chunk-ban"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/It%27s_Impossible_to_Catch_this_Player#Plot",
           "verifiedAt": "2026-12-12"
         },
         {
@@ -5042,7 +5084,8 @@ export const data = {
       ],
       "appearanceIds": [
         "wG9dbWNsems",
-        "s4Qm81fKfyk"
+        "s4Qm81fKfyk",
+        "o8ocybrrdfw"
       ],
       "verifiedAt": "2026-12-12",
       "roster": {
@@ -5948,7 +5991,8 @@ export const data = {
       "appearanceIds": [
         "wG9dbWNsems",
         "6dtNsa-MGs8",
-        "wbTIN42an0o"
+        "wbTIN42an0o",
+        "o8ocybrrdfw"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Fantst",
@@ -6339,7 +6383,8 @@ export const data = {
       "appearanceIds": [
         "_qc8ZF2KyeQ",
         "KyLqZkfv3BU",
-        "3N712OoF_FY"
+        "3N712OoF_FY",
+        "o8ocybrrdfw"
       ],
       "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification.",
       "history": [
@@ -9764,7 +9809,8 @@ export const data = {
         "vault-security"
       ],
       "appearanceIds": [
-        "s4Qm81fKfyk"
+        "s4Qm81fKfyk",
+        "o8ocybrrdfw"
       ],
       "latestAppearanceId": "s4Qm81fKfyk",
       "affiliations": [
@@ -11745,7 +11791,8 @@ export const data = {
       "description": "Reported vault guard; exact in-game spelling awaits visual review.",
       "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s",
       "appearanceIds": [
-        "s4Qm81fKfyk"
+        "s4Qm81fKfyk",
+        "o8ocybrrdfw"
       ],
       "relatedIds": [
         "vault-security",
@@ -11792,7 +11839,8 @@ export const data = {
       "description": "Reported vault guard named Sharkilz_ in the episode-three analysis.",
       "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s",
       "appearanceIds": [
-        "s4Qm81fKfyk"
+        "s4Qm81fKfyk",
+        "o8ocybrrdfw"
       ],
       "relatedIds": [
         "vault-security",
@@ -13091,6 +13139,135 @@ export const data = {
           "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
         }
       ]
+    },
+    {
+      "slug": "pungi126",
+      "name": "PUNGI126",
+      "kind": "Character",
+      "ign": "PUNGI126",
+      "role": "Minor character",
+      "description": "Appears in a flashback to Capitol City.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "2WusTNLmBpE"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list.",
+      "citations": {
+        "description": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous"
+      }
+    },
+    {
+      "slug": "homunculus1031",
+      "name": "Homunculus1031",
+      "kind": "Character",
+      "ign": "Homunculus1031",
+      "role": "Minor character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "8bvsM_u1Lh0"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list."
+    },
+    {
+      "slug": "flippindippinx",
+      "name": "FlippinDippinX",
+      "kind": "Character",
+      "ign": "FlippinDippinX",
+      "role": "Minor character",
+      "description": "The directory reports that FlippinDippinX was killed by MinuteTech’s trap at an End gateway.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "VBhOumCHKac"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list.",
+      "citations": {
+        "description": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous"
+      }
+    },
+    {
+      "slug": "duplicity",
+      "name": "Duplicity_",
+      "kind": "Character",
+      "ign": "Duplicity_",
+      "role": "Minor character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "iH-skNpydl4"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list."
+    },
+    {
+      "slug": "excavator3",
+      "name": "EXCAVATOR3",
+      "kind": "Character",
+      "ign": "EXCAVATOR3",
+      "role": "Minor character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "iH-skNpydl4"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list."
+    },
+    {
+      "slug": "davyjones7",
+      "name": "Davyjones7",
+      "kind": "Character",
+      "ign": "Davyjones7",
+      "role": "Minor character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "DwlWTKGUBoQ"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list."
+    },
+    {
+      "slug": "zerocycledemon3d",
+      "name": "ZeroCycleDEMON3D",
+      "kind": "Character",
+      "ign": "ZeroCycleDEMON3D",
+      "role": "Minor character",
+      "description": "The directory describes ZeroCycleDEMON3D raiding bases and pressing JackLIVE_XD to join alongside ApexPoint.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "941po3HH0fs"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list.",
+      "citations": {
+        "description": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous"
+      }
+    },
+    {
+      "slug": "macaronibaloney2",
+      "name": "Macaronibaloney2",
+      "kind": "Character",
+      "ign": "Macaronibaloney2",
+      "role": "Minor character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "tIWVas6rjZI"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list."
+    },
+    {
+      "slug": "expchan",
+      "name": "Expchan",
+      "kind": "Character",
+      "ign": "Expchan",
+      "role": "Minor character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Minor_Characters:_Miscellaneous",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "wbTIN42an0o"
+      ],
+      "evidenceNote": "Appearance listed in the wiki’s Miscellaneous minor-character directory. This is not a scene-by-scene review or a complete appearance list."
     }
   ],
   "events": [],
@@ -13881,7 +14058,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": [],
+          "characters": [
+            "flippindippinx"
+          ],
           "summary": "Hunting for rare elytras in the End, Wemmbu meets Baablu in a Stronghold, who claims a \"maniac\" guarding the End is stopping him from respawning the Ender Dragon for Lingering Potions. Wemmbu raids an old Spoke/Zam-era vault for End Crystals and battles the End's guardian, MinuteTech—only for Baablu and his true leader, Wemmbu's enemy Fantst, to betray and trap them both. Escaping into the Outer End Islands, MinuteTech reveals Baablu and Fantst's real plan: duping hundreds of Ender Dragons with pistons to funnel them to Spawn and destroy the server. After a desperate End City regear, Wemmbu and MinuteTech return to the main island, slay three duped Ender Dragons, rout Fantst's army, and spare a surrendering Baablu.",
           "summarySource": "https://www.youtube.com/watch?v=VBhOumCHKac",
           "archiveReport": {
@@ -13901,7 +14080,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": [],
+          "characters": [
+            "homunculus1031"
+          ],
           "summary": "loppezz asks Wemmbu—who owes her for a Totem of Undying—to help reclaim her Ice Mountain Civilization (Snow Civilization) near spawn after it was seized by Fantst and his team. When Wemmbu storms the mountain, Fantst threatens to detonate a massive TNT bomb rigged inside the walls if Wemmbu doesn't leave. Trying to play it safe for loppezz's sake, Wemmbu sneaks back in invisibly with her, gets briefly locked in an \"unbreakable\" prison cell by homunculus1031 (escaping by annoying the guard with a recorder), and attempts to flood the massive TNT chamber with water. After sneaking fails and Fantst brings in reinforcements, Wemmbu launches an all-out assault anyway. Fantst detonates the bomb, obliterating the entire Ice Mountain Civilization. Wemmbu kills homunculus1031 and breaks Fantst's gear, though Fantst escapes via stasis chamber—leaving Wemmbu to gift loppezz a full set of Netherite armor amid the ruins.",
           "summarySource": "https://www.youtube.com/watch?v=8bvsM_u1Lh0",
           "archiveReport": {
@@ -14477,7 +14658,8 @@ export const data = {
             "dione4k",
             "block-facts",
             "parrot",
-            "fantst"
+            "fantst",
+            "expchan"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -14590,7 +14772,7 @@ export const data = {
           "date": "2024-05-25",
           "source": "https://unstable-universe-mc.fandom.com/wiki/It%27s_Impossible_to_Catch_this_Player",
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
-          "verifiedAt": "2026-12-11",
+          "verifiedAt": "2026-12-12",
           "thumbnailRights": "unverified",
           "characters": [
             "wifies",
@@ -14602,7 +14784,14 @@ export const data = {
             "therealsquiddo",
             "jumperwho",
             "derapchu",
-            "mapicc"
+            "mapicc",
+            "jamato-p",
+            "flamefrags",
+            "realreeon",
+            "sharkilz",
+            "fantst",
+            "only-a-squid",
+            "manepear"
           ],
           "premise": "Wemmbu sets out for revenge. His target keeps slipping away.",
           "uploadNotes": {
@@ -14649,8 +14838,8 @@ export const data = {
             ]
           },
           "wikiEpisodeNumber": 6,
-          "summary": "Wemmbu allies with Zam to hunt Spoke, captures associates and eventually corners Spoke at the chunk-ban chamber.",
-          "summarySource": "https://www.youtube.com/watch?v=o8ocybrrdfw",
+          "summary": "Wemmbu teams up with PrinceZam to find Spoke after an attack wrecks the Empire’s castle. The hunt intersects with Parrot and Wifies’s scavenger hunt: both groups need a disc whose clue depends on a custom resource pack. Spoke leads Wemmbu through part of the hunt in disguise. The pursuit ends in a chess room, where Spoke steps into a chunk ban rather than being killed.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/It%27s_Impossible_to_Catch_this_Player#Plot",
           "research": {
             "type": "contributor-transcript-report",
             "duration": "03:00:12",
@@ -15151,7 +15340,8 @@ export const data = {
             "princezam",
             "minutetech",
             "theobaldthebird",
-            "yungyx"
+            "yungyx",
+            "pungi126"
           ],
           "summary": "After LettuceK pauses the Unstable SMP King election, declares himself interim leader, and abducts TheobaldTheBird (Theo) as leverage, ParrotX2 submits to imprisonment in LAW Prison. Freed during a mysterious power outage, Parrot tracks down Theo at Smuggler's Pass, exposes LettuceK's tyranny at the Northern Council, and survives a staged execution thanks to Deputy Ace's fatal defection. Fleeing to the ruins of District 13, Parrot recruits Horace_Altman, Fymada, and roughly 20–30 locals, raids a coastal LAW stronghold with Theo, and unites with SpokeIsHere, Wemmbu, FlameFrags, MinuteTech, PrinceZam, JumperWho, Mapicc, and Jaden_MAN. Together, the 2,500-player Battle of the Northern Council ends in a District 13 victory, LettuceK's surrender and life imprisonment, and ParrotX2's coronation as the first King of the Unstable SMP.",
           "summarySource": "https://www.youtube.com/watch?v=2WusTNLmBpE",
@@ -15336,7 +15526,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "wifies"
+            "wifies",
+            "davyjones7"
           ],
           "summary": "At their Capital City potion shop, ParrotX2 and TheobaldTheBird receive a book and lodestone compass from DragonMC_ leading to the Great Sea in search of Minecraft's Sunken Empire. After finding the first shrine already looted, they are captured by TheLobsterMan and the Ocean Rangers and locked inside the underwater Ranger Point prison (\"The Lobster Cage\") alongside Boomie_. Escaping with smuggled axolotls to clear Mining Fatigue, Parrot and Theo race both the Ocean Rangers and a mysterious invisible player (Wemmbu, using a voice changer) accompanied by Jaden_MAN through a chain of Pirate Speak clues, shipwrecks, and animal-guided mechanics. Following a philosophical rift with Theo over risking everything to save Boomie, Parrot and Boomie reach the Sunken Empire—where Wemmbu ambushes and kills Boomie to protect his secret identity, but spares Parrot and lets him keep the treasure after realizing Parrot does not know who he is.",
           "summarySource": "https://www.youtube.com/watch?v=DwlWTKGUBoQ",
@@ -15357,7 +15548,10 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": [],
+          "characters": [
+            "duplicity",
+            "excavator3"
+          ],
           "summary": "In a Capital City potion shop, DragonMC_ gives ParrotX2 and TheobaldTheBird (\"Theo\") a mysterious book signed by Verda—one of three early-server founders (Verda, MyraMoon, and Luma317) who built the hidden treasure city of Verdaria before vanishing. Riding their Happy Ghast Sky to the book's coordinates, Parrot and Theo find a bedrock-deep crater already excavated by hundreds of treasure hunters, until Parrot flies ~8,000 blocks straight up and discovers a floating shulker box above the build limit containing the first clue. Pursued by Boosfer and his bandit crew, Parrot and Theo follow the trail to a man-made lush cave with a mural of Verdaria and a trapped fox holding the second clue, which Parrot retrieves safely using a dispenser and food override (while Theo triggers the sculk-TNT trap for curiosity's sake). Solving a Pigpen + alphanumeric cipher (A=1–Z=26) leads them to an abandoned mining ravine inhabited solely by jagle, an old miner who reveals ClownPierce massacred the entire town years ago trying to extract Verdaria's location. Convinced Parrot genuinely wants to distribute the treasure to help players at Spawn, jagle hands over the next clue map. Cornered by Boosfer (Boosfer forcing Parrot at Theo's life-threat to solve the final jungle garden clue), they find Verda's execution chamber—where ClownPierce killed Verda when she refused to talk, leaving a seemingly incomplete final book. After Boosfer abandons the empty chamber, Parrot realizes \"the secret died with Verda\" and uncovers a hidden compass inside the execution chamber itself. Following the compass for days on Sky, Parrot and Theo finally discover the untouched lost kingdom of Verdaria and its secret underground vault—packed with hundreds of ore blocks, dozens of diamond and netherite sets, and Mending books—loading Sky's boat chests to carry the fortune home.",
           "summarySource": "https://www.youtube.com/watch?v=iH-skNpydl4",
           "archiveReport": {
@@ -16913,7 +17107,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": [],
+          "characters": [
+            "macaronibaloney2"
+          ],
           "summary": "Realizing invisible players have been stalking him across the Amplified biome for a week, SpokeIsHere lures two spies into a rigged fake secret base and kills them—uncovering a book proving he is under an active B.A.T. (Bounty Assassination Team) investigation led by JumperWho (code 168 and 11). After Leow0ok (Leo) drags Spoke back to B.A.T. HQ and swarms Spoke's fortress with spies, Spoke and Mapicc flee, infiltrate a spy outpost, kill another spy via a 100-boat wall trap to obtain coordinates to the Vault of Archives, and then ambush and steal the identity of spy Tim Chandler. Posing as Tim inside B.A.T. HQ, Spoke frames a random player (Macaroni Baloney) to clear his name with Jumper—only for Leo to track Spoke to Quackenstein123's family home (where the dead spies' Netherite armor is hidden) and issue a direct threat.",
           "summarySource": "https://www.youtube.com/watch?v=tIWVas6rjZI",
           "archiveReport": {
@@ -16953,7 +17149,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": [],
+          "characters": [
+            "zerocycledemon3d"
+          ],
           "summary": "Spoke and Mapicc discover a game-breaking 100% invisibility exploit—using compacted text-filled Shulker boxes to overload chunk data so player models fail to render, allowing them to wear full armor, hold items, and break blocks completely unseen. After trolling a small livestreamer named Jack (\"JackLive\") and rescuing him from notorious griefers ApexPoint and ZeroCycleDemon, Spoke and Mapicc use the exploit to raid ApexPoint's mountain bunker, haunt Squiddo's base, and save Jepexx and his horse Roxy from an ambush. When ApexPoint and ZeroCycleDemon retaliate by blowing up Spoke's secret base—and then learn to use the exact same invisibility exploit themselves—a chaotic invisible battle erupts at ApexPoint's fortress. Spoke tricks ApexPoint with a fake throne truce, kills him, takes his gear, and destroys the exploit machine so no one else can abuse it.",
           "summarySource": "https://www.youtube.com/watch?v=941po3HH0fs",
           "archiveReport": {

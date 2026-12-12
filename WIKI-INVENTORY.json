@@ -10236,9 +10236,17 @@
       "discovery": "AllPages 2",
       "status": "partially integrated",
       "redirectTo": null,
-      "lastInspected": null,
-      "sections": [],
-      "inspected": [],
+      "lastInspected": "2026-12-12",
+      "sections": [
+        "Infobox and episode guide",
+        "Plot",
+        "Gallery and trivia labels"
+      ],
+      "inspected": [
+        "Infobox and episode guide",
+        "Plot",
+        "Gallery and trivia labels"
+      ],
       "ids": [
         "o8ocybrrdfw",
         "empire-arc",
@@ -10246,11 +10254,11 @@
       ],
       "imported": [
         "o8ocybrrdfw: index metadata only",
-        "Contributor Batch 2: 5 episode chapters"
+        "Contributor Batch 2: 5 episode chapters",
+        "Independent Fandom plot review: corrected episode summary and linked Empire Arc events."
       ],
       "remaining": [
-        "review article, sources, media and linked pages",
-        "Verify report facts, metadata and visual identities"
+        "Check creator scenes, compare episode 5–7 chronology, triage gallery rights and article revision history."
       ],
       "links": [],
       "limitations": [],
@@ -12409,15 +12417,31 @@
       "namespace": 0,
       "classification": "minor directory",
       "discovery": "AllPages 2",
-      "status": "discovered",
+      "status": "partially integrated",
       "redirectTo": null,
-      "lastInspected": null,
-      "sections": [],
-      "inspected": [],
-      "ids": [],
-      "imported": [],
+      "lastInspected": "2026-12-12",
+      "sections": [
+        "Miscellaneous roster table and episode links"
+      ],
+      "inspected": [
+        "Miscellaneous roster table and episode links"
+      ],
+      "ids": [
+        "pungi126",
+        "homunculus1031",
+        "flippindippinx",
+        "duplicity",
+        "excavator3",
+        "davyjones7",
+        "zerocycledemon3d",
+        "macaronibaloney2",
+        "expchan"
+      ],
+      "imported": [
+        "Added nine named identities and resolved their episode listings; duplicated table rows not duplicated as profiles."
+      ],
       "remaining": [
-        "review article, sources, media and linked pages"
+        "Reconcile remaining table names, note-only appearances, statuses and exact aliases with linked episodes; review artwork permissions and revision history."
       ],
       "links": [],
       "limitations": [],
@@ -21622,10 +21646,11 @@
     }
   ],
   "resume": {
-    "next": "Minor Characters: Miscellaneous",
+    "next": "Minor Characters: Miscellaneous (remaining identities), then Kingdom of the Caves directory; episode #7 in chronological track",
     "deferred": "Arcs",
     "lastComplete": null,
-    "order": "Minor Characters links, character categories, early episodes from #6, remaining articles in list order. Keep redirects separate."
+    "order": "Minor Characters links, character categories, early episodes from #6, remaining articles in list order. Keep redirects separate.",
+    "chronologyNext": "Episode #7: I Broke into Minecraft's Most Secure Prison"
   },
   "reconciliation": {
     "unresolvedColumns": [

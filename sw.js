@@ -1,5 +1,5 @@
 // Keep cached modules and their HTML in the same release.
-const VERSION = '2.0.50';
+const VERSION = '2.0.51';
 const CACHE = 'unstableleaks-' + VERSION;
 const SHELL = [
   '/index.html',
