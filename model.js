@@ -74,10 +74,23 @@ export function relationRecord(v,type,resolve){
 export function groupRelations(w,resolve){
  const records=Array.isArray(w.relationships)&&w.relationships.length?w.relationships.map(r=>relationRecord(r,r.type||'connection',resolve)):[...(w.allies||[]).map(r=>relationRecord(r,'ally',resolve)),...(w.enemies||[]).map(r=>relationRecord(r,'enemy',resolve))];
  const groups=new Map();
- for(const r of records){const k=r.targetId||wikiKey(r.name);if(!k)continue;if(!groups.has(k))groups.set(k,{targetId:r.targetId,name:r.name,records:[]});const g=groups.get(k);if(!g.records.some(x=>x.type===r.type&&x.state===r.state&&x.detail===r.detail&&x.episodeId===r.episodeId))g.records.push(r);}
+ for(const r of records){const k=r.targetId||wikiKey(r.name);if(!k)continue;if(!groups.has(k))groups.set(k,{targetId:r.targetId,name:r.name,records:[]});const g=groups.get(k);const existing=g.records.find(x=>x.type===r.type&&x.state===r.state&&x.detail===r.detail&&x.episodeId===r.episodeId);if(existing){if(r.source&&!existing.sources.includes(r.source))existing.sources.push(r.source);}else g.records.push({...r,sources:r.source?[r.source]:[]});}
  return [...groups.values()];
 }
 export function profileEpisodes(w,channels,byId){
  return [...new Set([...(channels[w.slug]?.videos||[]).map(v=>v.id),...(w.appearanceIds||[])])].map(id=>byId.get(id)).filter(Boolean).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 }
 export function approvedMedia(m){return !!(m&&m.rights==='approved'&&/^\/assets\/[\w./-]+$/.test(m.src||'')&&!m.src.includes('..')&&/^https:\/\//.test(m.source||'')&&m.alt?.trim());}
+
+export function relationshipLabel({type,state,detail}){
+ const role=String(type||'connection').replace(/[-_]/g,' ').toLowerCase();
+ const note=(detail||'').trim();
+ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ if(/^later[, ]/i.test(note))return cap('later '+role+note.slice(5));
+ if(note&&!/^(former|current)$/i.test(note))return cap(note).replace(/, deceased\b/i,' · Deceased');
+ return cap((state==='former'||/^former$/i.test(note)?'former ':state==='current'||/^current$/i.test(note)?'current ':'')+role);
+}
+export function orderedRelationshipRecords(records){
+ const rank=r=>r.state==='current'||/^(current|later)\b/i.test(r.detail||'')?2:r.state==='former'?-1:0;
+ return [...records].sort((a,b)=>rank(b)-rank(a));
+}

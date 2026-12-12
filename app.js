@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.8';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia } from './model.js?v=2.0.8';
+import { data } from './data.js?v=2.0.9';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.9';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -144,6 +144,16 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     const glyph=w?.kind==='Character'?icon('people'):w?.kind==='Faction'?icon('shield'):w?.kind==='Location'?icon('image'):icon('book');
     return `<span class="mark" style="--mark-color:${e(color||D.channels[k]?.color||'#ddc8ad')}" aria-hidden="true">${approvedMedia(p)?'<img class="character-art" loading="lazy" decoding="async" src="'+e(p.src)+'" alt="">':'<span class="portrait-fallback">'+glyph+'<span>'+e(n.slice(0,2))+'</span></span>'}</span>`;
   };
+  const wikiColors = {'jaden-man':'#b3bdd8',eggchan:'#ead4a5',wifies:'#e1c9e9',lettucek:'#b4ca91',ashswagg:'#ceafd5',clownpierce:'#eda998',princezam:'#e7ca86'};
+  const wikiColor=(w)=>D.channels[w?.slug]?.color||wikiColors[w?.slug]||'#d5bfa6';
+  const wikiPortrait=(w,{hero=false,person=false}={})=>{
+    const valid=approvedMedia(w?.portrait),p=w?.portrait;
+    const fallback=w?.kind==='Character'||person
+      ? '<svg viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" opacity=".2" d="M6 3h12v2h2v12h-3v2H7v-2H4V5h2zM4 20h16v2H4z"/><path fill="currentColor" opacity=".7" d="M6 3h12v2H6zM4 5h2v12H4zm14 0h2v12h-2zM7 17h10v2H7zm1-7h2v2H8zm6 0h2v2h-2z"/></svg>'
+      : icon({Faction:'shield',Location:'image',Storyline:'book'}[w?.kind]||'book');
+    return '<span class="wiki-avatar" style="--portrait-color:'+e(wikiColor(w))+'"'+(hero&&!valid&&w?.kind==='Character'?' role="img" aria-label="Portrait unavailable"':'')+'><span class="wiki-avatar-fallback" aria-hidden="true">'+fallback+'</span>'+
+      (valid?'<img width="96" height="96" '+(hero?'loading="eager"':'loading="lazy"')+' decoding="async" src="'+e(p.src)+'" alt="'+(hero?e(p.alt):'')+'">':'')+'</span>';
+  };
   const button = (href, label, ic = '', kind = '') =>
     `<a class="button ${kind}" href="${e(href)}">${ic ? icon(ic) : ''}${e(label)}</a>`;
   const action = (name, label, ic = '', pressed) =>
@@ -194,7 +204,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     '" style="' +
     theme(D.channels[w.slug]) +
     '">' +
-    mark(w.name) +
+    wikiPortrait(w) +
     '<div class="grow"><span class="row-title">' +
     e(w.name) +
     '</span><span class="meta">' +
@@ -784,28 +794,32 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       ...(D.leaks.some(l=>l.creator===w.name||l.topic===w.name)?['Leaks']:[]),...(w.source?['Sources']:[])];
     if(profileTab==='Appearances')profileTab='Episodes';if(!tabs.includes(profileTab))profileTab='Overview';
     const role=guard()?(D.creators.some(x=>x[1]===w.slug)?'Protagonist':w.kind):w.role||w.kind;
-    return page('<div class="profile-page" data-kind="'+e(w.kind)+'" style="'+theme(c)+'"><div class="profile-top"><a class="backlink" href="/wiki">'+icon('back')+' Wiki</a><span class="small muted">'+e(w.kind)+'</span></div>'+
-      '<div class="profile-hero profile-banner"><div class="profile-identity"><div class="portrait">'+mark(w.name)+'</div><div class="profile-name"><h1>'+e(w.name)+'</h1>'+
+    return page('<article class="profile-page" data-kind="'+e(w.kind)+'" style="--wiki-tone:'+e(wikiColor(w))+';'+theme(c)+'"><div class="profile-top"><a class="backlink" href="/wiki">'+icon('back')+' Wiki</a>'+reveal()+'</div>'+
+      '<div class="profile-hero profile-banner"><div class="profile-identity"><div class="portrait">'+wikiPortrait(w,{hero:true})+'</div><div class="profile-name"><h1>'+e(w.name)+'</h1>'+
       (w.ign&&w.ign!==w.name?'<span class="profile-ign">'+e(w.ign)+'</span>':'')+(!guard()&&aliases.length?'<span class="profile-alias">'+e(aliases.join(' · '))+'</span>':'')+
       '<div class="profile-meta">'+statusMark(w)+'<span>'+e(role)+'</span></div>'+(!guard()&&w.condition?'<span class="condition">'+e(w.condition)+'</span>':'')+
-      '</div></div><div class="profile-actions">'+reveal()+(guard()?'<span class="small muted">Plot details are hidden</span>':'')+'</div></div>'+
-      '<div class="profile-info"><div class="profile-tab-sticky"><div class="profile-tabs" aria-label="Profile sections">'+tabs.map(t=>'<button data-profile-tab="'+e(t)+'" aria-pressed="'+(profileTab===t)+'">'+e(t)+'</button>').join('')+'</div></div><div id="profile-panel"></div></div></div>');
+      '</div></div></div>'+
+      '<div class="profile-info"><div class="profile-tab-sticky"><div class="profile-tabs" role="group" aria-label="Profile sections">'+tabs.map(t=>'<button data-profile-tab="'+e(t)+'" aria-pressed="'+(profileTab===t)+'">'+e(t)+'</button>').join('')+'</div></div><div id="profile-panel" aria-live="polite"></div></div></article>');
   }
   const protectedPanel=()=>'<div class="spoiler-panel">'+icon('lock')+'<h2>Spoiler-protected section</h2><p>Reveal spoilers to explore this part of the profile.</p>'+reveal()+'</div>';
   function relationCards(w){
-    return '<div class="relations-grid">'+groupRelations(w,findWiki).map(g=>{
+    return '<div class="relations-list">'+groupRelations(w,findWiki).map(g=>{
       const target=findWiki(g.targetId||g.name),url=target?'/wiki/'+target.slug:'https://unstable-universe-mc.fandom.com/wiki/Special:Search?query='+encodeURIComponent(g.name);
-      return '<article class="relation-card"><a class="relationship" href="'+e(url)+'"'+(target?'':' target="_blank" rel="noopener noreferrer"')+'>'+mark(g.name)+'<strong class="grow">'+e(g.name)+'</strong>'+icon(target?'arrow':'up')+'</a><div class="relation-records">'+g.records.map(r=>'<div class="relation-record"><span class="relation-chip '+e(r.type)+'">'+e(r.state==='former'?'Former '+r.type:r.state==='current'?'Current '+r.type:r.type)+'</span>'+(r.detail?'<span>'+e(r.detail)+'</span>':'')+(episodeById.has(r.episodeId)?episodeLink(episodeById.get(r.episodeId)):'')+profileSource(r.source)+'</div>').join('')+'</div></article>';
+      const [first,...older]=orderedRelationshipRecords(g.records),label=relationshipLabel(first);
+      const tone=/^(former|later)\b|rival|deceased/i.test(label)?'neutral':/enemy/i.test(label)?'enemy':first.type;
+      const links=r=>(episodeById.has(r.episodeId)?episodeLink(episodeById.get(r.episodeId)):'')+(r.sources||[]).map(x=>profileSource(x)).join('');
+      return '<article class="relation-card"><a class="relationship" href="'+e(url)+'"'+(target?'':' target="_blank" rel="noopener noreferrer"')+'>'+wikiPortrait(target,{person:true})+'<span class="grow relation-person"><strong>'+e(g.name)+'</strong><span class="relation-caption '+e(tone)+'">'+e(label)+'</span></span>'+icon(target?'arrow':'up')+'</a>'+
+        ((older.length||first.episodeId||first.sources?.length)?'<details class="relation-history" data-relation-key="'+e(g.targetId||wikiKey(g.name))+'"><summary>'+ (older.length?'Relationship history':'Evidence')+' '+icon('down')+'</summary><div>'+links(first)+older.map(r=>'<p>'+e(relationshipLabel(r))+' '+links(r)+'</p>').join('')+'</div></details>':'')+'</article>';
     }).join('')+'</div>'+citeFact(w,'relationships');
   }
   function affiliationList(rows){
-    return rows.map(r=>{const target=findWiki(r.targetId||r.name),url=target?'/wiki/'+target.slug:'https://unstable-universe-mc.fandom.com/wiki/Special:Search?query='+encodeURIComponent(r.name);return '<div><a class="relationship" href="'+e(url)+'"'+(target?'':' target="_blank" rel="noopener noreferrer"')+'><span class="grow"><strong>'+e(r.name)+'</strong>'+(r.detail?'<span class="relation-detail">'+e(r.detail)+'</span>':'')+'</span>'+icon(target?'arrow':'up')+'</a>'+profileSource(r.source)+'</div>';}).join('');
+    return rows.map(r=>{const target=findWiki(r.targetId||r.name),url=target?'/wiki/'+target.slug:'https://unstable-universe-mc.fandom.com/wiki/Special:Search?query='+encodeURIComponent(r.name);return '<div><a class="relationship" href="'+e(url)+'"'+(target?'':' target="_blank" rel="noopener noreferrer"')+'>'+wikiPortrait(target)+'<span class="grow"><strong>'+e(r.name)+'</strong>'+(r.detail?'<span class="relation-detail">'+e(r.detail)+'</span>':'')+'</span>'+icon(target?'arrow':'up')+'</a>'+profileSource(r.source)+'</div>';}).join('');
   }
   function overview(w){
     const c=D.channels[w.slug],aff=refs(w),former=aff.filter(r=>r.state==='former'),other=aff.filter(r=>r.state!=='former'),debut=episodeById.get(w.debutEpisodeId),latest=episodeById.get(w.latestAppearanceId),special=episodeById.get(w.latestSpecialAppearance?.id);
     const facts=[w.pronouns?['Pronouns',e(w.pronouns),'identity']:null,w.debut?['First appearance',debut?episodeLink(debut):e(w.debut),'debut']:null,latest&&latest.id!==debut?.id?['Latest documented appearance',episodeLink(latest),'latestAppearance']:null,special&&special.id!==latest?.id?['Special appearance',episodeLink(special)+' · '+e(w.latestSpecialAppearance.label),'latestAppearance']:null,w.knownFor?.length?['Known for',e([...new Set(w.knownFor.filter(n=>!aff.some(r=>wikiKey(r.name)===wikiKey(n))))].join(' · ')),'summary']:null].filter(x=>x&&x[1]&&(!guard()||x[0]==='Pronouns'));
     const factsHtml=facts.length?'<dl class="profile-facts">'+facts.map(([k,v,s])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd>'+citeFact(w,s)+'</div>').join('')+'</dl>':'';
-    if(guard())return '<div class="spoiler-panel"><h2>Discover '+e(w.name)+'</h2><p>Biography, affiliations and story details are hidden. You can still browse available spoiler-safe sections.</p>'+reveal()+'</div>'+factsHtml+(c?.videos?.length?section('Latest upload','/uploads/'+e(w.slug),videoCard(c.videos[0])):'');
+    if(guard())return '<div class="spoiler-panel spoiler-overview">'+icon('lock')+'<p>Story details are hidden.</p></div>'+factsHtml+(c?.videos?.length?section('Latest upload','/uploads/'+e(w.slug),videoRow(c.videos[0])):'');
     const related=[...new Map((w.relatedIds||[]).map(id=>findWiki(id)).filter(x=>x&&x.slug!==w.slug).map(x=>[x.slug,x])).values()],members=w.kind==='Faction'?D.wiki.filter(x=>x.kind==='Character'&&refs(x).some(r=>r.targetId===w.slug)):[];
     return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+e(w.description)+'</p>'+citeFact(w,'summary')+'</section>':'')+factsHtml+
     (aff.length?'<section class="profile-block"><h2>Affiliations</h2>'+affiliationList(other)+(former.length?'<details><summary>Former or disbanded groups '+former.length+' '+icon('down')+'</summary>'+affiliationList(former)+'</details>':'')+citeFact(w,'affiliations')+'</section>':'')+
@@ -830,15 +844,78 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     else if(profileTab==='Gallery')panel.innerHTML='<div class="profile-gallery">'+galleryRows(w).map(m=>'<figure><a href="'+e(m.src)+'" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="'+e(m.src)+'" alt="'+e(m.alt)+'"></a><figcaption>'+e(m.caption||m.alt)+' '+profileSource(m.source,'Credit')+'</figcaption></figure>').join('')+'</div>';
     else if(profileTab==='Sources')panel.innerHTML='<section class="profile-block"><h2>References</h2>'+profileSource(w.source,'Unstable Universe Wiki')+(w.verifiedAt?'<p class="small muted">Last checked '+e(date(w.verifiedAt))+'</p>':'')+'<p class="small muted">Adapted from the community wiki under <a href="'+e(D.encyclopediaAttribution.licenseUrl)+'" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. '+profileSource(w.source+'?action=history','Contributor history')+'</p>'+(approvedMedia(w.portrait)?profileSource(w.portrait.source,'Portrait credit'):'')+'</section>';
     else if(profileTab==='Leaks')panel.innerHTML=leakList(D.leaks.filter(l=>l.creator===w.name||l.topic===w.name));
+    groupProfileSources(panel);
     updateEpisodes(true);if(animate&&!reduced.matches&&panel.animate)panel.animate([{transform:'translateY(6px)'},{transform:'translateY(0)'}],{duration:180,easing:'cubic-bezier(.22,.75,.22,1)'});
   }
 
+  // Keep each fact reference in context while listing a repeated URL only once.
+  function groupProfileSources(panel) {
+    const byUrl = new Map();
+    for (const link of panel.querySelectorAll('.fact-source')) {
+      if (link.textContent.trim() !== 'Source') continue;
+      const url = link.href;
+      if (!byUrl.has(url)) byUrl.set(url, []);
+      byUrl.get(url).push(link);
+    }
+    const duplicates = [...byUrl].filter(([,refs])=>refs.length>1);
+    if (!duplicates.length) return;
+    const footer = document.createElement('div');
+    footer.className = 'profile-references';
+    footer.innerHTML = '<h3>Sources for this section</h3><ol></ol>';
+    const list = footer.querySelector('ol');
+    duplicates.forEach(([url,refs],i)=>{
+      const id='profile-ref-'+(i+1), li=document.createElement('li');
+      const source=refs[0].cloneNode(true);
+      source.textContent=new URL(url).pathname.split('/').at(-1).replace(/_/g,' ')||'Reference';
+      li.id=id;
+      li.tabIndex=-1;
+      li.append(source);
+      list.append(li);
+      for(const ref of refs){
+        ref.href='#'+id;
+        ref.removeAttribute('target');
+        ref.removeAttribute('rel');
+        ref.textContent='['+(i+1)+']';
+        ref.setAttribute('aria-label','Source '+(i+1));
+      }
+    });
+    panel.append(footer);
+  }
+
+  function syncProfileTabs(bar, move=false, animate=false) {
+    if (!bar) return;
+    const target = bar.querySelector('[aria-pressed="true"]');
+    if (move&&target&&(target.offsetLeft < bar.scrollLeft+6||target.offsetLeft+target.offsetWidth > bar.scrollLeft+bar.clientWidth-6))
+      bar.scrollTo({left:Math.max(0,target.offsetLeft-(bar.clientWidth-target.offsetWidth)/2),behavior:animate&&!reduced.matches?'smooth':'instant'});
+    const sticky = bar.parentElement;
+    sticky.classList.toggle('scroll-start',bar.scrollLeft>2);
+    sticky.classList.toggle('scroll-end',bar.scrollLeft+bar.clientWidth<bar.scrollWidth-2);
+  }
+  main.addEventListener('scroll',ev=>{
+    if(ev.target.classList?.contains('profile-tabs'))syncProfileTabs(ev.target);
+  },{capture:true,passive:true});
+  main.addEventListener('click',ev=>{
+    const ref=ev.target.closest('.fact-source[href^="#profile-ref-"]');
+    if(!ref)return;
+    const target=document.getElementById(ref.hash.slice(1));
+    if(!target)return;
+    ev.preventDefault();
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'});
+  });
+  main.addEventListener('load',ev=>{
+    if(ev.target.matches?.('.wiki-avatar img'))ev.target.classList.add('ready');
+  },true);
+  main.addEventListener('error',ev=>{
+    if(ev.target.matches?.('.wiki-avatar img'))ev.target.hidden=true;
+  },true);
   function syncSegments(animate = true) {
     for (const bar of main.querySelectorAll('.profile-tabs,.filterbar')) {
       if (bar.classList.contains('filterbar') && !bar.querySelector('[data-filter],[data-wiki-filter]'))
         continue;
       const b = bar.querySelector('[aria-pressed="true"]');
       if (!b || !b.offsetWidth) continue;
+      if(bar.matches('.profile-tabs'))syncProfileTabs(bar,true,animate);
       if (!animate) bar.classList.remove('segment-ready');
       bar.style.setProperty('--segment-x', b.offsetLeft + 'px');
       bar.style.setProperty('--segment-w', b.offsetWidth + 'px');
@@ -861,16 +938,6 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       main
         .querySelector('.profile-tab-sticky')
         ?.scrollIntoView({ block: 'start', behavior: reduced.matches ? 'instant' : 'smooth' });
-    } else {
-      const bar = target.parentElement;
-      if (
-        target.offsetLeft < bar.scrollLeft ||
-        target.offsetLeft + target.offsetWidth > bar.scrollLeft + bar.clientWidth
-      )
-        bar.scrollTo({
-          left: Math.max(0, target.offsetLeft - (bar.clientWidth - target.offsetWidth) / 2),
-          behavior: reduced.matches ? 'instant' : 'smooth',
-        });
     }
   }
   function search() {
@@ -1228,6 +1295,8 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       revealed,
       y: scrollY,
       focus: document.activeElement?.closest('a')?.getAttribute('href'),
+      profileScroll: $('#profile-panel') ? $('.profile-tabs')?.scrollLeft : undefined,
+      expandedRelations: [...main.querySelectorAll('.relation-history[open]')].map(n=>n.dataset.relationKey),
       fields: Object.fromEntries(
         [...main.querySelectorAll('input[id],select[id]')].map((n) => [n.id, n.value]),
       ),
@@ -1243,6 +1312,12 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     updateEpisodes(false, true);
     updateSearch();
     syncSegments(false);
+    if(Number.isFinite(s.profileScroll)&&$('.profile-tabs')) {
+      $('.profile-tabs').scrollLeft=s.profileScroll;
+      syncProfileTabs($('.profile-tabs'));
+    }
+    for(const details of main.querySelectorAll('.relation-history'))
+      details.open=s.expandedRelations?.includes(details.dataset.relationKey)||false;
     const link = [...main.querySelectorAll('a')].find((a) => a.getAttribute('href') === s.focus);
     link?.focus({ preventScroll: true });
     window.scrollTo({ top: s.y, behavior: 'instant' });
@@ -1545,6 +1620,14 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     }
   });
   document.addEventListener('keydown', (ev) => {
+    if(ev.target.matches?.('[data-profile-tab]')&&['ArrowLeft','ArrowRight','Home','End'].includes(ev.key)){
+      const buttons=[...main.querySelectorAll('[data-profile-tab]')],i=buttons.indexOf(ev.target);
+      const j=ev.key==='Home'?0:ev.key==='End'?buttons.length-1:(i+buttons.length+(ev.key==='ArrowLeft'?-1:1))%buttons.length;
+      ev.preventDefault();
+      selectProfileTab(buttons[j].dataset.profileTab);
+      buttons[j].focus({preventScroll:true});
+      return;
+    }
     if (route === '/search' && ['ArrowUp', 'ArrowDown'].includes(ev.key) && !menuOpen) {
       if (document.activeElement.id === 'global-search') {
         cancelAnimationFrame(searchFrame);
