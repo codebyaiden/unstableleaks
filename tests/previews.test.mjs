@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 test('fictional example reports have explicit labels and no fabricated evidence',()=>{
   const examples=data.leaks.filter(l=>l.status==='Example leak');
   assert(examples.length>=4);
-  for(const l of examples){assert(l.title.startsWith('Example:'));assert(l.body.startsWith('Fictional prototype scenario.'));assert(!l.source&&!l.evidence);}
+  for(const l of examples){assert(l.title.startsWith('Example:'));assert(l.body.startsWith('Fictional example scenario.'));assert(!l.source&&!l.evidence);}
   assert.equal(new Set(data.leaks.map(l=>l.id)).size,data.leaks.length);
 });
 test('episode preview fallback handles missing high quality assets',async()=>{

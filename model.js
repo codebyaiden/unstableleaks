@@ -129,3 +129,6 @@ export function loreSegments(value,entries){
 }
 export function wikiSubcategory(w){return w.kind==='Character'?(w.role||w.roster?.group||'Unclassified'):(w.role||w.kind);}
 export function accountBody(w,enabled=true){const head=accountHead(w,enabled);return head?head.replace('/avatar/','/body/').replace(/\/96$/,'/240'):null;}
+
+// Protagonists are the four indexed POV creators, not every featured or major character.
+export function isProtagonist(w,creators){return w?.kind==='Character'&&Array.isArray(creators)&&creators.some(([,slug])=>slug===w.slug);}

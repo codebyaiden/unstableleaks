@@ -36,3 +36,5 @@ Homepage messaging prioritizes the encyclopedia and episode archive, not predict
 Hero typography is invariant between phrases: two reserved rows, one viewport-responsive font size, no per-phrase shrinking. Small original pixel glyphs appear inline before each topic and share its semantic accent. Invisible Mafia uses white invisibility-effect-inspired art; the remaining colors follow each subject. Preserve the background, pause behavior and typewriter.
 
 Hero-specific refinement: Invisible Mafia uses a white and silver pixel humanoid inspired by the invisibility status effect; NULL uses a faceless black Minecraft head and near-black lettering edged in neutral silver. Neither changes the shared UI icon system.
+
+Do not display generic prototype labels on public pages. Keep accurate example-leak disclosures, source limitations and legal-review notices. Protagonist sections consistently use the four canonical POV creators; Jaden_MAN belongs to supporting cast. Hero TNT uses separate readable T-N-T pixel letters.

@@ -37,7 +37,7 @@ export const data = {
       "access": "public",
       "date": "2026-12-11",
       "summary": "A fictional screenshot report describes a return to a remote stronghold.",
-      "body": "Fictional prototype scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
+      "body": "Fictional example scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
       "spoiler": "No actual recording, sighting, source or event is claimed."
     },
     {
@@ -50,7 +50,7 @@ export const data = {
       "access": "public",
       "date": "2026-12-11",
       "summary": "A fictional recording tip mentions a map with unfamiliar coordinates.",
-      "body": "Fictional prototype scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
+      "body": "Fictional example scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
       "spoiler": "No actual recording, sighting, source or event is claimed."
     },
     {
@@ -63,7 +63,7 @@ export const data = {
       "access": "public",
       "date": "2026-12-11",
       "summary": "A fictional observer reports new construction near a previously explored area.",
-      "body": "Fictional prototype scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
+      "body": "Fictional example scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
       "spoiler": "No actual recording, sighting, source or event is claimed."
     },
     {
@@ -76,7 +76,7 @@ export const data = {
       "access": "public",
       "date": "2026-12-11",
       "summary": "A fictional clip report describes an unexplored vault.",
-      "body": "Fictional prototype scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
+      "body": "Fictional example scenario. A real report would require original, shareable evidence, a source, recording date, context and independent verification.",
       "spoiler": "No actual recording, sighting, source or event is claimed."
     },
     {

@@ -29,6 +29,13 @@ try{
    await page.emulateMedia({reducedMotion:'reduce'});
    await page.waitForFunction(()=>document.querySelector('#hero-topic')?.textContent==='Unstable Universe');
   }
+  await page.goto('http://127.0.0.1:4173/wiki');
+  await page.locator('.wiki-group').first().waitFor();
+  const leads=page.locator('.wiki-group').filter({has:page.getByRole('heading',{name:/^Protagonists/})});
+  assert.deepEqual((await leads.locator('a.wiki-entry').evaluateAll(els=>els.map(e=>e.getAttribute('href')))).sort(),['/wiki/flamefrags','/wiki/parrot','/wiki/spoke','/wiki/wemmbu']);
+  await page.goto('http://127.0.0.1:4173/wiki/jaden-man');
+  await page.locator('.profile-meta').waitFor();
+  assert.match(await page.locator('.profile-meta').textContent(),/Supporting character/);
   await page.goto('http://127.0.0.1:4173/episodes');
   await page.locator('#episode-results .episode-card').first().waitFor();
   const mobile=width<=900,nav=page.locator('#mobile-nav'),menu=page.locator('#menu'),trigger=page.locator(mobile?'#mobile-more':'#menu-button');

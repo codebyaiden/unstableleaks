@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.39';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.39';
+import { data } from './data.js?v=2.0.40';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.40';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -90,8 +90,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     profileTab = 'Overview',
     toastTimer = 0,
     menuOpen = false,
-    preview = false,
-    failures = 0;
+    preview = false;
   let revealed = false,
     compact = read('compact', false);
   const hideLifeStatus = () => prefs.hideSpoilers && !revealed;
@@ -208,6 +207,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       '</span>'
     );
   };
+  const protagonist = w=>isProtagonist(w,D.creators);
   const wikiRow = (w) =>
     '<a class="wiki-entry" href="/wiki/' +
     e(w.slug) +
@@ -218,7 +218,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     '<div class="grow"><span class="row-title">' +
     e(w.name) +
     '</span><span class="meta">' +
-    e(D.creators.some(([,slug])=>slug===w.slug) ? 'Protagonist' : w.directoryOnly ? (w.roster?.group||'Cast entry') : w.role || w.roster?.group || w.kind) +
+    e(protagonist(w) ? 'Protagonist' : w.directoryOnly ? (w.roster?.group||'Cast entry') : w.role || w.roster?.group || w.kind) +
     '</span>' +
     statusMark(w) +
     '</div><span class="entry-arrow">' +
@@ -608,7 +608,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   const heroGlyphs={
     universe:'<path fill="currentColor" d="M2 3h12v3h2v8H0V6h2z"/><path fill="#101112" opacity=".55" d="M0 8h16v6H0z"/><path fill="#fff" opacity=".28" d="M2 3h12v3H2z"/><path fill="currentColor" d="M2 8h3v3H2zm7 2h3v2H9z"/>',
     forge:'<path fill="currentColor" d="M1 3h14v3h-2v2H9v3h3v3H4v-3h3V8H3V6H1z"/><path fill="#fff" opacity=".35" d="M1 3h14v2H1z"/><path fill="#101112" opacity=".42" d="M4 12h8v2H4z"/>',
-    destroyer:'<path fill="currentColor" d="M2 2h12v12H2zM1 5h1v6H1zm13 0h1v6h-1z"/><path fill="#fff" opacity=".85" d="M2 5h12v6H2z"/><path fill="#41211c" d="M3 6h3v1H5v3H4V7H3zm4 0h1v1h1v3H8V8H7v2H6V6zm3 0h3v1h-1v3h-1V7h-1z"/>',
+    destroyer:'<path fill="#a94c3b" d="M1 1h14v14H1z"/><path fill="#f2a093" d="M1 1h14v2H1zM2 3h2v2H2zm4 0h2v2H6zm4 0h2v2h-2zM2 12h2v2H2zm4 0h2v2H6zm4 0h2v2h-2z"/><path fill="#fff0e5" d="M1 5h14v6H1z"/><path fill="#41211c" d="M2 6h3v1H4v3H3V7H2zM6 6h1v4H6zM8 6h1v4H8zM7 7h1v2H7zM10 6h3v1h-1v3h-1V7h-1z"/>',
     invisibility:'<path fill="#c9cdd4" d="M6 1h4v1h2v5h-2v1h2v1h2v2h1v4h-2v-4h-2v4H9v-4H7v4H5v-4H3v4H1v-4h1V9h2V8h2V7H4V2h2z"/><path fill="#f4f5f7" d="M6 2h4v1h1v3h-1v1H6V6H5V3h1zM5 9h6v2H9v3H7v-3H5z"/><path fill="#8d929d" d="M1 11h2v4H1zm12 0h2v4h-2zM5 13h2v2H5zm4 0h2v2H9z"/>',
     null:'<path fill="#92949a" d="M4 1h8v1h2v2h1v9h-2v2H3v-2H1V4h1V2h2z"/><path fill="#0b0b0d" d="M4 2h8v1h2v10h-2v1H4v-1H2V4h2z"/><path fill="#25262a" d="M4 2h8v1H4zm8 1h2v10h-2z"/><path fill="#080809" d="M4 4h8v8H4z"/>',
     story:'<path fill="currentColor" d="M1 2h5v1h2v1h1V3h2V2h4v11h-5v1H6v-1H1z"/><path fill="#101112" opacity=".6" d="M7 5h2v8H7zM3 5h3v1H3zm0 3h3v1H3zm7-3h3v1h-3zm0 3h3v1h-3z"/>'
@@ -632,12 +632,12 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe"><span class="hero-lead" aria-hidden="true">Know<span id="hero-prefix"></span></span><span class="hero-line" aria-hidden="true" style="--topic-color:${heroPhrases[0].color}"><span id="hero-topic-icon" class="hero-topic-icon">${heroGlyph(heroPhrases[0].glyph)}</span><span class="hero-topic" id="hero-topic">Unstable Universe</span></span></h1><p>Explore the characters, factions, history and episodes of Unstable Universe, from the beginning.</p><div class="hero-actions">${button('/wiki', 'Explore the wiki', 'book', 'primary')}${button('/episodes', 'Browse episodes', 'film', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe"><span class="hero-lead" aria-hidden="true">Know<span id="hero-prefix"></span></span><span class="hero-line" aria-hidden="true" style="--topic-color:${heroPhrases[0].color}"><span id="hero-topic-icon" class="hero-topic-icon">${heroGlyph(heroPhrases[0].glyph)}</span><span class="hero-topic" id="hero-topic">Unstable Universe</span></span></h1><p>Explore the characters, factions, history and episodes of Unstable Universe, from the beginning.</p><div class="hero-actions">${button('/wiki', 'Explore the wiki', 'book', 'primary')}${button('/episodes', 'Browse episodes', 'film', 'secondary')}</div></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
         D.wiki
-          .filter((w) => D.creators.some(([,slug])=>slug===w.slug))
+          .filter((w) => protagonist(w))
           .map(wikiRow)
           .join('') +
         '</div>',
@@ -689,7 +689,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   function archive() {
     return page(
       heading('Leaks', 'Reports, clearly labeled examples and community theories.') +
-        '<div class="prototype-notice"><strong>' + (D.leaks.some(isReport) ? 'About example leaks' : 'No real leak reports published yet.') + '</strong><p>Example leaks are fictional demonstrations. Theories and Discord discussions are not confirmed reports.</p></div>' +
+        '<div class="leak-notice"><strong>' + (D.leaks.some(isReport) ? 'About example leaks' : 'No real leak reports published yet.') + '</strong><p>Example leaks are fictional demonstrations. Theories and Discord discussions are not confirmed reports.</p></div>' +
         searchbox('leak-search', new URLSearchParams(location.search).get('q') || '', 'Search leaks…') +
         filterButtons(['All', 'Example leaks', 'Theories', 'Public', 'Discord exclusive'], filter, 'filter') +
         `<div class="browse-controls"><label class="browse-field">Creator <select id="creator-filter"><option value="All">All creators</option>${D.creators.map((c) => `<option ${creator === c[0] ? 'selected' : ''}>${e(c[0])}</option>`).join('')}</select></label><label class="browse-field">Verification<select id="verification"><option value="">Any status</option>${[...new Set(D.leaks.map(verification))].map((s) => '<option>' + e(s) + '</option>').join('')}</select></label><label class="browse-field">Order<select id="leak-order"><option>Newest</option><option>Oldest</option></select></label></div><div class="with-rail" style="margin-top:24px"><div><div id="leak-results" aria-live="polite"></div></div></div>`,
@@ -716,12 +716,12 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       .filter((x) => x.id !== l.id && (x.creator === l.creator || x.topic === l.topic))
       .slice(0, 3);
     return page(`<a class="backlink" href="/leaks">${icon('back')} Leaks</a><div class="with-rail"><article class="article"><div class="article-head"><div class="meta"><span class="${isLocked ? 'exclusive' : isExample(l) ? 'example-label' : l.status === 'Unconfirmed' ? 'warning' : ''} inline">${isLocked ? icon('lock') : ''}${e(verification(l))}</span><span>${e(l.creator)}</span><time datetime="${e(l.date)}">${date(l.date)}</time></div><h1>${e(titleOf(l))}</h1><div class="row">${action('save:' + l.id, saved.includes(l.id) ? 'Saved' : 'Save', 'bookmark', saved.includes(l.id))}${action('share:' + l.id, 'Share', 'share')}</div></div>
-${isExample(l) ? '<div class="prototype-notice"><strong>Fictional example, not a real leak</strong><p>No evidence, eyewitness or actual event is claimed.</p></div>' : ''}
+${isExample(l) ? '<div class="leak-notice"><strong>Fictional example, not a real leak</strong><p>No evidence, eyewitness or actual event is claimed.</p></div>' : ''}
 ${
   isLocked
     ? `<div class="evidence">${icon('lock')}<h2>Only on Discord</h2>${D.config.discordUrl ? button(D.config.discordUrl, 'Continue on Discord', 'up', 'primary') : '<p>The invite isn’t available yet.</p>'}</div>`
     : isExample(l)
-      ? `<p>${e(l.summary)}</p><p>${e(l.body)}</p><div class="prototype-notice"><strong>Evidence not available</strong><p>Demo only. Source, permission, date and authenticity must be checked before a real report is published.</p></div>`
+      ? `<p>${e(l.summary)}</p><p>${e(l.body)}</p><div class="leak-notice"><strong>Evidence not available</strong><p>A real report requires verified evidence, source permission, a recording date and authenticity checks.</p></div>`
     : `<p>${e(l.summary)}</p><p>${e(l.body)}</p>${l.spoiler && !l.spoiler.startsWith('No confirmed') ? '<p>' + e(l.spoiler) + '</p>' : ''}
 ${l.source ? button(l.source, 'Source', 'up') : ''}${gallery(l)}`
 }
@@ -808,7 +808,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if(!rows.length){el.innerHTML=empty('Nothing found','Try another name or clear your filters.');return;}
     const group=(title,items,k,limit=8)=>items.length?'<section class="wiki-group"><div class="section-head"><h2>'+e(title)+' <span class="count">'+items.length+'</span></h2>'+(items.length>limit?'<button class="wiki-category-link" data-wiki-filter="'+e(k)+'">View all '+icon('arrow')+'</button>':'')+'</div><div class="'+(title==='Protagonists'?'cast':'wiki-list directory')+'">'+items.slice(0,limit).map(wikiRow).join('')+'</div></section>':'';
     const overview=wikiFilter==='All'&&sub.value==='All'&&!q&&status==='All'&&role==='All'&&season==='All'&&sort==='default';
-    el.innerHTML=overview?group('Protagonists',rows.filter(w=>D.creators.some(c=>c[1]===w.slug)),'Character',4)+group('Characters',rows.filter((w) => w.kind === 'Character' && !D.creators.some(c=>c[1]===w.slug)),'Character',12)+
+    el.innerHTML=overview?group('Protagonists',rows.filter(w=>protagonist(w)),'Character',4)+group('Characters',rows.filter((w) => w.kind === 'Character' && !protagonist(w)),'Character',12)+
       ['Storyline','Faction','Location','Item','Artifact',...wikiKinds().filter(k=>!['All','Character','Storyline','Faction','Location','Item','Artifact'].includes(k))].map(k=>group(wikiTitle(k),rows.filter(w=>w.kind===k),k,6)).join(''):
       '<div class="results-count">'+Math.min(wikiLimit,rows.length)+' of '+rows.length+' entries</div><div class="wiki-list directory">'+rows.slice(0,wikiLimit).map(wikiRow).join('')+'</div>'+(rows.length>wikiLimit?'<div class="load-more"><button class="button" data-more-wiki>Load more '+icon('down')+'</button></div>':'');
   }
@@ -892,7 +892,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       ...(profileEpisodes(w,D.channels,episodeById).length?['Episodes']:[]),...(galleryRows(w).length?['Gallery']:[]),
       ...(w.archiveResearchCount?['Research']:[]),...(D.leaks.some(l=>l.creator===w.name||l.topic===w.name)?['Leaks']:[]),...(w.source?['Sources']:[])];
     if(profileTab==='Appearances')profileTab='Episodes';if(!tabs.includes(profileTab))profileTab='Overview';
-    const role=D.creators.some(x=>x[1]===w.slug)?'Protagonist':w.role||w.roster?.group||w.kind;
+    const role=protagonist(w)?'Protagonist':w.role||w.roster?.group||w.kind;
     const cover=entityEpisode(w);
     return page('<article class="profile-page" data-kind="'+e(w.kind)+'" style="--wiki-tone:'+e(wikiColor(w))+';'+theme(c)+'"><div class="profile-top"><a class="backlink" href="/wiki">'+icon('back')+' Wiki</a>'+(w.kind==='Character'&&w.status?reveal():'')+'</div>'+
       '<div class="profile-hero profile-banner entity-banner"><div class="profile-identity">'+(w.kind==='Character'?'<div class="portrait">'+wikiPortrait(w,{hero:true})+'</div>':'')+'<div class="profile-name"><span class="entity-kind">'+e(w.kind)+'</span><h1>'+e(w.name)+'</h1>'+
@@ -1069,7 +1069,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         '/wiki',
         '<div class="cast">' +
           D.wiki
-            .filter((w) => D.channels[w.slug])
+            .filter(protagonist)
             .map(wikiRow)
             .join('') +
           '</div>',
@@ -1192,10 +1192,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     );
   }
   function status() {
-    return page(
-      heading('Service status demo', 'These are simulated failures, not live service monitoring.') +
-        `<div class="empty" id="status-panel">${icon('alert')}<h2>${failures >= 3 ? 'Still having trouble' : 'We couldn’t load this leak'}</h2><p>${failures >= 3 ? 'Automatic retries have stopped. You can try manually or keep exploring.' : 'The sample request failed. Try again or return to available content.'}</p><div class="row">${action('retry', 'Try again', 'refresh')}${action('recover', 'Simulate recovery', 'check')}${button('/leaks', 'Explore leaks', 'arrow')}</div><p class="small muted">UL-503 · Simulated attempts: ${failures}</p></div>`,
-    );
+    return page(heading('Service status','Live service monitoring is not currently available.')+button('/','Return home','home'));
   }
   function missing() {
     return page(
@@ -1752,15 +1749,6 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       box.innerHTML = notification();
     } else if (type === 'close-dialog') {
       dialog.close();
-    } else if (type === 'retry') {
-      failures++;
-      rerender();
-    } else if (type === 'recover') {
-      failures = 0;
-      $('#status-panel').innerHTML =
-        icon('check') +
-        '<h2>We’re back</h2><p>Sample recovery successful.</p>' +
-        button('/leaks', 'Explore leaks', 'arrow');
     } else if (type === 'reset') {
       modal(
         'Reset local data',

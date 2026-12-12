@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {data} from '../data.js';
-import {accountHead,lifeStatusHidden} from '../model.js';
+import {accountHead,lifeStatusHidden,isProtagonist} from '../model.js';
 import {readFileSync} from 'node:fs';
 test('account heads are remote, explicitly sourced and never guessed from a roster name',()=>{
  const rows=data.wiki.filter(w=>w.kind==='Character');
@@ -18,7 +18,7 @@ test('spoiler mode hides only character status and leaves story and roster conte
  const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');
  assert(!app.includes('protectedPanel'));
  assert(!app.includes('guard()'));
- assert(app.includes("rows.filter((w) => w.kind === 'Character' && !D.creators.some"));
+ assert(app.includes("rows.filter((w) => w.kind === 'Character' && !protagonist(w)"));
 });
 
 test('character artwork references match the published source inventory and are not approved portraits',()=>{
@@ -30,3 +30,5 @@ test('character artwork references match the published source inventory and are 
  }
  assert(data.wiki.filter(w=>w.imageReference).length>=149);
 });
+
+test('only the four POV creators are protagonists; Jaden remains supporting cast',()=>{const protagonists=data.wiki.filter(w=>isProtagonist(w,data.creators));assert.deepEqual(protagonists.map(w=>w.slug).sort(),['flamefrags','parrot','spoke','wemmbu']);const j=data.wiki.find(w=>w.slug==='jaden-man');assert(!isProtagonist(j,data.creators));assert.match(j.role,/Supporting character/);const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');assert(app.includes('.filter(protagonist)'));assert(app.includes("group('Protagonists',rows.filter(w=>protagonist(w))"));});

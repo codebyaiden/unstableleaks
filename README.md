@@ -1,7 +1,7 @@
 # unstableleaks
 
 > [!NOTE]
-> This is an early prototype. Everything is still in development and subject to change. Leaks, predictions and other information may be placeholders for demonstration purposes.
+> UnstableLeaks is an independent Unstable Universe fan encyclopedia. Example leaks are fictional, predictions are speculative, and documented lore coverage is still being reviewed.
 
 ## About
 

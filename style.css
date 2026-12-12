@@ -496,7 +496,6 @@ main {
   color: white;
   text-shadow: none;
 }
-.prototype-note { display: block; margin-top: 20px; color: #e2dce5; font-size: 13px; }
 .hero-inner p {
   font-size: clamp(16px, 1.45vw, 21px);
   max-width: 38ch;
@@ -1489,8 +1488,8 @@ body:has(dialog[open]) {
 .episode-thumb:has(.youtube-thumb.ready:not([hidden])) .sprite,
 .episode-thumb:has(.youtube-thumb.ready:not([hidden])) .folio { visibility: hidden; }
 .example-label { color: #d0c2f4; font-weight: 650; }
-.prototype-notice { border: 0; border-radius: var(--radius); padding: 14px 18px; background: var(--surface); margin: 20px 0; }
-.prototype-notice p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+.leak-notice { border: 0; border-radius: var(--radius); padding: 14px 18px; background: var(--surface); margin: 20px 0; }
+.leak-notice p { color: var(--muted); font-size: 14px; margin-top: 6px; }
 #leak-results > .section { margin-top: 32px; }
 #leak-results > .section:first-child { margin-top: 0; }
 
@@ -1689,7 +1688,6 @@ p{overflow-wrap:break-word}
 .hero h1{max-width:14ch;margin:0 auto;font-size:clamp(38px,6.5vw,72px);letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
 .hero-inner p{font-size:clamp(16px,1.6vw,20px);color:var(--muted);max-width:42ch;margin:20px auto 28px}
 .hero-down{bottom:16px}
-.prototype-note{font-size:13px;color:var(--muted)}
 .feature-main,.cast .wiki-entry,.profile-page .profile-banner{background:var(--surface);border:0;border-radius:var(--radius);box-shadow:none}
 .cast .wiki-entry{padding:18px;gap:8px;min-height:0}
 .cast .wiki-avatar{margin:0 0 4px;width:clamp(56px,6vw,80px)}
@@ -1704,7 +1702,7 @@ p{overflow-wrap:break-word}
 .profile-intro p,.lore-history p,.episode-summary,.article p,.legal-copy p{max-width:68ch;line-height:1.65}
 .fact-source,.history-links a,.profile-references,.relation-history summary,.profile-facts dt,.profile-gallery figcaption{font-size:14px}
 .example-label{color:var(--text)}
-.prototype-notice{background:var(--surface);border:0}
+.leak-notice{background:var(--surface);border:0}
 .episode-thumb{background:var(--surface)}
 .episode-thumb .sprite{max-width:48px}
 @media(hover:hover){
@@ -2011,7 +2009,6 @@ svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrin
 .hero .hero-topic-icon[hidden]{display:none}
 .hero .hero-glyph{width:100%;height:100%;stroke:none;fill:none;filter:drop-shadow(0 2px 2px #0005)}
 .hero-inner p{color:#f1edf4;text-shadow:0 1px 8px #000}
-.hero .prototype-note{color:#e2dce5;text-shadow:0 1px 6px #000}
 @media(max-width:900px){.hero h1{--hero-type:clamp(21px,7.4vw,62px)}}
 @media(max-height:540px){.hero h1{--hero-type:clamp(20px,4.7vw,42px)}}
 
