@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.38';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.38';
+import { data } from './data.js?v=2.0.39';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.39';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -609,8 +609,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     universe:'<path fill="currentColor" d="M2 3h12v3h2v8H0V6h2z"/><path fill="#101112" opacity=".55" d="M0 8h16v6H0z"/><path fill="#fff" opacity=".28" d="M2 3h12v3H2z"/><path fill="currentColor" d="M2 8h3v3H2zm7 2h3v2H9z"/>',
     forge:'<path fill="currentColor" d="M1 3h14v3h-2v2H9v3h3v3H4v-3h3V8H3V6H1z"/><path fill="#fff" opacity=".35" d="M1 3h14v2H1z"/><path fill="#101112" opacity=".42" d="M4 12h8v2H4z"/>',
     destroyer:'<path fill="currentColor" d="M2 2h12v12H2zM1 5h1v6H1zm13 0h1v6h-1z"/><path fill="#fff" opacity=".85" d="M2 5h12v6H2z"/><path fill="#41211c" d="M3 6h3v1H5v3H4V7H3zm4 0h1v1h1v3H8V8H7v2H6V6zm3 0h3v1h-1v3h-1V7h-1z"/>',
-    invisibility:'<path fill="currentColor" d="M6 1h4v2h2v2h2v2h2v2h-2v2h-2v2h-2v2H6v-2H4v-2H2V9H0V7h2V5h2V3h2zm0 4H4v2H2v2h2v2h2v2h4v-2h2V9h2V7h-2V5h-2V3H6z"/><path fill="currentColor" opacity=".55" d="M7 5h2v6H7z"/>',
-    null:'<path fill="currentColor" opacity=".95" d="M3 2h10v2h2v10H1V4h2z"/><path fill="#17141e" d="M3 5h10v7H3z"/><path fill="currentColor" d="M4 7h3v2H4zm5 0h3v2H9z"/><path fill="#fff" opacity=".2" d="M3 2h10v2H3z"/>',
+    invisibility:'<path fill="#c9cdd4" d="M6 1h4v1h2v5h-2v1h2v1h2v2h1v4h-2v-4h-2v4H9v-4H7v4H5v-4H3v4H1v-4h1V9h2V8h2V7H4V2h2z"/><path fill="#f4f5f7" d="M6 2h4v1h1v3h-1v1H6V6H5V3h1zM5 9h6v2H9v3H7v-3H5z"/><path fill="#8d929d" d="M1 11h2v4H1zm12 0h2v4h-2zM5 13h2v2H5zm4 0h2v2H9z"/>',
+    null:'<path fill="#92949a" d="M4 1h8v1h2v2h1v9h-2v2H3v-2H1V4h1V2h2z"/><path fill="#0b0b0d" d="M4 2h8v1h2v10h-2v1H4v-1H2V4h2z"/><path fill="#25262a" d="M4 2h8v1H4zm8 1h2v10h-2z"/><path fill="#080809" d="M4 4h8v8H4z"/>',
     story:'<path fill="currentColor" d="M1 2h5v1h2v1h1V3h2V2h4v11h-5v1H6v-1H1z"/><path fill="#101112" opacity=".6" d="M7 5h2v8H7zM3 5h3v1H3zm0 3h3v1H3zm7-3h3v1h-3zm0 3h3v1h-3z"/>'
   };
   const heroPhrases=[
@@ -618,7 +618,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     {prefix:' about the',topic:'Forge',glyph:'forge',color:'#edbc87'},
     {prefix:' about the',topic:'World Destroyer',glyph:'destroyer',color:'#f2a093'},
     {prefix:' about the',topic:'Invisible Mafia',glyph:'invisibility',color:'#ffffff'},
-    {prefix:' about',topic:'NULL',glyph:'null',color:'#c2a9f3'},
+    {prefix:' about',topic:'NULL',glyph:'null',color:'#09090b'},
     {prefix:' the',topic:'whole story',glyph:'story',color:'#e9d3a0'},
   ];
   const heroGlyph=name=>'<svg viewBox="0 0 16 16" class="hero-glyph" aria-hidden="true" focusable="false" shape-rendering="crispEdges">'+heroGlyphs[name]+'</svg>';
@@ -660,7 +660,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       const p=heroPhrases[i],count=Math.max(0,pos-p.prefix.length);
       prefix.textContent=p.prefix.slice(0,pos);
       topic.textContent=p.topic.slice(0,count);
-      if(painted!==i){line.style.setProperty('--topic-color',p.color);glyph.innerHTML=heroGlyph(p.glyph);painted=i;}
+      if(painted!==i){line.style.setProperty('--topic-color',p.color);line.dataset.glyph=p.glyph;glyph.innerHTML=heroGlyph(p.glyph);painted=i;}
       glyph.hidden=count===0;
     };
     paint();

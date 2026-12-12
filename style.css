@@ -2014,3 +2014,6 @@ svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrin
 .hero .prototype-note{color:#e2dce5;text-shadow:0 1px 6px #000}
 @media(max-width:900px){.hero h1{--hero-type:clamp(21px,7.4vw,62px)}}
 @media(max-height:540px){.hero h1{--hero-type:clamp(20px,4.7vw,42px)}}
+
+/* NULL is intentionally black; the restrained neutral outline preserves contrast on the valley. */
+.hero .hero-line[data-glyph="null"] .hero-topic{-webkit-text-stroke:.035em #b7b8bd;paint-order:stroke fill;text-shadow:0 1px 5px #0008}

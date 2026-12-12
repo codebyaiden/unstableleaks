@@ -19,11 +19,12 @@ try{
    const metrics=()=>page.locator('.hero-line').evaluate(el=>({font:getComputedStyle(el).fontSize,height:el.getBoundingClientRect().height,top:el.getBoundingClientRect().top,body:document.documentElement.scrollWidth,viewport:innerWidth,fit:el.scrollWidth<=el.clientWidth+1}));
    const baseline=await metrics();
    await page.emulateMedia({reducedMotion:'no-preference'});
-   for(const [topic,color] of [['Forge','rgb(237, 188, 135)'],['World Destroyer','rgb(242, 160, 147)'],['Invisible Mafia','rgb(255, 255, 255)'],['NULL','rgb(194, 169, 243)'],['whole story','rgb(233, 211, 160)']]){
+   for(const [topic,color] of [['Forge','rgb(237, 188, 135)'],['World Destroyer','rgb(242, 160, 147)'],['Invisible Mafia','rgb(255, 255, 255)'],['NULL','rgb(9, 9, 11)'],['whole story','rgb(233, 211, 160)']]){
     await page.waitForFunction(t=>document.querySelector('#hero-topic')?.textContent===t,topic,{timeout:12000});
     const m=await metrics();assert.equal(m.font,baseline.font);assert.equal(m.height,baseline.height);assert.equal(m.top,baseline.top);assert(m.fit&&m.body<=m.viewport+1,'animated hero must fit mobile');
     assert.equal(await page.locator('#hero-topic').evaluate(el=>getComputedStyle(el).color),color);
     assert(await page.locator('#hero-topic-icon svg').isVisible());
+    if(topic==='NULL')assert(parseFloat(await page.locator('#hero-topic').evaluate(el=>getComputedStyle(el).webkitTextStrokeWidth))>0,'black lettering needs a visible edge');
    }
    await page.emulateMedia({reducedMotion:'reduce'});
    await page.waitForFunction(()=>document.querySelector('#hero-topic')?.textContent==='Unstable Universe');

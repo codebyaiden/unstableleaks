@@ -34,3 +34,5 @@ Owner-approved homepage identity is a deliberate exception to generic minimalism
 Homepage messaging prioritizes the encyclopedia and episode archive, not predictions of future releases. Preserve the typewriter, topic colors and local valley artwork; never promise complete independently verified lore merely because all indexed episode dossiers are imported.
 
 Hero typography is invariant between phrases: two reserved rows, one viewport-responsive font size, no per-phrase shrinking. Small original pixel glyphs appear inline before each topic and share its semantic accent. Invisible Mafia uses white invisibility-effect-inspired art; the remaining colors follow each subject. Preserve the background, pause behavior and typewriter.
+
+Hero-specific refinement: Invisible Mafia uses a white and silver pixel humanoid inspired by the invisibility status effect; NULL uses a faceless black Minecraft head and near-black lettering edged in neutral silver. Neither changes the shared UI icon system.
