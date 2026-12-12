@@ -248,7 +248,8 @@ export const data = {
         "story-chronology",
         "exploit-arc",
         "empire-arc"
-      ]
+      ],
+      "skinReference": "https://namemc.com/profile/Wemmbu.1"
     },
     {
       "slug": "parrot",
@@ -305,7 +306,8 @@ export const data = {
         "story-chronology",
         "exploit-arc",
         "empire-arc"
-      ]
+      ],
+      "skinReference": "https://namemc.com/profile/ParrotX2.1"
     },
     {
       "slug": "spoke",
@@ -364,7 +366,8 @@ export const data = {
         "story-chronology",
         "exploit-arc",
         "empire-arc"
-      ]
+      ],
+      "skinReference": "https://namemc.com/profile/SpokeIsHere.1"
     },
     {
       "slug": "flamefrags",
@@ -411,7 +414,8 @@ export const data = {
         "XbNyc7Azh7A",
         "E5jfdzB6RnY",
         "J0Jj6A72OoE"
-      ]
+      ],
+      "skinReference": "https://namemc.com/skin/e8e39aeae7221b72"
     },
     {
       "slug": "jaden-man",
@@ -588,7 +592,8 @@ export const data = {
           "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
         }
       ],
-      "biography": "Jaden wanted to build a pirate civilization that could hold its own against the server’s major powers. The wiki describes a calculating fighter who could be fiercely loyal after someone earned his trust. His change from Wemmbu’s enemy to one of his closest allies gives his later actions in the caves and the Far Lands a different meaning."
+      "biography": "Jaden wanted to build a pirate civilization that could hold its own against the server’s major powers. The wiki describes a calculating fighter who could be fiercely loyal after someone earned his trust. His change from Wemmbu’s enemy to one of his closest allies gives his later actions in the caves and the Far Lands a different meaning.",
+      "skinReference": "https://namemc.com/profile/Jaden_MAN.2"
     },
     {
       "slug": "eggchan",
@@ -763,7 +768,8 @@ export const data = {
           "state": "Previously borrowed",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
         }
-      ]
+      ],
+      "skinReference": "https://namemc.com/skin/2da19aa9be68c5f8"
     },
     {
       "slug": "wifies",
@@ -2977,6 +2983,260 @@ export const data = {
           "verifiedAt": "2026-12-12"
         }
       ]
+    },
+    {
+      "slug": "district-13",
+      "name": "District 13",
+      "kind": "Faction",
+      "description": "A resistance group formed around opposition to the Invisible Mafia. It was subsequently revived in the conflict with LAW.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/District_13",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/District_13"
+      },
+      "relatedIds": [
+        "mafia",
+        "law",
+        "parrot",
+        "spoke",
+        "wifies",
+        "invisible-mafia-arc"
+      ],
+      "appearanceIds": [
+        "ZBxGfg91HEY",
+        "x9-V64fR9sU"
+      ],
+      "history": [
+        {
+          "title": "The resistance bunker",
+          "summary": "Horace constructed a bunker near spawn. Parrot recruited additional players while the Mafia threatened the group.",
+          "episodeId": "ZBxGfg91HEY",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_SMP%3A_Doomsday"
+        },
+        {
+          "title": "Resistance to the Mafia",
+          "summary": "The group served as a gathering point for plans to break into the prison at spawn.",
+          "episodeId": "x9-V64fR9sU",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/The_End_of_the_Minecraft_Mafia"
+        },
+        {
+          "title": "A later revival",
+          "summary": "Parrot and Spoke were identified as leaders when the group reformed to oppose LAW.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/District_13"
+        }
+      ]
+    },
+    {
+      "slug": "zam-empire",
+      "name": "Zam Empire",
+      "kind": "Faction",
+      "description": "An early powerful faction led by PrinceZam. Its conflict with other players became a central thread of the early series.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Zam_Empire",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Zam_Empire"
+      },
+      "aliases": [
+        "PrinceZam Empire",
+        "The PrinceZam Empire"
+      ],
+      "relatedIds": [
+        "princezam",
+        "wemmbu",
+        "spoke"
+      ],
+      "history": [
+        {
+          "title": "Early cooperation",
+          "summary": "Wemmbu initially agreed to assist the empire against Spoke.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Zam_Empire"
+        },
+        {
+          "title": "The empire falls",
+          "summary": "The empire ultimately dissolved after internal and external conflict, including opposition from former associates.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/PrinceZam"
+        }
+      ]
+    },
+    {
+      "slug": "bounty-assassin-team",
+      "name": "Bounty Assassin Team",
+      "kind": "Faction",
+      "description": "A team featured in Season 2, connected to Spoke's undercover investigation and subsequent conflicts.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Bounty_Assassin_Team",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Bounty_Assassin_Team"
+      },
+      "aliases": [
+        "BAT"
+      ],
+      "relatedIds": [
+        "spoke",
+        "mapicc",
+        "leow0ok"
+      ],
+      "history": [
+        {
+          "title": "An undercover investigation",
+          "summary": "Spoke joined the group and investigated the theft of poison potions.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere/History"
+        }
+      ]
+    },
+    {
+      "slug": "spoke-galactic-empire",
+      "name": "Spoke Galactic Empire",
+      "kind": "Faction",
+      "description": "An empire established by Spoke during his storyline, distinct from the other kingdoms and resistance groups.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Spoke_Galactic_Empire",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere/History",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/Spoke_Galactic_Empire"
+      },
+      "relatedIds": [
+        "spoke"
+      ]
+    },
+    {
+      "slug": "wemmbu-civilization",
+      "name": "Wemmbu's Civilization",
+      "kind": "Faction",
+      "description": "An early civilization founded by Wemmbu and also known as the Grand Empire.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu%27s_Civilization",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu%27s_Civilization"
+      },
+      "aliases": [
+        "The Grand Empire",
+        "Wemmbu’s Civilization"
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "eggchan",
+        "zam-empire"
+      ]
+    },
+    {
+      "slug": "mapicc",
+      "name": "Mapicc",
+      "kind": "Character",
+      "description": "A close associate of Spoke whose story intersects with the Mafia resistance and the later conflict involving JamatoP.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
+      },
+      "relatedIds": [
+        "spoke",
+        "jamato-p",
+        "district-13",
+        "mafia"
+      ],
+      "appearanceIds": [
+        "x9-V64fR9sU"
+      ],
+      "history": [
+        {
+          "title": "Against the Mafia",
+          "summary": "Mapicc and Spoke investigated the prison at spawn and returned to District 13 to discuss their discoveries.",
+          "episodeId": "x9-V64fR9sU",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/The_End_of_the_Minecraft_Mafia"
+        },
+        {
+          "title": "The Far Lands",
+          "summary": "Spoke later found Mapicc in the company of JamatoP, who had attempted to separate the two friends.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "state": "unspecified",
+          "detail": "Close friend and teammate",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
+        }
+      ]
+    },
+    {
+      "slug": "jamato-p",
+      "name": "JamatoP",
+      "kind": "Character",
+      "description": "A supporting character who became an antagonist in Spoke's storyline.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/JamatoP",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/JamatoP"
+      },
+      "aliases": [
+        "Jamato"
+      ],
+      "relatedIds": [
+        "spoke",
+        "mapicc"
+      ],
+      "history": [
+        {
+          "title": "Mapicc and the Far Lands",
+          "summary": "JamatoP tried to keep Mapicc away from Spoke, but the two eventually encountered each other in the Far Lands.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
+        }
+      ]
+    },
+    {
+      "slug": "leow0ok",
+      "name": "Leow0ok",
+      "kind": "Character",
+      "description": "Also called Leo, a documented leader of the Bounty Assassin Team who became involved in conflict with Spoke.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Leow0ok",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Leow0ok"
+      },
+      "aliases": [
+        "Leo"
+      ],
+      "relatedIds": [
+        "bounty-assassin-team",
+        "spoke"
+      ],
+      "relationships": [
+        {
+          "targetId": "bounty-assassin-team",
+          "type": "leader",
+          "state": "unspecified",
+          "detail": "Documented leadership",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Leow0ok"
+        }
+      ]
+    },
+    {
+      "slug": "spawn",
+      "name": "Spawn",
+      "kind": "Location",
+      "description": "An early settlement area where several protagonists built homes, later becoming part of the Zam Empire's expansion.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Spawn",
+      "sourceAge": "Indexed wiki excerpts (approximately July 2026); live article access blocked. Partial historical coverage, not current-status verification.",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Spawn"
+      },
+      "relatedIds": [
+        "zam-empire",
+        "district-13",
+        "wemmbu",
+        "spoke",
+        "parrot"
+      ],
+      "history": [
+        {
+          "title": "Early settlements",
+          "summary": "Wemmbu, Spoke and Parrot built houses at spawn before the Zam Empire began expanding in the area.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Spawn"
+        }
+      ]
     }
   ],
   "events": [],
@@ -4897,7 +5157,8 @@ export const data = {
             "wifies",
             "ashswagg",
             "minutetech",
-            "theobaldthebird"
+            "theobaldthebird",
+            "mapicc"
           ],
           "relatedIds": [
             "invisible-mafia-arc"
