@@ -1,47 +1,51 @@
-import { data } from './data.js?v=2.0.32';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.32';
+import { data } from './data.js?v=2.0.33';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.33';
 const icons = {
-  search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
-  arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
-  up: '<path d="M7 17 17 7M7 7h10v10"/>',
-  down: '<path d="m6 9 6 6 6-6"/>',
-  back: '<path d="M20 12H5m6 6-6-6 6-6"/>',
-  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
-  bookmark: '<path d="M6 4h12v16l-6-4-6 4z"/>',
-  share: '<path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/>',
-  bell: '<path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12a2 2 0 0 0 4 0"/>',
-  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-  alert: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5m0 4h.01"/>',
-  image:
-    '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 18 5-5 3 3 4-5 4 6"/>',
-  close: '<path d="m6 6 12 12M18 6 6 18"/>',
-  check: '<path d="m5 12 4 4L19 6"/>',
-  book: '<path d="M12 5v15M3 4c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 2-2-2-5-3-9-2z"/>',
-  refresh: '<path d="M20 7v5h-5M4 17v-5h5M5 9a8 8 0 0 1 13-4l2 7M19 15a8 8 0 0 1-13 4l-2-7"/>',
-  wifi: '<path d="M3 8a15 15 0 0 1 18 0M6 12a10 10 0 0 1 12 0m-9 4a5 5 0 0 1 6 0m-3 4h.01"/>',
+  "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
+  "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
+  "up": "<path d=\"M6.5 17.5 17.5 6.5M8 6.5h9.5V16\"/>",
+  "down": "<path d=\"m6.5 9.5 5.5 5.5 5.5-5.5\"/>",
+  "back": "<path d=\"M19.5 12H5m5.5-5.5L5 12l5.5 5.5\"/>",
+  "lock": "<rect x=\"5.5\" y=\"10.5\" width=\"13\" height=\"10\" rx=\"2.5\"/><path d=\"M8 10.5V7a4 4 0 0 1 8 0v3.5\"/>",
+  "bookmark": "<path d=\"M7 3.8h10a1.8 1.8 0 0 1 1.8 1.8v14a.8.8 0 0 1-1.3.6L12 16.1l-5.5 4.1a.8.8 0 0 1-1.3-.6v-14A1.8 1.8 0 0 1 7 3.8Z\"/>",
+  "share": "<path d=\"M12 14V3.5m-4 4 4-4 4 4M6 10.5H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-1\"/>",
+  "bell": "<path d=\"M5 17.5h14c-1.2-1.5-2-3.4-2-6.5V9a5 5 0 0 0-10 0v2c0 3.1-.8 5-2 6.5ZM10 21h4\"/>",
+  "clock": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5v5l3 1.8\"/>",
+  "alert": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5v5M12 16.5h.01\"/>",
+  "image": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"3\"/><circle cx=\"8.5\" cy=\"9.5\" r=\"1.2\"/><path d=\"m4.5 17 4-4 3.2 3.2 3.5-4 4.3 4.8\"/>",
+  "close": "<path d=\"m6.5 6.5 11 11m0-11-11 11\"/>",
+  "check": "<path d=\"m5.5 12.5 4.2 4.2 8.8-9\"/>",
+  "book": "<path d=\"M12 6.2C9.8 4.7 7.2 4.2 4.5 4.8A1.3 1.3 0 0 0 3.5 6v11.8c0 .8.7 1.3 1.5 1.1 2.7-.6 4.9-.2 7 1.2 2.1-1.4 4.3-1.8 7-1.2.8.2 1.5-.3 1.5-1.1V6a1.3 1.3 0 0 0-1-1.2c-2.7-.6-5.3-.1-7.5 1.4ZM12 6.2v13.9\"/>",
+  "refresh": "<path d=\"M19.5 8.5A8 8 0 0 0 5.3 6.7L3.5 10m0-5v5h5m-4 5.5a8 8 0 0 0 14.2 1.8l1.8-3.3m0 5v-5h-5\"/>",
+  "wifi": "<path d=\"M3 8.5a14 14 0 0 1 18 0M6.2 12a9 9 0 0 1 11.6 0M9.3 15.5a4.2 4.2 0 0 1 5.4 0M12 19h.01\"/>",
+  "home": "<path d=\"m3.5 10 7-6.1a2.2 2.2 0 0 1 3 0l7 6.1M5.5 9v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9M10 20v-5a2 2 0 0 1 4 0v5\"/>",
+  "leaks": "<path d=\"M13.2 3.6 5.5 13a.8.8 0 0 0 .6 1.3h5.1l-.8 5.8a.6.6 0 0 0 1.1.5l7-9.5a.8.8 0 0 0-.6-1.3h-5.1l1.4-5.6a.6.6 0 0 0-1-.6Z\"/>",
+  "poll": "<path d=\"M4.5 19h15M7 15.5V10m5 5.5V5m5 10.5v-3\"/>",
+  "play": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"3.5\"/><path d=\"M10 9v6l5-3-5-3Z\"/>",
+  "people": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3.5 19v-1.5a5.5 5.5 0 0 1 11 0V19M16 5.2a3 3 0 0 1 0 5.6m1.5 3a4.5 4.5 0 0 1 3 4.2v1\"/>",
+  "ban": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"m6 6 12 12\"/>",
+  "alive": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"m8.5 12 2.3 2.5 4.7-5\"/>",
+  "skull": "<path d=\"M6 14.5a7.5 7.5 0 1 1 12 0v2.8h-3v2.2H9v-2.2H6z\"/><circle cx=\"9\" cy=\"10.8\" r=\".8\"/><circle cx=\"15\" cy=\"10.8\" r=\".8\"/>",
+  "shield": "<path d=\"M12 3.5c2.4 1.4 4.8 2.2 7.5 2.5v5c0 4.6-2.6 7.5-7.5 10-4.9-2.5-7.5-5.4-7.5-10V6C7.2 5.7 9.6 4.9 12 3.5Z\"/>",
+  "pin": "<path d=\"M19 10.5c0 4.5-4.9 8.8-6.4 10a1 1 0 0 1-1.2 0c-1.5-1.2-6.4-5.5-6.4-10a7 7 0 1 1 14 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.3\"/>",
+  "item": "<path d=\"m13 4.5 6.5 6.5-6.5 6.5-6.5-6.5L13 4.5ZM6.5 13.5l-3 3L7 20l3-3\"/>",
+  "artifact": "<path d=\"m12 3.5 8 4.5v8l-8 4.5L4 16V8l8-4.5ZM4 8l8 4.5L20 8m-8 4.5v8\"/>",
+  "spark": "<path d=\"M12 3.5 14 10l6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2 2-6.5Z\"/>",
+  "more": "<circle cx=\"5.5\" cy=\"12\" r=\"1\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"18.5\" cy=\"12\" r=\"1\"/>",
+  "settings": "<path d=\"M9.8 4.2 10.5 3h3l.7 1.2 1.4.8 1.5-.1 2.1 2.1-.1 1.5.8 1.4 1.1.7v3l-1.1.7-.8 1.4.1 1.5-2.1 2.1-1.5-.1-1.4.8-.7 1.1h-3l-.7-1.1-1.4-.8-1.5.1-2.1-2.1.1-1.5-.8-1.4L3 13.5v-3l1.1-.7.8-1.4-.1-1.5L6.9 4.8l1.5.1 1.4-.7Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
+  "discord": "<path d=\"M5.5 5.5c2-.9 4-.9 4-.9L10.5 6h3l1-1.4s2 0 4 .9c1.5 2.5 2.5 6.5 2.5 10.5a12 12 0 0 1-5.5 3l-1-2.2m-5 0-1 2.2a12 12 0 0 1-5.5-3c0-4 1-8 2.5-10.5ZM7.5 15.5c2.5 1.2 6.5 1.2 9 0\"/><path d=\"M8.5 11.5h.01m7 0h.01\"/>",
+  "upload": "<path d=\"M12 15.5V4m-4 4 4-4 4 4M4 14v4.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V14\"/>",
+  "film": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\"/><path d=\"M8 4.5v15m8-15v15M4 9.5h4m-4 5h4m8-5h4m-4 5h4\"/>",
+  "grid": "<rect x=\"4\" y=\"4\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"14\" y=\"4\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"4\" y=\"14\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"6\" height=\"6\" rx=\"1.5\"/>",
+  "list": "<path d=\"M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01\"/>",
+  "eye": "<path d=\"M3 12c2.4-4 5.4-6 9-6s6.6 2 9 6c-2.4 4-5.4 6-9 6s-6.6-2-9-6Z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>"
 };
-Object.assign(icons, {
-  home: '<path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/>',
-  leaks: '<path d="M13 2 4 14h7l-1 8 10-12h-7l1-8z"/>',
-  poll: '<path d="M4 19h16M7 15V8m5 7V4m5 11v-4"/>',
-  play: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
-  people:
-    '<circle cx="9" cy="8" r="3"/><path d="M3 19v-2a6 6 0 0 1 12 0v2m1-14a3 3 0 0 1 0 6m2 2a5 5 0 0 1 3 4v2"/>',
-  ban: '<circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/>',
-  alive: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
-  skull:
-    '<path d="M5 14a8 8 0 1 1 14 0v3h-3v4H8v-4H5z"/><circle cx="9" cy="11" r=".8"/><circle cx="15" cy="11" r=".8"/>',
-  shield: '<path d="m12 3 8 3v6c0 5-4 8-8 10-4-2-8-5-8-10V6z"/>',
-  pin: '<path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
-  item: '<path d="m14 3 7 7-7 7-7-7zM7 10l-4 4 7 7 4-4"/>',
-  artifact: '<path d="m12 3 8 5v8l-8 5-8-5V8zM4 8l8 5 8-5M12 13v8"/>',
-  spark: '<path d="m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/>',
-});
 function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate) {
   const $ = (s, root = document) => root.querySelector(s),
     main = $('#main'),
     menu = $('#menu'),
     menuButton = $('#menu-button'),
+    moreButton = $('#mobile-more'),
     footer = $('#footer'),
     dialog = $('#dialog');
   const e = (s) =>
@@ -50,7 +54,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c],
     );
   const icon = (n) =>
-    '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
     (icons[n] || icons.arrow) +
     '</svg>';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -123,6 +127,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     ['/settings', 'Settings'],
     ['/discord', 'Discord'],
   ];
+  const mobilePrimary = [['/','Home','home'],['/leaks','Leaks','leaks'],['/episodes','Episodes','film'],['/wiki','Wiki','book']];
+  const navIcons={'/':'home','/leaks':'leaks','/predictions':'poll','/uploads':'upload','/wiki':'book','/episodes':'film','/saved':'bookmark','/settings':'settings','/discord':'discord','/search':'search'};
   const legal = [
     ['/terms', 'Terms'],
     ['/privacy', 'Privacy'],
@@ -721,7 +727,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     return page('<div class="wiki-discover">'+heading('Wiki','Explore the people, places and stories of Unstable Universe.')+
       '<div class="wiki-summary"><span><strong>'+count+'</strong> Characters</span><a href="/episodes"><strong>'+allEpisodes.length+'</strong> Episodes '+icon('arrow')+'</a></div>'+
       (findWiki('story-chronology')?'<a class="chronology-feature" href="/wiki/story-chronology">'+icon('book')+'<span><strong>Follow the story</strong><span>Explore the chronology, from the beginning.</span></span>'+icon('arrow')+'</a>':'')+
-      '<div class="wiki-searchbar">'+searchbox('wiki-search','','Search names, aliases or factions…')+'<button class="button" data-action="compact">'+icon('book')+(compact?'Grid view':'List view')+'</button></div>'+
+      '<div class="wiki-searchbar">'+searchbox('wiki-search','','Search names, aliases or factions…')+'<button class="button" data-action="compact">'+icon(compact?'grid':'list')+(compact?'Grid view':'List view')+'</button></div>'+
       filterButtons(wikiKinds(),wikiFilter,'wiki-filter')+
       '<details class="wiki-refine"><summary>Refine results '+icon('down')+'</summary><div class="browse-controls">'+
       '<label class="browse-field">Status <select id="wiki-status"><option value="All">All statuses</option>'+[...new Set(D.wiki.filter(w=>w.kind==='Character').map(w=>w.status).filter(Boolean))].sort().map(s=>'<option>'+e(s)+'</option>').join('')+'</select></label>'+
@@ -1229,7 +1235,9 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       msg === 'Removed' ? 6500 : 2600,
     );
   }
-  function setMenu(open, restore = true) {
+  let menuTrigger=menuButton;
+  function setMenu(open, restore = true, trigger=null) {
+    if(trigger)menuTrigger=trigger;
     closeDropdown(false,true);
     menuOpen = open;
     document.body.classList.toggle('menu-open', open);
@@ -1238,19 +1246,19 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     footer.inert = open;
     $('#desktop-nav').inert = open;
     $('#search-icon').inert = open;
-    $('#mobile-nav').inert = open;
+    for(const link of $('#mobile-nav').querySelectorAll('a'))link.inert=open;
     $('#menu-backdrop').hidden = !open;
     $('#header .brand').inert = open;
     document.querySelector('.skip').inert = open;
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    for(const b of [menuButton,moreButton]){b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':b===moreButton?'More pages':'Open menu');}
+    moreButton.innerHTML=icon(open?'close':'more')+'<span>More</span>';
     if (open) {
       (
         [...menu.querySelectorAll('a')].find(
           (a) => a.getClientRects().length && a.hasAttribute('aria-current'),
         ) || [...menu.querySelectorAll('a')].find((a) => a.getClientRects().length)
       )?.focus({ preventScroll: true });
-    } else if (restore) menuButton.focus({ preventScroll: true });
+    } else if (restore) (menuTrigger.getClientRects().length?menuTrigger:moreButton.getClientRects().length?moreButton:menuButton).focus({preventScroll:true});
   }
   let chromeReady = false;
   function chrome() {
@@ -1262,41 +1270,20 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         if (current(a.getAttribute('href'))) a.setAttribute('aria-current', 'page');
         else a.removeAttribute('aria-current');
       }
+      moreButton.classList.toggle('section-current',!mobilePrimary.some(([p])=>current(p)));
       return;
     }
     $('#desktop-nav').innerHTML = nav
       .slice(1, 6)
       .map(([p, n]) => '<a href="' + p + '"' + attr(p) + '>' + n + '</a>')
       .join('');
-    const mobile = [
-      ['/', 'Home', 'home'],
-      ['/leaks', 'Leaks', 'leaks'],
-      ['/predictions', 'Predictions', 'poll'],
-      ['/uploads', 'Uploads', 'play'],
-      ['/wiki', 'Wiki', 'book'],
-    ];
-    $('#mobile-nav').innerHTML = mobile
-      .map(([p, n, i]) => '<a href="' + p + '"' + attr(p) + '>' + icon(i) + '<span>' + n + '</span></a>')
-      .join('');
-    menu.innerHTML = nav
-      .filter(([p]) => p != '/discord' || D.config.discordUrl)
-      .map(
-        ([p, n], i) =>
-          '<a style="--i:' +
-          i +
-          '" href="' +
-          p +
-          '"' +
-          attr(p) +
-          ' class="' +
-          (i > 0 && i < 6 ? 'main-menu-link' : '') +
-          '"><span>' +
-          n +
-          '</span>' +
-          icon('arrow') +
-          '</a>',
-      )
-      .join('');
+    $('#mobile-nav').insertAdjacentHTML('afterbegin',mobilePrimary.map(([p,n,i])=>'<a href="'+p+'"'+attr(p)+'>'+icon(i)+'<span>'+n+'</span></a>').join(''));
+    moreButton.innerHTML=icon('more')+'<span>More</span>';
+    moreButton.classList.toggle('section-current',!mobilePrimary.some(([p])=>current(p)));
+    menu.innerHTML=[['/search','Search'],...nav].filter(([p])=>p!='/discord'||D.config.discordUrl).map(([p,n])=>{
+      const primary=mobilePrimary.some(([path])=>path===p),desktop=nav.slice(1,6).some(([path])=>path===p)||p==='/search';
+      return '<a href="'+p+'"'+attr(p)+' class="'+(primary?'mobile-primary-link ':'')+(desktop?'main-menu-link':'')+'">'+icon(navIcons[p])+'<span>'+n+'</span></a>';
+    }).join('');
     footer.innerHTML =
       '<div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="/">unstable<span>leaks</span><small class="brand-domain">.com</small></a><p>An independent Unstable Universe fan site.</p></div><div class="footer-column"><strong>Explore</strong>' +
       nav
@@ -1573,8 +1560,8 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     }
     const b = ev.target.closest('button');
     if (!b) return;
-    if (b === menuButton) {
-      setMenu(!menuOpen);
+    if (b === menuButton || b === moreButton) {
+      setMenu(!menuOpen,true,b);
       return;
     }
     if (b.id === 'menu-backdrop') {
@@ -1805,7 +1792,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     }
     if (ev.key === 'Tab' && menuOpen) {
       const elements = [
-        menuButton,
+        menuTrigger,
         ...[...menu.querySelectorAll('a')].filter((a) => a.getClientRects().length),
       ];
       const first = elements[0],
@@ -1822,7 +1809,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   let resizeFrame;
   window.addEventListener('resize', () => {
     cancelAnimationFrame(resizeFrame);
-    resizeFrame = requestAnimationFrame(() => syncSegments(false));
+    resizeFrame = requestAnimationFrame(() => {if(menuOpen&&!menuTrigger.getClientRects().length)setMenu(false,false);syncSegments(false);});
   }, { passive: true });
   history.scrollRestoration = 'manual';
   window.addEventListener('scroll', onScroll, { passive: true });

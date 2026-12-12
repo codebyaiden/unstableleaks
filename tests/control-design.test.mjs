@@ -27,3 +27,10 @@ test('full viewport hero and enhanced controls preserve native filtering',()=>{
  assert(app.includes('data-head-fallback'));
  assert(!app.includes('startHero('));
 });
+
+test('mobile navigation exposes four primary routes and a reachable more button',()=>{
+ const app=readFileSync(new URL('../app.js',import.meta.url),'utf8'),html=readFileSync(new URL('../index.html',import.meta.url),'utf8'),css=readFileSync(new URL('../style.css',import.meta.url),'utf8');
+ assert(app.includes("const mobilePrimary = [['/','Home','home'],['/leaks','Leaks','leaks'],['/episodes','Episodes','film'],['/wiki','Wiki','book']]"));
+ assert(html.includes('id="mobile-more"'));assert(app.includes('b === menuButton || b === moreButton'));assert(app.includes("for(const link of $('#mobile-nav').querySelectorAll('a'))link.inert=open"));assert(css.includes('#menu .mobile-primary-link{display:none}'));
+ assert(css.includes('position:relative;inset:auto;z-index:1'));assert(css.includes('svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round'));
+});
