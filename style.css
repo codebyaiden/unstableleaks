@@ -1650,3 +1650,9 @@ body:has(dialog[open]) {
 .history-episodes{margin-block:8px 2px}
 .history-episodes a{gap:6px}
 .history-episodes svg{width:13px;height:13px;flex:none}
+
+/* Current-account heads retain crisp skin pixels; approved portraits keep their original rendering. */
+.wiki-avatar img.account-head{image-rendering:pixelated;object-fit:contain;padding:3px;box-sizing:border-box}
+.mark .wiki-avatar{width:100%;max-width:40px}
+.wiki-avatar img[hidden]{display:none}
+.wiki-avatar:has(img:not(.ready)) img:not(.ready){visibility:hidden}

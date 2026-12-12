@@ -131,3 +131,7 @@ The complete inventory remains open. The chronology starts before the first rele
 ## Character inventory and early cast batch · 2026-12-12 UTC
 
 The [character coverage inventory](WIKI-CHARACTERS.md) records 29 published character IDs (all partial) plus 14 named identities to verify. Nine new profiles derive from already-read live Season 1 pages, including the named pet Garlic Hamster and minor vault guard Tyrad. JamatoP, Mapicc and Leow0ok gained early plot and episode links. Verified portions were wired into arc history and episode casts; no new episode articles were reviewed for this batch and no ending status, actor identity, or portrait license was inferred. The archive stays at 166 episodes. Follow the character discovery queue and resume the chronology at episode 6. Do not replace either track with the other.
+
+## Character presentation and life-status controls
+
+All 199 character records are now browsable in the main character directory (four protagonists separately), including directory-level profiles. 27 profiles have current Minecraft account head preview configuration based on documented usernames or matching public account references; 0 have external directory image references. This does not establish artwork reuse rights, historical skin accuracy or live image availability. No third-party art was copied and no media approval records were changed. Spoiler hiding now applies only to character life-status badges and filtering; other information remains visible by design.

@@ -94,3 +94,11 @@ export function orderedRelationshipRecords(records){
  const rank=r=>r.state==='current'||/^(current|later)\b/i.test(r.detail||'')?2:r.state==='former'?-1:0;
  return [...records].sort((a,b)=>rank(b)-rank(a));
 }
+
+// Public account heads are remote references, not licensed local portraits or canonical historical skins.
+export function accountHead(w,enabled=true){
+  const p=w?.accountPreview;
+  if(!enabled||w?.kind!=='Character'||w.portrayedBy||!p?.source||!['documented-username','matching-public-account'].includes(p.kind)||!(/^[A-Za-z0-9_]{3,16}$/).test(p.account||''))return null;
+  return 'https://mc-heads.net/avatar/'+encodeURIComponent(p.account)+'/96';
+}
+export function lifeStatusHidden(w,hide,revealed=false){return !!(w?.kind==='Character'&&hide&&!revealed);}
