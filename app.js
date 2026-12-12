@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.18';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden } from './model.js?v=2.0.18';
+import { data } from './data.js?v=2.0.19';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.19';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -80,7 +80,6 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     creator = 'All',
     wikiFilter = 'All',
     profileTab = 'Overview',
-    heroTimer = 0,
     toastTimer = 0,
     menuOpen = false,
     preview = false,
@@ -148,12 +147,12 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   const wikiColors = {'jaden-man':'#b3bdd8',eggchan:'#ead4a5',wifies:'#e1c9e9',lettucek:'#b4ca91',ashswagg:'#ceafd5',clownpierce:'#eda998',princezam:'#e7ca86'};
   const wikiColor=(w)=>D.channels[w?.slug]?.color||wikiColors[w?.slug]||'#d5bfa6';
   const wikiPortrait=(w,{hero=false,person=false}={})=>{
-    const valid=approvedMedia(w?.portrait),p=w?.portrait,head=accountHead(w,prefs.showAccountHeads!==false),src=valid?p.src:head;
+    const valid=approvedMedia(w?.portrait),p=w?.portrait,head=accountHead(w,prefs.showAccountHeads!==false),channelArt=creatorAvatar(w,D.channels),src=valid?p.src:channelArt||head;
     const fallback=(w?.slug==='gambit'?sprite('wemmbu'):'') || (w?.kind==='Character'||person
       ? '<svg viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" opacity=".2" d="M6 3h12v2h2v12h-3v2H7v-2H4V5h2zM4 20h16v2H4z"/><path fill="currentColor" opacity=".7" d="M6 3h12v2H6zM4 5h2v12H4zm14 0h2v12h-2zM7 17h10v2H7zm1-7h2v2H8zm6 0h2v2h-2z"/></svg>'
       : icon({Faction:'shield',Location:'image',Storyline:'book',Item:'shield',Artifact:'shield'}[w?.kind]||'book'));
-    return '<span class="wiki-avatar" style="--portrait-color:'+e(wikiColor(w))+'"'+(hero&&!src&&w?.kind==='Character'?' role="img" aria-label="Portrait unavailable"':'')+(head&&!valid?' title="Current Minecraft account skin; may differ from the story"':'')+'><span class="wiki-avatar-fallback" aria-hidden="true">'+fallback+'</span>'+
-      (src?'<img width="96" height="96" '+(hero?'loading="eager"':'loading="lazy"')+' decoding="async" referrerpolicy="no-referrer"'+(!valid?' class="account-head"':'')+' src="'+e(src)+'" alt="'+(hero?e(valid?p.alt:w.name+' current account skin'):'')+'">':'')+'</span>';
+    return '<span class="wiki-avatar" style="--portrait-color:'+e(wikiColor(w))+'"'+(hero&&!src&&w?.kind==='Character'?' role="img" aria-label="Portrait unavailable"':'')+(!valid&&channelArt?' title="Official YouTube channel avatar"':head&&!valid?' title="Current Minecraft account skin; may differ from the story"':'')+'><span class="wiki-avatar-fallback" aria-hidden="true">'+fallback+'</span>'+
+      (src?'<img width="96" height="96" '+(hero?'loading="eager"':'loading="lazy"')+' decoding="async" referrerpolicy="no-referrer"'+(!valid?(channelArt?' class="creator-pfp"'+(head?' data-head-fallback="'+e(head)+'"':''):' class="account-head"'):'')+' src="'+e(src)+'" alt="'+(hero?e(valid?p.alt:w.name+(channelArt?' YouTube channel avatar':' current account skin')):'')+'">':'')+'</span>';
   };
   const button = (href, label, ic = '', kind = '') =>
     `<a class="button ${kind}" href="${e(href)}">${ic ? icon(ic) : ''}${e(label)}</a>`;
@@ -594,12 +593,12 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/search', 'Search', 'search', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1>Know what happens next.</h1><p>Explore the story, characters, episodes and latest discoveries from Unstable Universe.</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/wiki', 'Explore the wiki', 'book', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
         D.wiki
-          .filter((w) => D.channels[w.slug])
+          .filter((w) => D.creators.some(([,slug])=>slug===w.slug))
           .map(wikiRow)
           .join('') +
         '</div>',
@@ -611,48 +610,6 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         .map(wikiRow)
         .join('')}</div>`,
     )}${D.config.discordUrl ? section('Community', '', button(D.config.discordUrl, 'Join Discord', 'up')) : ''}</div>`;
-  }
-  function startHero() {
-    clearTimeout(heroTimer);
-    const prefix = $('#hero-prefix'),
-      topic = $('#hero-topic');
-    if (!prefix || !topic || reduced.matches || document.hidden) return;
-    const phrases = [
-      ['what happens next', '', '', ''],
-      ['about ', 'the Forge', '#edbc87', '#f3d6af'],
-      ['about the ', 'World Destroyer', '#aebce9', '#d2b1f1'],
-      ['before ', 'the next upload', '#b0d4ce', '#c7dff5'],
-    ];
-    let i = 0,
-      pos = phrases[0][0].length,
-      erasing = true;
-    const tick = () => {
-      if (!prefix.isConnected || reduced.matches) return;
-      if (document.hidden) return;
-      const [a, b, c, d] = phrases[i];
-      prefix.textContent = a.slice(0, pos);
-      prefix.parentElement.classList.toggle('long-phrase', a.length + b.length > 19);
-      topic.textContent = b.slice(0, Math.max(0, pos - a.length));
-      topic.style.setProperty('--topic-from', c);
-      topic.style.setProperty('--topic-to', d);
-      if (erasing) {
-        if (pos > 0) {
-          pos--;
-          heroTimer = setTimeout(tick, 24);
-        } else {
-          i = (i + 1) % phrases.length;
-          erasing = false;
-          heroTimer = setTimeout(tick, 180);
-        }
-      } else if (pos < a.length + b.length) {
-        pos++;
-        heroTimer = setTimeout(tick, 48);
-      } else {
-        erasing = true;
-        heroTimer = setTimeout(tick, 3200);
-      }
-    };
-    heroTimer = setTimeout(tick, 3200);
   }
   function archive() {
     return page(
@@ -920,6 +877,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   }
   function updateProfile(animate=false){
     const w=D.wiki.find(x=>route==='/wiki/'+x.slug),panel=$('#profile-panel');if(!w||!panel)return;
+    closeDropdown(false,true);
     if(profileTab==='Overview')panel.innerHTML=overview(w);
     else if(profileTab==='History')panel.innerHTML=(w.biography&&w.biography!==w.description?'<div class="profile-intro"><p>'+e(w.biography)+'</p>'+citeFact(w,'biography')+'</div>':'')+historyEntries(w)+(w.slug==='story-chronology'?linkedChapters(w):'');
     else if(profileTab==='Relationships')panel.innerHTML=relationCards(w);
@@ -929,7 +887,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     else if(profileTab==='Sources')panel.innerHTML='<section class="profile-block"><h2>References</h2>'+profileSource(w.source,w.directoryOnly?'All Members':'Unstable Universe Wiki')+(w.roster?'<p class="small muted">Cast directory checked '+e(date(D.memberDirectory.checkedAt))+' '+(w.directoryOnly?'':directoryLink())+' '+profileSource(w.roster.article,'Further reading')+'</p>':'')+(w.verifiedAt?'<p class="small muted">Last checked '+e(date(w.verifiedAt))+'</p>':'')+'<p class="small muted">Adapted from the community wiki under <a href="'+e(D.encyclopediaAttribution.licenseUrl)+'" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. '+profileSource(w.source.split('#')[0]+'?action=history','Contributor history')+'</p>'+(w.sourceAge?'<p class="small muted">'+e(w.sourceAge)+'</p>':'')+((/^https:\/\/namemc\.com\/(?:profile|skin)\/[\w.-]+$/).test(w.skinReference||'')?'<div><h3>Skin reference</h3>'+profileSource(w.skinReference,'View on NameMC')+'<p class="small muted">External reference; not a verified episode-specific skin or permission to reproduce the artwork.</p></div>':'')+(w.accountPreview?'<div><h3>Minecraft account</h3>'+profileSource(w.accountPreview.source,'Account reference')+' '+profileSource(accountHead(w),'Current account head')+'<p class="small muted">Current account appearance, not necessarily the character’s historical skin. Provided by MCHeads.</p></div>':'')+(w.imageReference?'<div><h3>Character artwork reference</h3>'+profileSource(w.imageReference.source,'Source directory')+' '+profileSource(w.imageReference.url,'View original image')+'<p class="small muted">External reference; reuse permission has not been established.</p></div>':'')+(approvedMedia(w.portrait)?profileSource(w.portrait.source,'Portrait credit'):'')+'</section>';
     else if(profileTab==='Leaks')panel.innerHTML=leakList(D.leaks.filter(l=>l.creator===w.name||l.topic===w.name));
     groupProfileSources(panel);
-    updateEpisodes(true);if(animate&&!reduced.matches&&panel.animate)panel.animate([{transform:'translateY(6px)'},{transform:'translateY(0)'}],{duration:180,easing:'cubic-bezier(.22,.75,.22,1)'});
+    updateEpisodes(true);enhanceSelects();if(animate&&!reduced.matches&&panel.animate)panel.animate([{transform:'translateY(6px)'},{transform:'translateY(0)'}],{duration:180,easing:'cubic-bezier(.22,.75,.22,1)'});
   }
 
   // Keep each fact reference in context while listing a repeated URL only once.
@@ -987,12 +945,6 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     target.focus({preventScroll:true});
     target.scrollIntoView({block:'nearest',behavior:reduced.matches?'instant':'smooth'});
   });
-  main.addEventListener('load',ev=>{
-    if(ev.target.matches?.('.wiki-avatar img'))ev.target.classList.add('ready');
-  },true);
-  main.addEventListener('error',ev=>{
-    if(ev.target.matches?.('.wiki-avatar img'))ev.target.hidden=true;
-  },true);
   function syncSegments(animate = true) {
     for (const bar of main.querySelectorAll('.profile-tabs,.filterbar')) {
       if (bar.classList.contains('filterbar') && !bar.querySelector('[data-filter],[data-wiki-filter]'))
@@ -1124,7 +1076,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       'Privacy Policy',
       'Draft pending legal review.',
       'Data on your device',
-      'Saved leaks, predictions and preferences are stored locally. The site does not currently use accounts, analytics, push subscriptions or ad scripts. Fonts and illustrations load from this site. Episode thumbnails are fetched from YouTube’s image service unless disabled in Settings; requests may disclose IP address and browser information to that service. Minecraft account head previews are loaded from MCHeads unless disabled in Settings. Requests may disclose IP address and browser information to that service. Hosting providers may process normal request logs.',
+      'Saved leaks, predictions and preferences are stored locally. The site does not currently use accounts, analytics, push subscriptions or ad scripts. Fonts and illustrations load from this site. Episode thumbnails are fetched from YouTube’s image service unless disabled in Settings; requests may disclose IP address and browser information to that service. Creator profile pictures use the previously configured YouTube channel image service. Minecraft account head previews are loaded from MCHeads unless disabled in Settings. Requests may disclose IP address and browser information to that service. Hosting providers may process normal request logs.',
     ],
     cookies: [
       'Cookie Policy',
@@ -1142,7 +1094,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       'Credits and attribution',
       'UnstableLeaks is an independent fan project.',
       'Sources',
-      'The community wiki is linked for reference. Character summaries are adapted from the Unstable Universe Wiki, with source links on each profile. See the wiki for contributor history and applicable CC BY-SA licensing. Episode thumbnails are YouTube-hosted previews associated with the linked creator videos, not artwork owned by UnstableLeaks. Current Minecraft account head previews are provided remotely by MCHeads; they are account references, not verified story-era portraits or artwork owned by UnstableLeaks. Third-party image references open their source externally. The landscape and item symbols are original illustrations, not episode footage or official Minecraft assets. Geist and Pixelify Sans are self-hosted from Fontsource under the SIL Open Font License.',
+      'The community wiki is linked for reference. Character summaries are adapted from the Unstable Universe Wiki, with source links on each profile. See the wiki for contributor history and applicable CC BY-SA licensing. Episode thumbnails are YouTube-hosted previews associated with the linked creator videos, not artwork owned by UnstableLeaks. The four protagonists’ channel avatars use their existing YouTube image URLs, with Minecraft account heads as a fallback. Current Minecraft account head previews are provided remotely by MCHeads; they are account references, not verified story-era portraits or artwork owned by UnstableLeaks. Third-party image references open their source externally. The landscape and item symbols are original illustrations, not episode footage or official Minecraft assets. Geist and Pixelify Sans are self-hosted from Fontsource under the SIL Open Font License.',
     ],
     contact: [
       'Contact',
@@ -1265,6 +1217,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     );
   }
   function setMenu(open, restore = true) {
+    closeDropdown(false,true);
     menuOpen = open;
     document.body.classList.toggle('menu-open', open);
     menu.inert = !open;
@@ -1346,8 +1299,101 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
   }
+
+  // Preserve native select values, IDs and change events; enhance presentation only.
+  let openSelect=null,closingPopup=null,selectSequence=0;
+  function closeDropdown(restoreFocus=false,immediate=false){
+    if(immediate&&closingPopup){closingPopup.remove();closingPopup=null;}
+    if(!openSelect)return;
+    const {trigger,popup}=openSelect;openSelect=null;
+    trigger.setAttribute('aria-expanded','false');trigger.removeAttribute('aria-controls');
+    if(restoreFocus&&trigger.isConnected)trigger.focus({preventScroll:true});
+    popup.inert=true;popup.setAttribute('aria-hidden','true');popup.classList.remove('is-open');
+    if(immediate||reduced.matches){popup.remove();return;}
+    if(closingPopup)closingPopup.remove();
+    closingPopup=popup;
+    setTimeout(()=>{popup.remove();if(closingPopup===popup)closingPopup=null;},190);
+  }
+  function refreshSelect(select){
+    const trigger=select.parentElement?.querySelector('.select-trigger');
+    if(!trigger)return;
+    trigger.querySelector('.select-value').textContent=select.selectedOptions[0]?.textContent||'Choose an option';
+    trigger.disabled=select.disabled;
+  }
+  function enhanceSelects(){
+    for(const select of main.querySelectorAll('.browse-field select')){
+      if(select.dataset.enhanced){refreshSelect(select);continue;}
+      const label=select.parentElement;
+      if(!label||label.tagName!=='LABEL')continue;
+      const field=document.createElement('div');field.className=label.className;field.hidden=label.hidden;
+      const caption=document.createElement('span');caption.className='select-caption';caption.id='select-label-'+(++selectSequence);
+      caption.textContent=[...label.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim();
+      const trigger=document.createElement('button');trigger.type='button';trigger.className='select-trigger';
+      trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
+      trigger.innerHTML='<span class="select-value"></span>'+icon('down');
+      trigger.querySelector('.select-value').id=caption.id+'-value';
+      trigger.setAttribute('aria-labelledby',caption.id+' '+caption.id+'-value');
+      label.replaceWith(field);field.append(caption,select,trigger);
+      select.hidden=true;select.tabIndex=-1;select.dataset.enhanced='true';select.setAttribute('aria-hidden','true');
+      refreshSelect(select);
+      trigger.addEventListener('click',()=>{if(openSelect?.select===select)closeDropdown(true);else showDropdown(select,trigger);});
+      trigger.addEventListener('keydown',ev=>{
+        if(['ArrowDown','ArrowUp','Home','End'].includes(ev.key)){ev.preventDefault();showDropdown(select,trigger,ev.key==='Home'?0:ev.key==='End'?-1:null);}
+      });
+      select.addEventListener('change',()=>refreshSelect(select));
+    }
+  }
+  function showDropdown(select,trigger,initial=null){
+    if(select.disabled||!select.options.length)return;
+    closeDropdown(false,true);
+    const popup=document.createElement('div');popup.className='select-popup';popup.id='select-popup-'+(++selectSequence);
+    popup.setAttribute('role','listbox');popup.setAttribute('aria-labelledby',trigger.getAttribute('aria-labelledby').split(' ')[0]);
+    const options=[...select.options].filter(o=>!o.hidden&&!o.disabled&&!o.parentElement?.disabled);
+    if(!options.length)return;
+    const nodes=options.map(option=>{
+      const row=document.createElement('button');row.type='button';row.tabIndex=-1;row.className='select-option';row.setAttribute('role','option');row.setAttribute('aria-selected',String(option.selected));
+      const label=document.createElement('span');label.textContent=option.textContent;row.append(label);
+      const check=document.createElement('span');check.className='select-check';check.innerHTML=icon('check');check.setAttribute('aria-hidden','true');row.append(check);
+      row.addEventListener('click',()=>{
+        const changed=select.value!==option.value;
+        select.value=option.value;refreshSelect(select);closeDropdown(true);
+        if(changed)select.dispatchEvent(new Event('change',{bubbles:true}));
+      });
+      return row;
+    });
+    popup.append(...nodes);document.body.append(popup);
+    const place=menuPlacement(trigger.getBoundingClientRect(),document.documentElement.clientWidth,window.innerHeight,Math.min(popup.scrollHeight+2,336));
+    Object.assign(popup.style,{left:place.left+'px',top:place.top+'px',width:place.width+'px',maxHeight:place.maxHeight+'px'});
+    popup.classList.toggle('opens-up',place.up);
+    openSelect={select,trigger,popup};
+    trigger.setAttribute('aria-expanded','true');trigger.setAttribute('aria-controls',popup.id);
+    // Force the closed frame before transitioning; no animation delays on keyboard access.
+    popup.getBoundingClientRect();popup.classList.add('is-open');
+    let index=initial===-1?nodes.length-1:initial===0?0:Math.max(0,options.findIndex(o=>o.selected));
+    const focusAt=i=>{index=Math.max(0,Math.min(i,nodes.length-1));nodes[index].focus({preventScroll:true});nodes[index].scrollIntoView({block:'nearest'});};
+    focusAt(index);
+    let typed='',typedAt=0;
+    popup.addEventListener('keydown',ev=>{
+      if(ev.key==='Escape'){ev.preventDefault();ev.stopPropagation();closeDropdown(true);return;}
+      if(ev.key==='Tab'){closeDropdown(true,true);return;}
+      const current=nodes.indexOf(document.activeElement);if(current>=0)index=current;
+      if(['ArrowDown','ArrowUp','Home','End'].includes(ev.key)){
+        ev.preventDefault();focusAt(ev.key==='Home'?0:ev.key==='End'?nodes.length-1:index+(ev.key==='ArrowDown'?1:-1));return;
+      }
+      if(ev.key.length===1&&ev.key!==' '&&!ev.ctrlKey&&!ev.metaKey&&!ev.altKey){
+        typed=Date.now()-typedAt>650?ev.key:typed+ev.key;typedAt=Date.now();
+        const match=options.findIndex(o=>o.textContent.trim().toLowerCase().startsWith(typed.toLowerCase()));
+        if(match>=0){ev.preventDefault();focusAt(match);}
+      }
+    });
+  }
+  document.addEventListener('pointerdown',ev=>{if(openSelect&&!openSelect.popup.contains(ev.target)&&!openSelect.trigger.contains(ev.target))closeDropdown(false);},true);
+  document.addEventListener('focusin',ev=>{if(openSelect&&!openSelect.popup.contains(ev.target)&&!openSelect.trigger.contains(ev.target))closeDropdown(false);});
+  window.addEventListener('resize',()=>closeDropdown(false,true),{passive:true});
+  window.addEventListener('scroll',ev=>{if(openSelect&&!openSelect.popup.contains(ev.target))closeDropdown(false,true);},{capture:true,passive:true});
+
   function render({ animate = false, focus = false } = {}) {
-    clearTimeout(heroTimer);
+    closeDropdown(false,true);
     main.innerHTML = content();
     if (animate && !reduced.matches && main.firstElementChild?.animate) {
       const heading = main.querySelector('.page-heading, .profile-top, .article-head, .episode-hero, .hero-inner') || main.firstElementChild;
@@ -1361,7 +1407,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     updateProfile();
     if (!$('#profile-panel')) updateEpisodes(true);
     syncSegments(false);
-    startHero();
+    enhanceSelects();
     const title = main.querySelector('h1')?.textContent || 'UnstableLeaks';
     document.title = route === '/' ? 'UnstableLeaks' : title + ' | UnstableLeaks';
     if (focus) main.focus({ preventScroll: true });
@@ -1390,6 +1436,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if (!s) return;
     for (const n of main.querySelectorAll('input[id],select[id]'))
       if (n.id in s.fields) n.value = s.fields[n.id];
+    enhanceSelects();
     episodeLimit = s.episodeLimit;
     updateWiki();
     updateArchive();
@@ -1749,18 +1796,6 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     cancelAnimationFrame(resizeFrame);
     resizeFrame = requestAnimationFrame(() => syncSegments(false));
   }, { passive: true });
-  document.addEventListener('visibilitychange', () => {
-    clearTimeout(heroTimer);
-    if (!document.hidden && route === '/') {
-      const prefix = $('#hero-prefix'), topic = $('#hero-topic');
-      if (prefix && topic) {
-        prefix.textContent = 'what happens next';
-        topic.textContent = '';
-        prefix.parentElement.classList.remove('long-phrase');
-        startHero();
-      }
-    }
-  });
   history.scrollRestoration = 'manual';
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('popstate', () =>
@@ -1772,17 +1807,6 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   window.addEventListener('online', connection);
   window.addEventListener('offline', connection);
   connection();
-  reduced.addEventListener('change', () => {
-    clearTimeout(heroTimer);
-    const p = $('#hero-prefix'),
-      t = $('#hero-topic');
-    if (p && t) {
-      p.parentElement.classList.remove('long-phrase');
-      p.textContent = 'what happens next';
-      t.textContent = '';
-      startHero();
-    }
-  });
   function nextThumbnail(img) {
     const qualities = ['maxresdefault', 'sddefault', 'hqdefault'];
     const next = Number(img.dataset.quality) + 1;
@@ -1810,6 +1834,8 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     (ev) => {
       if (ev.target instanceof HTMLImageElement) {
         if (ev.target.dataset.videoId) { nextThumbnail(ev.target); return; }
+        const fallback=ev.target.dataset.headFallback;
+        if(fallback){delete ev.target.dataset.headFallback;ev.target.classList.remove('creator-pfp','ready');ev.target.classList.add('account-head');ev.target.closest('.wiki-avatar')?.setAttribute('title','Current Minecraft account skin; may differ from the story');if(ev.target.alt)ev.target.alt=ev.target.alt.replace('YouTube channel avatar','current account skin');ev.target.src=fallback;return;}
         ev.target.hidden = true;
         ev.target.classList.remove('ready');
       }

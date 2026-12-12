@@ -102,3 +102,18 @@ export function accountHead(w,enabled=true){
   return 'https://mc-heads.net/avatar/'+encodeURIComponent(p.account)+'/96';
 }
 export function lifeStatusHidden(w,hide,revealed=false){return !!(w?.kind==='Character'&&hide&&!revealed);}
+
+export function creatorAvatar(w,channels){
+  if(!['wemmbu','parrot','spoke','flamefrags'].includes(w?.slug))return null;
+  const url=channels?.[w.slug]?.avatar;
+  return /^https:\/\/yt3\.(?:ggpht|googleusercontent)\.com\/[A-Za-z0-9_=.-]+$/.test(url||'')?url:null;
+}
+export function menuPlacement(rect,viewportWidth,viewportHeight,desiredHeight,minWidth=192){
+  const margin=12,gap=6;
+  const width=Math.max(1,Math.min(Math.max(rect.width,minWidth),viewportWidth-2*margin));
+  const below=Math.max(0,viewportHeight-rect.bottom-gap-margin),above=Math.max(0,rect.top-gap-margin);
+  const up=below<desiredHeight&&above>below;
+  const maxHeight=Math.max(1,Math.min(desiredHeight,up?above:below));
+  const top=Math.max(margin,Math.min(viewportHeight-margin-maxHeight,up?rect.top-gap-maxHeight:rect.bottom+gap));
+  return {width,left:Math.max(margin,Math.min(rect.left,viewportWidth-margin-width)),top,maxHeight,up};
+}

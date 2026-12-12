@@ -1,0 +1,15 @@
+# UnstableLeaks design system
+
+A restrained, dark, editorial Minecraft fan encyclopedia. Use the existing Geist face for readable interface and body text, and Pixelify Sans sparingly for game-specific item labels and episode numbering. Do not add a typeface merely to satisfy a checklist.
+
+- Neutral near-black background (#101112), opaque surface (#1a1c1e), raised control (#282a2d), readable foreground (#f1f0ee), muted foreground (#afb1ba), warm accent (#e8ad85) for focus and meaningful links only. Creator colors identify creators, not entire glowing panels.
+- Use 12px controls, 16px popovers, modestly rounded cards, and pills only where they communicate selection or a switch. No glass, colored edge stripes, decorative grids, spotlight gradients or wide shadows.
+- Body and interactive text 15–16px, supporting text 13–14px, readable paragraph measure; clear heading hierarchy and balanced wrapping. Use ordinary sentence case.
+- Shared dropdowns retain native select values and events, with a custom opaque popup, checkmarks, keyboard navigation, reduced-motion support and viewport-aware placement. Search, status, cast group and other filters keep their existing semantics.
+- The home hero fills the usable viewport above mobile navigation. Stable headline, clear actions, no looping typewriter. Use meaningful source imagery if available; avoid illustrative placeholders as decorative backgrounds.
+- Reuse the four existing YouTube channel avatars and retain current-account head and neutral fallback behavior. No new artwork approval is implied.
+- Motion communicates state: 140–220ms non-elastic transitions; disable nonessential motion when requested.
+
+## Review scope
+
+Reviewed the full 68-item Impeccable slop catalog (https://impeccable.style/slop/) and the existing global CSS and interaction code. Removed the evident ambient background treatments, colored side border, oversized hero caps, tiny labels, animated headline and redundant hero illustration; refreshed menus, search, navigation, filters, tabs, switches, cards and character portraits. Preserved the actual encyclopedia, routes and spoiler policy. Existing meaningful game-item illustrations, thumbnail fallbacks and a thin chronological timeline line are intentionally retained. Browser-only issues (clipping, actual wrapping, focus behavior, contrast in context, layout at all sizes) require browser verification; this document is not a claim that every catalog item has been automatically scanned or passed.
