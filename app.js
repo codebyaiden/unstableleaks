@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.49';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.49';
+import { data } from './data.js?v=2.0.50';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.50';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -438,7 +438,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
 
   let researchCatalogPromise=null;
   function getResearchCatalog(){
-    if(!researchCatalogPromise)researchCatalogPromise=fetch('/research/catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(r=>{if(r.schema!==1||!Array.isArray(r.entries)||!Array.isArray(r.documents)||!Array.isArray(r.episodes))throw Error('Invalid archive');return r;}).catch(err=>{researchCatalogPromise=null;throw err;});
+    if(!researchCatalogPromise)researchCatalogPromise=fetch('/research/catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(r=>{if(![1,2].includes(r.schema)||!Array.isArray(r.entries)||!Array.isArray(r.documents)||!Array.isArray(r.episodes))throw Error('Invalid archive');return r;}).catch(err=>{researchCatalogPromise=null;throw err;});
     return researchCatalogPromise;
   }
   function researchDirectory(){
@@ -1184,6 +1184,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
           (cs.length ? section('Uploads', '', '<div class="upload-grid">'+cs.map(uploadCard).join('')+'</div>') : '') +
           (es.length ? section('Events', '', timeline(es)) : '')
         : empty('No results', 'Try a shorter search or another name.');
+    el.insertAdjacentHTML('beforeend','<p class="catalog-search-link"><a class="lore-inline" href="/wiki/research?q='+encodeURIComponent(q)+'">Search the contributor research archive</a></p>');
     for (const n of el.querySelectorAll('.row-title,.episode-copy strong')) {
       const t = n.textContent,
         i = t.toLowerCase().indexOf(q.toLowerCase());
