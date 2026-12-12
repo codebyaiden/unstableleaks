@@ -1,0 +1,53 @@
+name: Authorized wiki change detection
+on:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Force complete inventory reconciliation
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: wiki-change-detection
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: vars.WIKI_SYNC_AUTHORIZED == 'true' && vars.WIKI_SYNC_CONTACT != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore previous metadata state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .wiki-sync
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=wiki-sync-state&per_page=100" --jq '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | last | .workflow_run.id // empty')
+          if [ -n "$id" ]; then
+            gh run download "$id" --name wiki-sync-state --dir .wiki-sync
+          fi
+      - name: Detect changes
+        env:
+          WIKI_SYNC_AUTHORIZED: ${{ vars.WIKI_SYNC_AUTHORIZED }}
+          WIKI_SYNC_CONTACT: ${{ vars.WIKI_SYNC_CONTACT }}
+          FORCE_FULL: ${{ inputs.full }}
+        run: |
+          if [ "$FORCE_FULL" = "true" ]; then
+            node scripts/wiki-sync.mjs .wiki-sync/state.json --full
+          else
+            node scripts/wiki-sync.mjs .wiki-sync/state.json
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wiki-sync-state
+          path: .wiki-sync/state.json
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: error
