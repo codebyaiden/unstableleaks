@@ -2,7 +2,7 @@ name: Wiki and episode tests
 on:
   push:
     branches: [main]
-    paths: ['app.js','model.js','style.css','data.js','tests/**','scripts/mobile-smoke.mjs','scripts/dock-smoke.mjs','index.html','sw.js','.github/workflows/wiki-ui-tests.yml']
+    paths: ['app.js','model.js','style.css','data.js','tests/**','scripts/mobile-smoke.mjs','scripts/dock-smoke.mjs','scripts/research-smoke.mjs','WIKI-MEDIA.json','index.html','sw.js','.github/workflows/wiki-ui-tests.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,3 +21,5 @@ jobs:
         run: node scripts/mobile-smoke.mjs
       - name: Dock alignment in Chromium and WebKit
         run: node scripts/dock-smoke.mjs
+      - name: Research archive navigation
+        run: node scripts/research-smoke.mjs

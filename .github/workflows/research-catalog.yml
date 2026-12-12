@@ -2,7 +2,7 @@ name: Build complete research catalog
 on:
   push:
     branches: [main]
-    paths: ['scripts/build-research-catalog.mjs','research/episodes/**','research/sources/**']
+    paths: ['scripts/build-research-catalog.mjs','research/episodes/**','research/sources/**','data.js','WIKI-MEDIA.json','.github/workflows/research-catalog.yml']
   workflow_dispatch:
 permissions:
   contents: write

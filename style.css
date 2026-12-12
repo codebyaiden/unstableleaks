@@ -1984,7 +1984,7 @@ svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrin
   }
   #mobile-nav .dock-selection{position:absolute;left:0;top:0;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(155deg,#3a3c40,#282a2e);border:1px solid #ffffff18;box-shadow:0 2px 5px #0003;color:var(--accent);pointer-events:none;z-index:2;transform:translate3d(0,-12px,0)}
   #mobile-nav a,#mobile-nav #mobile-more{display:flex;flex:1 1 0;min-width:0;min-height:44px;align-items:center;justify-content:center;color:#b4b5be;position:relative;padding:0;border-radius:999px;transition:color 150ms var(--ease);-webkit-tap-highlight-color:transparent}
-   #mobile-nav .ui-icon,#mobile-nav a[aria-current] .ui-icon{width:22px;height:22px;stroke-width:1.9;transition:opacity 120ms ease,color 150ms var(--ease)}
+   #mobile-nav .ui-icon,#mobile-nav a[aria-current] .ui-icon{width:22px;height:22px;stroke-width:1.9;transition:color 150ms var(--ease)}
   #mobile-nav .dock-active>.ui-icon{opacity:0}
   #mobile-nav .dock-active::before{content:'';position:absolute;top:-14px;left:0;right:0;height:24px}
   #mobile-nav .dock-selection .ui-icon{opacity:1;stroke-width:1.9}
