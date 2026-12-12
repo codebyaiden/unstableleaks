@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.47';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.47';
+import { data } from './data.js?v=2.0.48';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.48';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -435,6 +435,60 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       return history.length ? section(w.name,'/wiki/'+w.slug,historyEntries({history},v.id)) : '';
     }).join('');
   }
+
+  let researchCatalogPromise=null;
+  function getResearchCatalog(){
+    if(!researchCatalogPromise)researchCatalogPromise=fetch('/research/catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Unavailable');return r.json();}).then(r=>{if(r.schema!==1||!Array.isArray(r.entries)||!Array.isArray(r.documents)||!Array.isArray(r.episodes))throw Error('Invalid archive');return r;}).catch(err=>{researchCatalogPromise=null;throw err;});
+    return researchCatalogPromise;
+  }
+  function researchDirectory(){
+    return page('<a class="backlink" href="/wiki">'+icon('back')+' Wiki</a>'+heading('Research archive','Explore the episode reports and source documents.')+'<div data-catalog-panel role="region" aria-label="Research archive"><p role="status">Loading research index…</p></div>');
+  }
+  const researchEpisodeHref=(id,index)=>'/episodes/'+e(id)+(Number.isInteger(index)?'?section='+index:'');
+  const researchEntryHref=row=>'/wiki/research/'+encodeURIComponent(row.id);
+  function catalogRef(row){
+    const v=episodeById.get(row.episodeId);if(!v)return '';
+    return '<article class="catalog-reference"><a class="catalog-episode" href="'+researchEpisodeHref(row.episodeId,row.section)+'">'+videoThumb(v)+'<span><strong>'+e(titleOf(v))+'</strong><small>Episode '+e(v.wikiEpisodeNumber||v.archiveReport?.episodeNumber||'')+'</small></span>'+icon('arrow')+'</a>'+(row.excerpt?'<p>'+e(row.excerpt)+'</p>':'')+'</article>';
+  }
+  function catalogDocumentTitle(path){
+    const name=path.split('/').at(-1).replace(/\.md$/,'').replace(/^\d+_/,'').replaceAll('_',' ');
+    const batch=path.match(/batch_(\d+)/);return (batch?'Batch '+Number(batch[1])+' · ':'')+name.charAt(0).toUpperCase()+name.slice(1);
+  }
+  async function loadResearchDirectory(node){
+    try{
+      const catalog=await getResearchCatalog();if(!node.isConnected)return;
+      const suffix=route.slice('/wiki/research'.length).replace(/^\//,'');
+      const params=new URLSearchParams(location.search);
+      if(suffix.startsWith('document/')){
+        const index=Number(suffix.split('/')[1]),path=catalog.documents[index];
+        if(!Number.isInteger(index)||!path||!/^research\/sources\/[a-zA-Z0-9_./-]+\.md$/.test(path)||path.includes('..'))throw Error('Unknown source');
+        const res=await fetch('/'+path);if(!res.ok)throw Error('Source unavailable');const raw=await res.text();if(!node.isConnected)return;
+        node.innerHTML='<a class="backlink" href="/wiki/research?kind=Documents">'+icon('back')+' All documents</a><h2>'+e(catalogDocumentTitle(path))+'</h2><p class="small muted">Original contributor document. Statements may need reconciliation.</p><div class="catalog-document">'+researchBody(raw)+'</div>';return;
+      }
+      if(suffix){
+        const row=catalog.entries.find(x=>x.id===suffix);if(!row)throw Error('Unknown research entry');
+        node.innerHTML='<a class="backlink" href="/wiki/research?kind='+encodeURIComponent(row.kind)+'">'+icon('back')+' Research index</a><article class="catalog-profile"><span class="uncertainty-pill">Reported reference</span><h2>'+e(row.label)+'</h2><p class="muted small">'+e(row.kind)+' · '+new Set(row.refs.map(r=>r.episodeId)).size+' referenced episodes. These are source labels, not independently confirmed appearances.</p>'+(row.match?button('/wiki/'+row.match,'Open wiki entry','book','secondary'):'')+'<div class="catalog-references">'+row.refs.map(catalogRef).join('')+'</div></article>';return;
+      }
+      const kinds=['All','Location','Character','Faction','Item','Episodes','Documents'];
+      let kind=kinds.includes(params.get('kind'))?params.get('kind'):'All',limit=36,q=params.get('q')||'',episode=params.get('episode');
+      const filterEpisode=episodeById.get(episode);
+      node.innerHTML='<p class="small muted">'+e(catalog.disclosure)+'</p><div class="catalog-counts">'+catalog.counts.episodes+' episodes · '+catalog.counts.documents+' source documents'+(catalog.counts.sections?' · '+catalog.counts.sections.toLocaleString('en')+' research sections':'')+'</div>'+(filterEpisode?'<p>References from <strong>'+e(titleOf(filterEpisode))+'</strong> <a class="lore-inline" href="/wiki/research">Clear episode</a></p>':'')+searchbox('research-query',q,'Search research…')+'<div class="filterbar catalog-filters" aria-label="Research type">'+kinds.map(k=>'<button type="button" data-catalog-kind="'+k+'" aria-pressed="'+(k===kind)+'">'+e(({Location:'Places',Character:'Characters',Faction:'Factions',Item:'Items'})[k]||k)+'</button>').join('')+'</div><div class="catalog-results" aria-live="polite"></div>';
+      const results=node.querySelector('.catalog-results');
+      function draw(){
+        const match=s=>!q||String(s||'').toLowerCase().includes(q.toLowerCase());
+        let rows=[];
+        if(kind==='Episodes'){rows=catalog.episodes.filter(x=>(!filterEpisode||x.id===episode)&&match([x.number,titleOf(episodeById.get(x.id)),...(x.sectionTitles||[])].join(' '))).map(x=>({html:videoRow(episodeById.get(x.id))}));}
+        else if(kind==='Documents'){rows=catalog.documents.map((path,i)=>({path,i})).filter(x=>match(catalogDocumentTitle(x.path))).map(x=>({html:'<a class="catalog-row" href="/wiki/research/document/'+x.i+'">'+icon('book')+'<span><strong>'+e(catalogDocumentTitle(x.path))+'</strong><small>Contributor source document</small></span>'+icon('arrow')+'</a>'}));}
+        else rows=catalog.entries.filter(row=>(kind==='All'||row.kind===kind)&&(!filterEpisode||row.refs.some(r=>r.episodeId===episode))&&match(row.label)).map(row=>({html:'<a class="catalog-row" href="'+researchEntryHref(row)+'">'+icon(({Location:'pin',Character:'people',Faction:'shield',Item:'item'})[row.kind]||'book')+'<span><strong>'+e(row.label)+'</strong><small>'+e(row.kind)+' · '+new Set(row.refs.map(r=>r.episodeId)).size+' episode references'+(row.match?' · Wiki entry linked':'')+'</small></span>'+icon('arrow')+'</a>'}));
+        results.innerHTML='<p class="small muted">'+rows.length+' results</p>'+rows.slice(0,limit).map(x=>x.html).join('')+(rows.length>limit?'<button type="button" class="button catalog-more">Show more</button>':'')+(!rows.length?'<p>No matching research labels. The full episode reports remain available under Episodes.</p>':'');
+        results.querySelector('.catalog-more')?.addEventListener('click',()=>{limit+=36;draw();});
+      }
+      node.querySelector('#research-query').addEventListener('input',ev=>{q=ev.target.value;limit=36;draw();});
+      node.querySelectorAll('[data-catalog-kind]').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.catalogKind;limit=36;node.querySelectorAll('[data-catalog-kind]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw();}));
+      draw();
+    }catch{if(node.isConnected){node.innerHTML='<p>Research index unavailable.</p><a class="button" href="/episodes">Browse episode reports</a> <button class="button" type="button">Retry</button>';node.querySelector('button').addEventListener('click',()=>loadResearchDirectory(node));}}
+  }
+
   function researchBody(value){
     const inline=s=>e(s).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/`([^`]+)`/g,'<span class="research-code">$1</span>');
     return String(value||'').split(/\n\s*\n/).filter(s=>s.trim()).map(block=>{
@@ -442,7 +496,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(lines.length>1&&lines.every(l=>/^\s*\|/.test(l))){
         return '<div class="research-table"><table>'+lines.filter(l=>!/^\s*\|[\s|:-]+\|\s*$/.test(l)).map((l,i)=>'<tr>'+l.trim().replace(/^\||\|$/g,'').split('|').map(x=>'<'+(i?'td':'th')+'>'+inline(x.trim())+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</table></div>';
       }
-      return '<div class="research-paragraph">'+lines.map(l=>/^\s*[-*]\s+/.test(l)?'<div class="research-bullet">'+inline(l.replace(/^\s*[-*]\s+/,''))+'</div>':'<p>'+inline(l)+'</p>').join('')+'</div>';
+      return '<div class="research-paragraph">'+lines.map(l=>/^#{1,6}\s+/.test(l)?'<h3>'+inline(l.replace(/^#{1,6}\s+/,''))+'</h3>':/^\s*[-*]\s+/.test(l)?'<div class="research-bullet">'+inline(l.replace(/^\s*[-*]\s+/,''))+'</div>':'<p>'+inline(l)+'</p>').join('')+'</div>';
     }).join('');
   }
   async function loadArchivePanel(node){
@@ -455,8 +509,9 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(!res.ok)throw Error('Unavailable');const r=await res.json();if(!node.isConnected)return;
       if(vid){
         if(!Array.isArray(r.sections))throw Error('Invalid report');
-        const groups=[];for(const s of r.sections){if(s.level===2||!groups.length)groups.push({title:s.title,sections:[]});groups.at(-1).sections.push(s);}
-        node.innerHTML='<p class="small muted">'+e(r.disclosure||'Contributor report')+'</p>'+groups.map(g=>'<details class="chapter report-section"><summary>'+e(g.title)+' '+icon('down')+'</summary>'+g.sections.map((s,i)=>(i?'<h3>'+e(s.title)+'</h3>':'')+researchBody(s.body)).join('')+'</details>').join('');
+        const requested=new URLSearchParams(location.search).get('section'),target=requested===null?-1:Number(requested),groups=[];for(const [index,s] of r.sections.entries()){if(s.level===2||!groups.length)groups.push({title:s.title,sections:[],index});groups.at(-1).sections.push({...s,index});}
+        node.innerHTML='<p class="small muted">'+e(r.disclosure||'Contributor report')+'</p>'+groups.map(g=>'<details class="chapter report-section"'+(g.sections.some(s=>s.index===target)||target<0&&/chronological plot|chronology \(key events\)/i.test(g.title)&&!episodeById.get(vid)?.research?.chapters?.length?' open':'')+'><summary>'+e(g.title)+' '+icon('down')+'</summary>'+g.sections.map((s,i)=>'<div id="report-section-'+s.index+'" class="report-part">'+(i?'<h3>'+e(s.title)+'</h3>':'')+researchBody(s.body)+'</div>').join('')+'</details>').join('');
+        if(target>=0)requestAnimationFrame(()=>node.querySelector('#report-section-'+target)?.scrollIntoView({block:'start'}));
       }else{
         if(!Array.isArray(r.references))throw Error('Invalid references');
         const groups=new Map();for(const row of r.references){if(!episodeById.has(row.episodeId))continue;if(!groups.has(row.episodeId))groups.set(row.episodeId,[]);groups.get(row.episodeId).push(row);}
@@ -498,7 +553,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         '">' +
         e(c?.name || 'Creator') +
         '</a><span>' +
-        date(v.date) + ((v.uploadNotes?.runtime||v.research?.duration) ? ' · '+e(v.uploadNotes?.runtime||v.research.duration) : '') + (v.wikiEpisodeNumber ? ' · Episode '+e(v.wikiEpisodeNumber) : '') +
+        date(v.date) + ((v.uploadNotes?.runtime||v.research?.duration||v.archiveReport?.duration) ? ' · '+e(v.uploadNotes?.runtime||v.research?.duration||v.archiveReport?.duration) : '') + (v.wikiEpisodeNumber ? ' · Episode '+e(v.wikiEpisodeNumber) : '') +
         '</span>'+viewLabel(v)+'</div><h1>' +
         e(titleOf(v)) +
         '</h1><div class="row"><a class="button primary" href="' +
@@ -515,7 +570,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
           ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + (v.summarySource ? ' '+profileSource(v.summarySource, 'Story source') : '')+'</p>')
           : '') +
         (v.premise && !v.summary ? section('Episode premise', '', '<p class="episode-summary">' + e(v.premise) + (v.uploadNotes?' '+profileSource(videoHref(v),'Original upload'):'') + '</p>') : '') +
-        episodeChapters(v) + (v.archiveReport?'<details class="chapter archive-research" data-research-disclosure><summary>Full episode dossier '+icon('down')+'</summary><div data-archive-episode="'+e(v.id)+'">Open to read the complete contributor report.</div></details>':'')+
+        episodeChapters(v) + (v.archiveReport?'<section class="profile-block"><h2>Episode research</h2><p class="small muted">Contributor report: detailed plot, characters, places, equipment, connections and uncertainty notes.</p><a class="button" href="/wiki/research?episode='+e(v.id)+'">'+icon('search')+' Browse related research</a><details class="chapter archive-research" data-research-disclosure open><summary>Full episode dossier '+icon('down')+'</summary><div data-archive-episode="'+e(v.id)+'" role="status">Loading episode research…</div></details></section>':'')+
         (characters.length
           ? section('Characters in this episode','',reveal()+'<div class="wiki-list episode-cast">'+characters.map(wikiRow).join('')+'</div>')
           : '') +
@@ -793,7 +848,8 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function wiki() {
     const count=D.wiki.filter(w=>w.kind==='Character').length;
     return page('<div class="wiki-discover">'+heading('Wiki','Explore the people, places and stories of Unstable Universe.')+
-      '<div class="wiki-summary"><span><strong>'+count+'</strong> Characters</span><a href="/episodes"><strong>'+allEpisodes.length+'</strong> Episodes '+icon('arrow')+'</a></div>'+
+      '<div class="wiki-summary"><span><strong>'+count+'</strong> Characters</span><span><strong>'+D.wiki.filter(w=>w.kind==='Location').length+'</strong> Locations</span><a href="/episodes"><strong>'+allEpisodes.length+'</strong> Episodes</a></div>'+
+      '<a class="chronology-feature" href="/wiki/research">'+icon('book')+'<span><strong>Research archive</strong><span>Places, people, objects, episode reports and source documents.</span></span>'+icon('arrow')+'</a>'+
       (findWiki('story-chronology')?'<a class="chronology-feature" href="/wiki/story-chronology">'+icon('book')+'<span><strong>Follow the story</strong><span>Explore the chronology, from the beginning.</span></span>'+icon('arrow')+'</a>':'')+
       '<div class="wiki-searchbar">'+searchbox('wiki-search','','Search names, aliases or factions…')+'<button class="button" data-action="compact">'+icon(compact?'grid':'list')+(compact?'Grid view':'List view')+'</button></div>'+
       filterButtons(wikiKinds(),wikiFilter,'wiki-filter')+
@@ -830,7 +886,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   }
   function entityEpisode(w){
     if(!w||w.kind==='Character')return null;
-    return episodeById.get(w.debutEpisodeId)||profileEpisodes(w,D.channels,episodeById).at(-1)||(w.history||[]).map(r=>episodeById.get(r.episodeId||r.episodeIds?.[0])).find(Boolean)||allEpisodes.find(v=>v.relatedIds?.includes(w.slug))||null;
+    return episodeById.get(w.debutEpisodeId)||profileEpisodes(w,D.channels,episodeById).at(-1)||episodeById.get(w.reportedEpisodeIds?.[0])||(w.history||[]).map(r=>episodeById.get(r.episodeId||r.episodeIds?.[0])).find(Boolean)||allEpisodes.find(v=>v.relatedIds?.includes(w.slug))||null;
   }
   function entityImage(w){
     const v=entityEpisode(w);return w.kind==='Character'||approvedMedia(w.portrait)||!v?wikiPortrait(w):'<span class="wiki-entity-preview" title="Related episode thumbnail: '+e(titleOf(v))+'">'+videoThumb(v)+'</span>';
@@ -932,7 +988,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const aliases=wikiAliases(w).filter(x=>wikiKey(x)!==wikiKey(w.name)&&wikiKey(x)!==wikiKey(w.ign));const facts=[aliases.length?['Aliases',e(aliases.join(' · ')),'identity']:null,w.pronouns?['Pronouns',e(w.pronouns),'identity']:null,w.portrayedBy?['Portrayed by',e(w.portrayedBy),'portrayal']:null,w.debut?['First appearance',debut?profileEpisodeFact(debut):e(w.debut),'debut']:null,latest&&latest.id!==debut?.id?['Latest documented appearance',profileEpisodeFact(latest)+(special?.id===latest.id?' · '+e(w.latestSpecialAppearance.label):''),'latestAppearance']:null,special&&special.id!==latest?.id?['Special appearance',profileEpisodeFact(special)+' · '+e(w.latestSpecialAppearance.label),'latestAppearance']:null,w.knownFor?.length?['Known for',e([...new Set(w.knownFor.filter(n=>!aff.some(r=>wikiKey(r.name)===wikiKey(n))))].join(' · ')),'summary']:null].filter(x=>x&&x[1]);
     const factsHtml=facts.length?'<dl class="profile-facts">'+facts.map(([k,v,s])=>'<div><dt>'+k+'</dt><dd>'+v+' '+citeFact(w,s)+'</dd></div>').join('')+'</dl>':'';
     const related=[...new Map((w.relatedIds||[]).map(id=>findWiki(id)).filter(x=>x&&x.slug!==w.slug).map(x=>[x.slug,x])).values()],members=w.kind==='Faction'?D.wiki.filter(x=>x.kind==='Character'&&refs(x).some(r=>r.targetId===w.slug)):[];
-    return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+loreProse(w.description,w)+' '+citeFact(w,'summary')+'</p>'+(w.evidenceNote?'<details class="evidence-disclosure"><summary>Research & coverage</summary><p>'+e(w.evidenceNote)+'</p></details>':'')+'</section>':'')+factsHtml+profileNotes(w,'goals','Goals')+profileContext(w)+
+    return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+loreProse(w.description,w)+' '+citeFact(w,'summary')+'</p>'+(w.evidenceNote?'<details class="evidence-disclosure"><summary>Research & coverage</summary><p>'+e(w.evidenceNote)+'</p></details>':'')+'</section>':'')+factsHtml+profileNotes(w,'goals','Goals')+profileContext(w)+(w.reportedEpisodeIds?.length?section('Reported episode references','',w.reportedEpisodeIds.map(id=>episodeById.get(id)).filter(Boolean).map(videoRow).join('')+'<p class="small muted">Contributor research, not a verified appearance list.</p>'):'')+
     (historyRows(w).length?'<section class="profile-block wiki-story"><h2>'+ (w.kind==='Faction'?'History & operations':'Story')+'</h2>'+historyEntries(w)+'</section>':'')+(w.kind==='Character'||w.slug==='story-chronology'?linkedChapters(w):'')+
     (aff.length?'<section class="profile-block"><h2>Affiliations</h2>'+affiliationList(other)+(former.length?'<details><summary>Former or disbanded groups '+former.length+' '+icon('down')+'</summary>'+affiliationList(former)+'</details>':'')+citeFact(w,'affiliations')+'</section>':'')+
     (w.banHistory?'<section class="profile-block"><h2>Account or ban history</h2><p>'+e(w.banHistory.label)+'</p>'+profileSource(w.banHistory.source)+'</section>':'')+
@@ -1227,6 +1283,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       return predictions(route.split('/')[2]);
     if (route === '/uploads' || route.startsWith('/uploads/')) return uploads(route.split('/')[2]);
     if (route === '/wiki') return wiki();
+    if (route === '/wiki/research' || route.startsWith('/wiki/research/')) return researchDirectory();
     if (route.startsWith('/wiki/')) {
       const w = D.wiki.find((x) => x.slug === route.split('/')[2]);
       return w ? profile(w) : missing();
@@ -1540,6 +1597,8 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     updateWiki();
     updateSearch();
     updateProfile();
+    const dossier=main.querySelector('[data-research-disclosure][open] [data-archive-episode]');if(dossier)loadArchivePanel(dossier);
+    const catalogPanel=main.querySelector('[data-catalog-panel]');if(catalogPanel)loadResearchDirectory(catalogPanel);
     if (!$('#profile-panel')) updateEpisodes(true);
     syncSegments(false);
     enhanceSelects();

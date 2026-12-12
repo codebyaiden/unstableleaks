@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {data} from '../data.js';
+const catalog=JSON.parse(readFileSync(new URL('../research/catalog.json',import.meta.url)));
+const episodes=Object.values(data.channels).flatMap(c=>c.videos),ids=new Set(episodes.map(v=>v.id)),slugs=new Set(data.wiki.map(w=>w.slug));
+test('research catalog covers every indexed episode and supporting file',()=>{assert.equal(catalog.episodes.length,episodes.length);assert.equal(new Set(catalog.episodes.map(e=>e.id)).size,episodes.length);assert(catalog.episodes.every(e=>ids.has(e.id)&&existsSync(new URL('../research/episodes/'+e.id+'.json',import.meta.url))));assert.equal(catalog.documents.length,56);assert(catalog.documents.every(p=>existsSync(new URL('../'+p,import.meta.url))));assert(episodes.every(v=>v.summary&&v.archiveReport));});
+test('reported research references use existing episode IDs and never assert appearances',()=>{for(const row of catalog.entries){assert(row.label&&row.id&&row.kind);assert(!row.match||slugs.has(row.match));for(const ref of row.refs){assert(ids.has(ref.episodeId));if(Number.isInteger(ref.section)){const report=JSON.parse(readFileSync(new URL('../research/episodes/'+ref.episodeId+'.json',import.meta.url)));assert(report.sections[ref.section]);}}}for(const w of data.wiki.filter(w=>w.role==='Reported location')){assert(w.evidenceNote);assert(w.reportedEpisodeIds.every(id=>ids.has(id)));assert(!w.appearanceIds?.length);}});
+test('full archive is reachable from wiki and episode pages',()=>{const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');assert(app.includes('/wiki/research'));assert(app.includes('data-research-disclosure open'));assert(app.includes('loadArchivePanel(dossier)'));assert(app.includes('catalog.documents'));});

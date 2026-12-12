@@ -29,3 +29,6 @@ Contributor report chapters may be stored directly in `episode.research.chapters
 Contributor report findings can enrich wiki histories, equipment and affiliations using timestamped YouTube sources. Preserve visible evidence limitations and canonical routes. `additionalSources` links supporting evidence to existing events without duplicating shared chronology. Disputed reupload claims remain disputed.
 
 Optional goals/trivia: [{text,source}]; leadership: [{targetId,state,detail,source}]; trimSets: [{name,color,chest,detail,source}]. Trim illustrations are schematic, not exact textures. Never infer active roles from historical evidence. Current account body previews are not historical skins.
+
+## Contributor archive catalog
+The original ZIP is already imported. `node scripts/build-research-catalog.mjs` indexes all 166 reports and 56 source documents, preserving original dossier sections and extracting reported labels separately from confirmed wiki appearances. The automatic research-catalog workflow publishes the generated catalog. New manually reviewed source-derived location profiles use `reportedEpisodeIds`, never inferred `appearanceIds`.

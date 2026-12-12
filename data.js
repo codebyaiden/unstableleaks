@@ -12199,6 +12199,898 @@ export const data = {
       "relatedIds": [],
       "appearanceIds": [],
       "evidenceNote": "Contributor Batch 2 transcript report; reported wiki cross-checks are not independent visual verification."
+    },
+    {
+      "slug": "spawn-tower",
+      "name": "Spawn Tower",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A meeting place where Spoke hires Squiddo for the Wonders project.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "spawn",
+        "master-builders",
+        "spoke"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=wG9dbWNsems"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems"
+        }
+      ]
+    },
+    {
+      "slug": "wemmbu-ice-castle",
+      "name": "Wemmbu's Ice Castle",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An ice castle containing a trapped chest and upper room, investigated by Parrot.",
+      "source": "https://www.youtube.com/watch?v=soYelcGVPac",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "soYelcGVPac"
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=soYelcGVPac"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "soYelcGVPac",
+          "source": "https://www.youtube.com/watch?v=soYelcGVPac"
+        }
+      ]
+    },
+    {
+      "slug": "mapicc-spawn-base",
+      "name": "Mapicc's Underground Spawn Base",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An underground base near Spawn that is burned by an unidentified player.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "E5jfdzB6RnY"
+      ],
+      "relatedIds": [
+        "mapicc",
+        "spawn"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=E5jfdzB6RnY"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "E5jfdzB6RnY",
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY"
+        }
+      ]
+    },
+    {
+      "slug": "jepexx-farmhouse",
+      "name": "Jepexx's Farmhouse",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A farmhouse separate from Jepexx's emerald trading city, destroyed during Spoke and Mapicc's raid campaign.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "E5jfdzB6RnY"
+      ],
+      "relatedIds": [
+        "jepexx",
+        "jepexx-emerald-city",
+        "spoke",
+        "mapicc"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=E5jfdzB6RnY"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "E5jfdzB6RnY",
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY"
+        }
+      ]
+    },
+    {
+      "slug": "abandoned-sculk-city",
+      "name": "Abandoned Sculk City",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A ruined sculk city recorded near the beginning of Parrot's episode.",
+      "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "J0Jj6A72OoE"
+      ],
+      "relatedIds": [
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=J0Jj6A72OoE"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "J0Jj6A72OoE",
+          "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE"
+        }
+      ]
+    },
+    {
+      "slug": "giant-dome-labyrinth",
+      "name": "Giant Dome Labyrinth",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A large dome containing a labyrinth encountered during the episode.",
+      "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "J0Jj6A72OoE"
+      ],
+      "relatedIds": [
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=J0Jj6A72OoE"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "J0Jj6A72OoE",
+          "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE"
+        }
+      ]
+    },
+    {
+      "slug": "underwater-graveyard",
+      "name": "Underwater Graveyard",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An underwater graveyard visited during Parrot's investigation.",
+      "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "J0Jj6A72OoE"
+      ],
+      "relatedIds": [
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=J0Jj6A72OoE"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "J0Jj6A72OoE",
+          "source": "https://www.youtube.com/watch?v=J0Jj6A72OoE"
+        }
+      ]
+    },
+    {
+      "slug": "atlantis-ocean-prison",
+      "name": "Atlantis / Ocean Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An underwater prismarine and obsidian prison reported to have held Derapchu.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "6dtNsa-MGs8"
+      ],
+      "relatedIds": [
+        "parrot",
+        "derapchu",
+        "zam-prison-network"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+        }
+      ]
+    },
+    {
+      "slug": "jungle-paradise-prison",
+      "name": "Jungle Paradise Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A jungle prison secured with keycards.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "6dtNsa-MGs8"
+      ],
+      "relatedIds": [
+        "parrot",
+        "zam-prison-network"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+        }
+      ]
+    },
+    {
+      "slug": "nether-volcano-prison",
+      "name": "Nether Volcano Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A fortress over lava, described in the report as a chunk-ban prison.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "6dtNsa-MGs8"
+      ],
+      "relatedIds": [
+        "parrot",
+        "zam-prison-network"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+        }
+      ]
+    },
+    {
+      "slug": "snow-globe-prison",
+      "name": "Snow Globe Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An ice and snow dome prison reported to have held Fantst.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "6dtNsa-MGs8"
+      ],
+      "relatedIds": [
+        "fantst",
+        "zam-prison-network"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+        }
+      ]
+    },
+    {
+      "slug": "sky-prison",
+      "name": "Sky Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A high-altitude prison encountered during Parrot's prison investigation.",
+      "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "6dtNsa-MGs8"
+      ],
+      "relatedIds": [
+        "parrot",
+        "zam-prison-network"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "6dtNsa-MGs8",
+          "source": "https://www.youtube.com/watch?v=6dtNsa-MGs8"
+        }
+      ]
+    },
+    {
+      "slug": "manepear-treehouse",
+      "name": "ManePear's Treehouse",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A hidden jungle treehouse with an arena and gear stash, used as Wemmbu's training hub.",
+      "source": "https://www.youtube.com/watch?v=YPExvQkv_iI",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "YPExvQkv_iI"
+      ],
+      "relatedIds": [
+        "manepear",
+        "wemmbu"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=YPExvQkv_iI"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "YPExvQkv_iI",
+          "source": "https://www.youtube.com/watch?v=YPExvQkv_iI"
+        }
+      ]
+    },
+    {
+      "slug": "default-mafia-storehouse",
+      "name": "Default Mafia Storehouse",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An early Mafia warehouse raided by ManePear and Wemmbu.",
+      "source": "https://www.youtube.com/watch?v=YPExvQkv_iI",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "YPExvQkv_iI"
+      ],
+      "relatedIds": [
+        "mafia",
+        "manepear",
+        "wemmbu"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=YPExvQkv_iI"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "YPExvQkv_iI",
+          "source": "https://www.youtube.com/watch?v=YPExvQkv_iI"
+        }
+      ]
+    },
+    {
+      "slug": "gold-tier-mafia-storehouse",
+      "name": "Gold-Tier Mafia Storehouse",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A fortified Mafia vault in a mesa biome, with Netherite blocks and a lower secret vault.",
+      "source": "https://www.youtube.com/watch?v=YPExvQkv_iI",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "YPExvQkv_iI"
+      ],
+      "relatedIds": [
+        "mafia",
+        "wemmbu"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=YPExvQkv_iI"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "YPExvQkv_iI",
+          "source": "https://www.youtube.com/watch?v=YPExvQkv_iI"
+        }
+      ]
+    },
+    {
+      "slug": "far-lands-civilization",
+      "name": "Far Lands Civilization",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A settlement in the Far Lands with Builders, Farmers and Warriors districts, a central statue and a coliseum.",
+      "source": "https://www.youtube.com/watch?v=AUcJWUH4d1E",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "AUcJWUH4d1E"
+      ],
+      "relatedIds": [
+        "far-lands",
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=AUcJWUH4d1E"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "AUcJWUH4d1E",
+          "source": "https://www.youtube.com/watch?v=AUcJWUH4d1E"
+        }
+      ]
+    },
+    {
+      "slug": "mafia-city",
+      "name": "Mafia City",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A large layered Mafia city topped by six castles.",
+      "source": "https://www.youtube.com/watch?v=AUcJWUH4d1E",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "AUcJWUH4d1E"
+      ],
+      "relatedIds": [
+        "mafia",
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=AUcJWUH4d1E"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "AUcJWUH4d1E",
+          "source": "https://www.youtube.com/watch?v=AUcJWUH4d1E"
+        }
+      ]
+    },
+    {
+      "slug": "void-city-end-prison",
+      "name": "Void City / End Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "Parrot's former End civilization, taken over by the Mafia and used to hold the Warrior faction.",
+      "source": "https://www.youtube.com/watch?v=AUcJWUH4d1E",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "AUcJWUH4d1E"
+      ],
+      "relatedIds": [
+        "mafia",
+        "parrot"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=AUcJWUH4d1E"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "AUcJWUH4d1E",
+          "source": "https://www.youtube.com/watch?v=AUcJWUH4d1E"
+        }
+      ]
+    },
+    {
+      "slug": "eggchan-tower",
+      "name": "Eggchan Tower",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A skyscraper topped by Eggchan's eyeball, part of the Eggchan Empire built over the ruins of ManePear's treehouse.",
+      "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "9-LyPLUoX-o"
+      ],
+      "relatedIds": [
+        "eggchan",
+        "wemmbu",
+        "manepear-treehouse"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "9-LyPLUoX-o",
+          "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+        }
+      ]
+    },
+    {
+      "slug": "zam-retirement-home",
+      "name": "PrinceZam's Retirement Home",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A hidden forest clearing guarded by Pangi and associated with Zam's XP stockpile.",
+      "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "9-LyPLUoX-o"
+      ],
+      "relatedIds": [
+        "zam-empire"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "9-LyPLUoX-o",
+          "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+        }
+      ]
+    },
+    {
+      "slug": "pirate-lava-lake-outpost",
+      "name": "Pirate Outpost (Lava Lake Base)",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A pirate outpost destroyed by Wemmbu during his conflict with the Pirates.",
+      "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "9-LyPLUoX-o"
+      ],
+      "relatedIds": [
+        "pirates",
+        "wemmbu"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "9-LyPLUoX-o",
+          "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+        }
+      ]
+    },
+    {
+      "slug": "pirate-skull-base",
+      "name": "Pirate Skull Base",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A pirate-skull-shaped base used as bait by Spongs.",
+      "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "9-LyPLUoX-o"
+      ],
+      "relatedIds": [
+        "pirates",
+        "spongs"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "9-LyPLUoX-o",
+          "source": "https://www.youtube.com/watch?v=9-LyPLUoX-o"
+        }
+      ]
+    },
+    {
+      "slug": "infinity-base",
+      "name": "Infinity Base (BAT Headquarters)",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A base with a garden, tunnel network and obsidian prison; the report describes its destruction during the BAT storyline.",
+      "source": "https://www.youtube.com/watch?v=QbDvvN2cBbA",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "QbDvvN2cBbA"
+      ],
+      "relatedIds": [
+        "orbital-strike-cannon"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=QbDvvN2cBbA"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "QbDvvN2cBbA",
+          "source": "https://www.youtube.com/watch?v=QbDvvN2cBbA"
+        }
+      ]
+    },
+    {
+      "slug": "redstone-town",
+      "name": "Redstone Town",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A settlement where BAT obtains redstone and explosive supplies.",
+      "source": "https://www.youtube.com/watch?v=QbDvvN2cBbA",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "QbDvvN2cBbA"
+      ],
+      "relatedIds": [],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=QbDvvN2cBbA"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "QbDvvN2cBbA",
+          "source": "https://www.youtube.com/watch?v=QbDvvN2cBbA"
+        }
+      ]
+    },
+    {
+      "slug": "underworld-ominous-castle",
+      "name": "Underworld Ominous Castle",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A castle in the Underworld associated with a gold block, a Breeze and an Elder Guardian.",
+      "source": "https://www.youtube.com/watch?v=7As1EXxthAA",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "7As1EXxthAA"
+      ],
+      "relatedIds": [
+        "underworld",
+        "wemmbu"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=7As1EXxthAA"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "7As1EXxthAA",
+          "source": "https://www.youtube.com/watch?v=7As1EXxthAA"
+        }
+      ]
+    },
+    {
+      "slug": "underworld-brewing-tower",
+      "name": "Underworld Brewing Tower",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A tower in the Underworld identified in the episode's location notes.",
+      "source": "https://www.youtube.com/watch?v=7As1EXxthAA",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "7As1EXxthAA"
+      ],
+      "relatedIds": [
+        "underworld"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=7As1EXxthAA"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "7As1EXxthAA",
+          "source": "https://www.youtube.com/watch?v=7As1EXxthAA"
+        }
+      ]
+    },
+    {
+      "slug": "spoke-command-bunker",
+      "name": "Spoke's Underground Command Bunker",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An underground command bunker equipped with a directional sculk sensor.",
+      "source": "https://www.youtube.com/watch?v=spXJwMbHZSw",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "spXJwMbHZSw"
+      ],
+      "relatedIds": [
+        "spoke"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=spXJwMbHZSw"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "spXJwMbHZSw",
+          "source": "https://www.youtube.com/watch?v=spXJwMbHZSw"
+        }
+      ]
+    },
+    {
+      "slug": "pickletopia",
+      "name": "Pickletopia",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A place associated with the rainbow forest in the reported Far Lands journey.",
+      "source": "https://www.youtube.com/watch?v=j7JddsoUH8A",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "j7JddsoUH8A"
+      ],
+      "relatedIds": [
+        "far-lands"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=j7JddsoUH8A"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "j7JddsoUH8A",
+          "source": "https://www.youtube.com/watch?v=j7JddsoUH8A"
+        }
+      ]
+    },
+    {
+      "slug": "emma-settlement",
+      "name": "Emma's Settlement",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A settlement documented in the report's Far Lands itinerary.",
+      "source": "https://www.youtube.com/watch?v=j7JddsoUH8A",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "j7JddsoUH8A"
+      ],
+      "relatedIds": [
+        "far-lands"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=j7JddsoUH8A"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "j7JddsoUH8A",
+          "source": "https://www.youtube.com/watch?v=j7JddsoUH8A"
+        }
+      ]
+    },
+    {
+      "slug": "wraith-ocean-island",
+      "name": "The Wraith's Ocean Island",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "An ocean island associated with the Wraith in the episode's location list.",
+      "source": "https://www.youtube.com/watch?v=Ytm8WiQLNZA",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "Ytm8WiQLNZA"
+      ],
+      "relatedIds": [],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=Ytm8WiQLNZA"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "Ytm8WiQLNZA",
+          "source": "https://www.youtube.com/watch?v=Ytm8WiQLNZA"
+        }
+      ]
+    },
+    {
+      "slug": "terminus-prison",
+      "name": "Terminus Prison",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A prison listed in FlameFrags's episode report.",
+      "source": "https://www.youtube.com/watch?v=ZT-k42SC7L0",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "ZT-k42SC7L0"
+      ],
+      "relatedIds": [
+        "flamefrags"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=ZT-k42SC7L0"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "ZT-k42SC7L0",
+          "source": "https://www.youtube.com/watch?v=ZT-k42SC7L0"
+        }
+      ]
+    },
+    {
+      "slug": "polaris",
+      "name": "Polaris",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A location listed during the episode's journey alongside NULL's stronghold and other settlements.",
+      "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "XbNyc7Azh7A"
+      ],
+      "relatedIds": [
+        "null"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "XbNyc7Azh7A",
+          "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+        }
+      ]
+    },
+    {
+      "slug": "green-sanctuary",
+      "name": "Green Sanctuary",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A sanctuary identified in the contributor report's location list.",
+      "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "XbNyc7Azh7A"
+      ],
+      "relatedIds": [],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "XbNyc7Azh7A",
+          "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+        }
+      ]
+    },
+    {
+      "slug": "astrids-castle",
+      "name": "Astrid's Castle",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A castle attributed to Astrid in the episode's location notes.",
+      "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "XbNyc7Azh7A"
+      ],
+      "relatedIds": [],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "XbNyc7Azh7A",
+          "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+        }
+      ]
+    },
+    {
+      "slug": "tomb-of-the-mafia",
+      "name": "Tomb of the Mafia",
+      "kind": "Location",
+      "role": "Reported location",
+      "description": "A site on a cherry-blossom island with stasis chambers, described in the report as the Tomb of the Mafia.",
+      "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
+      "evidenceNote": "Based on the supplied contributor episode report, not an independent scene review. The linked upload is the original episode; location details remain subject to reconciliation.",
+      "reportedEpisodeIds": [
+        "XbNyc7Azh7A"
+      ],
+      "relatedIds": [
+        "mafia"
+      ],
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+      },
+      "history": [
+        {
+          "title": "Episode research reference",
+          "episodeId": "XbNyc7Azh7A",
+          "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
+        }
+      ]
     }
   ],
   "events": [],
