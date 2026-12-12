@@ -219,7 +219,11 @@ export const data = {
       "latestAppearanceId": "rRcSULCJcAI",
       "appearanceIds": [
         "rRcSULCJcAI",
-        "wG9dbWNsems"
+        "wG9dbWNsems",
+        "soYelcGVPac",
+        "s4Qm81fKfyk",
+        "J0Jj6A72OoE",
+        "KyLqZkfv3BU"
       ],
       "condition": "Searching for the Forge",
       "equipment": [
@@ -240,7 +244,10 @@ export const data = {
       ],
       "relatedIds": [
         "invisible-mafia-arc",
-        "underworld-arc"
+        "underworld-arc",
+        "story-chronology",
+        "exploit-arc",
+        "empire-arc"
       ]
     },
     {
@@ -287,12 +294,17 @@ export const data = {
       "latestAppearanceId": "-YEo4K3UcRk",
       "appearanceIds": [
         "-YEo4K3UcRk",
-        "soYelcGVPac"
+        "soYelcGVPac",
+        "s4Qm81fKfyk",
+        "J0Jj6A72OoE"
       ],
       "relatedIds": [
         "theobaldthebird",
         "dimensional-war-parrot",
-        "invisible-mafia-arc"
+        "invisible-mafia-arc",
+        "story-chronology",
+        "exploit-arc",
+        "empire-arc"
       ]
     },
     {
@@ -330,7 +342,11 @@ export const data = {
       "latestAppearanceId": "qvR50Jh7OmU",
       "appearanceIds": [
         "qvR50Jh7OmU",
-        "wG9dbWNsems"
+        "wG9dbWNsems",
+        "s4Qm81fKfyk",
+        "E5jfdzB6RnY",
+        "J0Jj6A72OoE",
+        "KyLqZkfv3BU"
       ],
       "equipment": [
         {
@@ -344,7 +360,10 @@ export const data = {
       "relatedIds": [
         "minutetech",
         "invisible-mafia-arc",
-        "underworld-arc"
+        "underworld-arc",
+        "story-chronology",
+        "exploit-arc",
+        "empire-arc"
       ]
     },
     {
@@ -390,7 +409,8 @@ export const data = {
       "latestAppearanceId": "XbNyc7Azh7A",
       "appearanceIds": [
         "XbNyc7Azh7A",
-        "E5jfdzB6RnY"
+        "E5jfdzB6RnY",
+        "J0Jj6A72OoE"
       ]
     },
     {
@@ -1080,7 +1100,8 @@ export const data = {
         "summary": "https://unstable-universe-mc.fandom.com/wiki/The_Forge"
       },
       "relatedIds": [
-        "underworld-arc"
+        "underworld-arc",
+        "story-chronology"
       ]
     },
     {
@@ -1090,7 +1111,8 @@ export const data = {
       "description": "Explore related discoveries and discussions about World Destroyer.",
       "relatedIds": [
         "ten",
-        "dimensional-war-parrot"
+        "dimensional-war-parrot",
+        "story-chronology"
       ]
     },
     {
@@ -1150,7 +1172,10 @@ export const data = {
       "citations": {
         "identity": "https://unstable-universe-mc.fandom.com/wiki/NULL",
         "status": "https://unstable-universe-mc.fandom.com/wiki/NULL"
-      }
+      },
+      "relatedIds": [
+        "story-chronology"
+      ]
     },
     {
       "slug": "nether-kingdom",
@@ -1498,7 +1523,8 @@ export const data = {
         "mafia",
         "pirates",
         "theobaldthebird",
-        "invisible-mafia-arc"
+        "invisible-mafia-arc",
+        "story-chronology"
       ],
       "history": [
         {
@@ -1683,7 +1709,8 @@ export const data = {
         "jaden-man",
         "great-sea",
         "pirates",
-        "nether-kingdom"
+        "nether-kingdom",
+        "story-chronology"
       ],
       "relationships": [
         {
@@ -2411,7 +2438,10 @@ export const data = {
         "parrot",
         "wemmbu",
         "wifies",
-        "minutetech"
+        "minutetech",
+        "story-chronology",
+        "exploit-arc",
+        "empire-arc"
       ],
       "linkedEpisodeLabel": "Episodes in this arc",
       "appearanceIds": [
@@ -2676,6 +2706,275 @@ export const data = {
             "dimensional-war-parrot"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        }
+      ]
+    },
+    {
+      "slug": "exploit-arc",
+      "name": "Exploit Arc",
+      "kind": "Storyline",
+      "description": "The first Spoke storyline follows a hidden discovery, its spread through the server’s economy, and the betrayal that leads into the Invisible Mafia arc.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Exploit_Arc",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "wG9dbWNsems",
+        "soYelcGVPac",
+        "s4Qm81fKfyk",
+        "E5jfdzB6RnY",
+        "KyLqZkfv3BU"
+      ],
+      "relatedIds": [
+        "story-chronology",
+        "empire-arc",
+        "invisible-mafia-arc",
+        "spoke",
+        "wemmbu",
+        "parrot",
+        "ashswagg"
+      ],
+      "history": [
+        {
+          "eventId": "impossible-armour",
+          "title": "Spoke and Jamato find impossible gear",
+          "summary": "After Spoke discovers armor with protections that should not coexist, Jamato shows him that other old anomalies are back too. Their shared aim is to investigate quietly, but their need for materials soon spreads duplicated goods outside the partnership.",
+          "season": "Season 1",
+          "episodeIds": [
+            "wG9dbWNsems"
+          ],
+          "relatedIds": [
+            "spoke"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "wonders-cover",
+          "title": "The Wonders conceal the experiments",
+          "summary": "Squiddo and her builders create the monuments with payment from Spoke’s duplicated stock. Wemmbu, already suspicious about Spoke’s gear, gets inside the operation by joining the guardians. He confronts Spoke in the End and later beneath a Wonder.",
+          "season": "Season 1",
+          "episodeIds": [
+            "wG9dbWNsems",
+            "s4Qm81fKfyk"
+          ],
+          "relatedIds": [
+            "spoke",
+            "wemmbu"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "wonders-destroyed",
+          "title": "The Wonders are destroyed",
+          "summary": "Jamato withdraws when Spoke wants to escalate. After Spoke obtains illegal blocks and clashes again with Wemmbu, Jamato returns to say goodbye; they fire on the Wonders to bury the evidence. The unlisted Parrot episode offers a contested outside perspective on the destruction, not a separate event.",
+          "season": "Season 1",
+          "episodeIds": [
+            "wG9dbWNsems",
+            "soYelcGVPac",
+            "s4Qm81fKfyk"
+          ],
+          "relatedIds": [
+            "spoke",
+            "parrot",
+            "wemmbu"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "duped-vaults-hunt",
+          "title": "Spoke and Mapicc turn on the stockpiles",
+          "summary": "The duplicated wealth survives the destruction of the Wonders. Spoke enlists Mapicc to target Roshambo’s vaults, including goods held in PrinceZam’s castle. The raid campaign destroys Jepexx’s home, an unintended loss that undercuts Spoke’s claim that he is restoring order.",
+          "season": "Season 1",
+          "episodeIds": [
+            "E5jfdzB6RnY"
+          ],
+          "relatedIds": [
+            "spoke",
+            "princezam",
+            "flamefrags"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "ash-farm-betrayal",
+          "title": "Ashswagg turns the cleanup against Spoke",
+          "summary": "Ash presents himself as an ally and gains access to the farm list. As more farms fall, Spoke patches things up with Mapicc and learns Ash used their visible visits to frame them. The invisible force that corners the pair turns an investigation into a fight to survive.",
+          "season": "Season 1",
+          "episodeIds": [
+            "KyLqZkfv3BU"
+          ],
+          "relatedIds": [
+            "spoke",
+            "ashswagg",
+            "invisible-mafia-arc"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "linkedEpisodeLabel": "Related episodes"
+    },
+    {
+      "slug": "empire-arc",
+      "name": "PrinceZam Empire Arc",
+      "kind": "Storyline",
+      "description": "Wemmbu’s first storyline overlaps Spoke’s Exploit Arc before turning toward PrinceZam’s prisons, the struggle over a colony and the fallout from their alliance.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [
+        "s4Qm81fKfyk",
+        "o8ocybrrdfw",
+        "wbTIN42an0o",
+        "_qc8ZF2KyeQ",
+        "3N712OoF_FY"
+      ],
+      "relatedIds": [
+        "story-chronology",
+        "exploit-arc",
+        "invisible-mafia-arc",
+        "princezam",
+        "wemmbu",
+        "spoke",
+        "parrot",
+        "wifies",
+        "eggchan",
+        "flamefrags"
+      ],
+      "history": [
+        {
+          "eventId": "wemmbu-finds-vault",
+          "title": "Wemmbu breaks into Spoke’s vault",
+          "summary": "Wemmbu’s investigation continues beyond the Wonders. The vault he reaches appears to be a storehouse for the illicit goods, but Spoke has built it to contain intruders. This is the continuation of Wemmbu’s investigation, not a second destruction of the monuments.",
+          "season": "Season 1",
+          "episodeIds": [
+            "s4Qm81fKfyk"
+          ],
+          "relatedIds": [
+            "wemmbu",
+            "spoke",
+            "exploit-arc"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "false-secret",
+          "title": "Spoke’s secret quest is a trap",
+          "summary": "Parrot and Wifies follow Spoke’s clues as Wemmbu and PrinceZam pursue the same lead. Wifies enters a chunk ban to let Parrot learn the answer. Spoke has orchestrated the trial as revenge rather than to reveal a secret. A chunk ban is not a death.",
+          "season": "Season 1",
+          "episodeIds": [
+            "J0Jj6A72OoE"
+          ],
+          "relatedIds": [
+            "parrot",
+            "wifies",
+            "spoke",
+            "princezam",
+            "wemmbu"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "wifies-prison-rescue",
+          "title": "Parrot fights to free Wifies",
+          "summary": "PrinceZam’s prisons turn the fallout from the trap into a rescue. Parrot recruits help and breaks through the last prison to free Wifies, but Spoke gets out too. The breakout leaves PrinceZam looking for retaliation.",
+          "season": "Season 1",
+          "episodeIds": [
+            "6dtNsa-MGs8"
+          ],
+          "relatedIds": [
+            "parrot",
+            "wifies",
+            "spoke",
+            "princezam",
+            "clownpierce"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "zam-colony-collapse",
+          "title": "PrinceZam’s colony turns on its builders",
+          "summary": "Wemmbu and Eggchan build a colony for PrinceZam after helping him against Spoke. Guard sabotage and an attack involving FlameFrags expose how little protection their alliance offers. PrinceZam and his guards destroy the settlement.",
+          "season": "Season 1",
+          "episodeIds": [
+            "wbTIN42an0o"
+          ],
+          "relatedIds": [
+            "wemmbu",
+            "eggchan",
+            "princezam",
+            "flamefrags"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Empire_Arc",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "linkedEpisodeLabel": "Related episodes"
+    },
+    {
+      "slug": "story-chronology",
+      "name": "Story chronology",
+      "kind": "Storyline",
+      "description": "Follow the story from its earliest documented events. The first two arcs overlap across creators; their publication dates are not an in-world calendar. This chronology is still being researched.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_Universe",
+      "verifiedAt": "2026-12-12",
+      "appearanceIds": [],
+      "relatedIds": [
+        "exploit-arc",
+        "empire-arc",
+        "invisible-mafia-arc",
+        "pirate-arc",
+        "law",
+        "null",
+        "world-destroyer",
+        "forge"
+      ],
+      "history": [
+        {
+          "eventId": "server-before-premiere",
+          "title": "Before the first episode",
+          "summary": "The series depicts a single Minecraft server that already has a past when the first episode begins. The community wiki places that history before the recorded events, but a founding date and the origin of the Far Lands are not established. The scripted series and the public server are not interchangeable sources of lore.",
+          "season": "Before Season 1",
+          "relatedIds": [
+            "far-lands"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Unstable_Universe",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "opening-chapters",
+          "title": "The Exploit and Empire arcs run in parallel",
+          "summary": "The first published episode follows Spoke. Start with the Exploit Arc, then read Wemmbu’s route into the same conflict and the rise of PrinceZam’s prisons and colony. The chapter links collect the individual events and their episode references.",
+          "season": "Season 1",
+          "episodeIds": [
+            "wG9dbWNsems",
+            "s4Qm81fKfyk"
+          ],
+          "relatedIds": [
+            "exploit-arc",
+            "empire-arc"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Exploit_Arc",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "eventId": "mafia-transition",
+          "title": "The Invisible Mafia takes shape",
+          "summary": "Ashswagg’s betrayal sets up the next shared conflict. The Invisible Mafia chapter follows the faction from Spoke, Parrot and Wemmbu’s perspectives.",
+          "season": "Season 1",
+          "episodeIds": [
+            "KyLqZkfv3BU"
+          ],
+          "relatedIds": [
+            "exploit-arc",
+            "invisible-mafia-arc"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Exploit_Arc",
+          "verifiedAt": "2026-12-12"
         }
       ]
     }
@@ -3495,7 +3794,19 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [
+            "wemmbu",
+            "spoke",
+            "parrot"
+          ],
+          "wikiEpisodeNumber": 3,
+          "articleVerifiedAt": "2026-12-12",
+          "summary": "Wemmbu tails Spoke and Jamato, joins the Guardians to investigate the Wonders, and follows the trail of exploited goods to Spoke’s vault. Its defenses are only part of the surprise: Spoke intends it as a prison.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
+          "relatedIds": [
+            "exploit-arc",
+            "empire-arc"
+          ]
         }
       ],
       "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu/Videos"
@@ -4125,7 +4436,18 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "wifies",
-            "princezam"
+            "princezam",
+            "parrot",
+            "spoke",
+            "wemmbu",
+            "flamefrags"
+          ],
+          "wikiEpisodeNumber": 5,
+          "articleVerifiedAt": "2026-12-12",
+          "summary": "A trail left by Spoke leads Parrot and Wifies through the Zam Empire and a series of trials. Wifies takes a chunk ban so Parrot can learn the secret, only for Spoke to reveal that the quest was a setup.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/I_Uncovered_Minecraft%27s_Greatest_Secret",
+          "relatedIds": [
+            "empire-arc"
           ]
         },
         {
@@ -4139,8 +4461,18 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "parrot"
-          ]
+            "parrot",
+            "wemmbu"
+          ],
+          "wikiEpisodeNumber": 2,
+          "articleVerifiedAt": "2026-12-12",
+          "summary": "Parrot investigates the destruction of the Wonders with help from Wemmbu. What he finds beneath the ruins, and what he overhears between Wemmbu and Roshambo, make him question whether his guide is on his side.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/This_Button_Destroys_the_World",
+          "relatedIds": [
+            "exploit-arc",
+            "empire-arc"
+          ],
+          "canonNote": "Unlisted; the community wiki flags a possible retcon. This perspective is not treated as settled canon."
         }
       ],
       "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/ParrotX2/Videos"
@@ -4622,7 +4954,18 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "eggchan",
-            "ashswagg"
+            "ashswagg",
+            "spoke",
+            "wemmbu"
+          ],
+          "wikiEpisodeNumber": 11,
+          "articleVerifiedAt": "2026-12-12",
+          "summary": "Spoke and Mapicc investigate how Roshambo’s group recovered its resources. Ashswagg earns Spoke’s trust, uses the stolen farm list to destroy supplies and shifts the blame onto the pair. They escape his invisible attackers into the Nether.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization",
+          "relatedIds": [
+            "exploit-arc",
+            "empire-arc",
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -4636,7 +4979,16 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "flamefrags"
+            "flamefrags",
+            "spoke"
+          ],
+          "wikiEpisodeNumber": 4,
+          "articleVerifiedAt": "2026-12-12",
+          "summary": "Spoke admits to Mapicc that their hunt for duplicated wealth began with his own experiments. Together they raid vaults and misidentify a target, destroying Jepexx’s home and forcing them to reconsider their methods.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
+          "relatedIds": [
+            "exploit-arc",
+            "empire-arc"
           ]
         },
         {
@@ -4652,6 +5004,14 @@ export const data = {
           "characters": [
             "wemmbu",
             "spoke"
+          ],
+          "wikiEpisodeNumber": 1,
+          "articleVerifiedAt": "2026-12-12",
+          "summary": "Spoke and Jamato investigate impossible gear and recruit builders to hide their experiments beneath five monuments. As Wemmbu closes in, the partners split over how far to take the research. They reunite to fire on the Wonders before Jamato leaves.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "relatedIds": [
+            "exploit-arc",
+            "empire-arc"
           ]
         }
       ],

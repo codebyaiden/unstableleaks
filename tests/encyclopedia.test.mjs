@@ -106,3 +106,25 @@ test('cross-perspective arcs and arc-sourced synopsis provenance stay distinct',
   assert(byId.get('-YEo4K3UcRk').characters.includes('ten'));
   assert.equal(bySlug.get('ten').ign,'Ten');
 });
+
+test('chronology links unique events to documented episodes and concurrent viewpoints',()=>{
+  const chronology=bySlug.get('story-chronology');
+  assert.equal(chronology.history[0].eventId,'server-before-premiere');
+  assert(!chronology.history[0].date);
+  const ids=new Set();
+  for(const w of data.wiki)for(const event of w.history?.filter(r=>r.eventId)||[]){
+    assert(!ids.has(event.eventId),event.eventId); ids.add(event.eventId);
+    assert(event.verifiedAt && sourceOk(event.source));
+    const epIds=event.episodeIds||[];
+    assert.equal(epIds.length,new Set(epIds).size);
+    for(const id of epIds)assert(byId.has(id),id);
+  }
+  const epIds=bySlug.get('exploit-arc').history.find(r=>r.eventId==='wonders-destroyed').episodeIds;
+  assert.deepEqual(new Set(epIds.map(id=>byId.get(id).uploader)),new Set(['spoke','parrot','wemmbu']));
+  assert.match(byId.get('soYelcGVPac').canonNote,/possible retcon/i);
+  for(const n of [1,2,3,4,5,11]){
+    const matches=episodes.filter(v=>v.wikiEpisodeNumber===n);
+    assert.equal(matches.length,1,n);
+    assert(matches[0].summary&&matches[0].articleVerifiedAt);
+  }
+});

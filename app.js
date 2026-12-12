@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.11';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.11';
+import { data } from './data.js?v=2.0.12';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.12';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -417,6 +417,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         icon('book') +
         ' Wiki source</a></div></div>' +
         reveal() +
+        (v.canonNote ? '<p class="special-note">'+e(v.canonNote)+' '+profileSource(v.source)+'</p>' : '') +
         (!guard() && v.summary
           ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + '</p>' + (v.summarySource ? profileSource(v.summarySource, 'Story source') : ''))
           : '') +
@@ -710,7 +711,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         allEpisodes.length +
         '</strong> Episodes ' +
         icon('arrow') +
-        '</a></div><div class="browse-controls">' +
+        '</a>'+(findWiki('story-chronology')?'<a href="/wiki/story-chronology">Story chronology '+icon('arrow')+'</a>':'')+'</div><div class="browse-controls">' +
         searchbox('wiki-search', '', 'Search names, aliases or factions…') +
         '<label class="browse-field">Status <select id="wiki-status"><option value="All">All statuses</option>' +
         [...new Set(D.wiki.map((w) => w.status).filter(Boolean))]
@@ -839,12 +840,14 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function historyEntries(w) {
     const rows=historyRows(w);
     if(!rows.length)return '';
-    return '<ol class="lore-history">'+rows.map(r=>{
-      const period=[r.season,r.arc,r.date].filter(Boolean).join(' · ');
+    return '<ol class="lore-history">'+rows.map((r,i)=>{
+      const formatPeriod=x=>x?[x.season,x.arc,x.date].filter(Boolean).join(' · '):'';
+      const period=formatPeriod(r), showPeriod=period&&period!==formatPeriod(rows[i-1]);
       const links=(r.relatedIds||[]).map(findWiki).filter(Boolean);
-      return '<li>'+(period?'<div class="history-date">'+e(period)+'</div>':'')+
+      const eps=[...new Set([r.episodeId,...(r.episodeIds||[])])].map(id=>episodeById.get(id)).filter(Boolean);
+      return '<li>'+(showPeriod?'<div class="history-date">'+e(period)+'</div>':'')+
         '<h3>'+e(r.title||'Story event')+'</h3>'+(r.summary?'<p>'+e(r.summary)+'</p>':'')+
-        (episodeById.has(r.episodeId)?episodeLink(episodeById.get(r.episodeId)):'')+
+        (eps.length?'<ul class="history-links history-episodes" aria-label="Episode perspectives">'+eps.map(v=>'<li>'+episodeLink(v)+'</li>').join('')+'</ul>':'')+
         (links.length?'<ul class="history-links" aria-label="Related entries">'+links.map(w=>'<li><a href="/wiki/'+e(w.slug)+'">'+e(w.name)+'</a></li>').join('')+'</ul>':'')+
         profileSource(r.source)+'</li>';
     }).join('')+'</ol>';
@@ -1368,7 +1371,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if (!D.creators.some(c => c[0] === creator)) creator = 'All';
     wikiFilter = s?.wikiFilter || 'All';
     revealed = s?.revealed || false;
-    profileTab = s?.profileTab || 'Overview';
+    profileTab = s?.profileTab || (path==='/wiki/story-chronology'?'History':'Overview');
     episodeLimit = 12;
     preview = false;
     render({ focus: historyMode !== 'replace', animate: historyMode !== 'replace' });
