@@ -9507,6 +9507,71 @@ export const data = {
                 ]
               }
             ]
+          },
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "00:51:19",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "s4Qm81fKfyk",
+            "disclosure": "Adapted from contributor-supplied Gemini Batch 1 report. The report describes transcript/metadata research and wiki cross-checks; video frames and nametags were not directly inspected. Claims and timestamps have not been independently verified by UnstableLeaks.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:04:59",
+                "title": "Investigating Spoke",
+                "summary": "An opening glimpse of the prison precedes Wemmbu's account of spying on Spoke and JamatoP. He obtains a Guardian position after demonstrating his orbital cannon and begins monitoring Spoke's movements."
+              },
+              {
+                "start": "00:05:00",
+                "end": "00:16:35",
+                "title": "The End and Wonder confrontations",
+                "summary": "Wemmbu locates Spoke's hidden End project, destroys supplies by respawning the dragon and confronts him again beneath a monument. During the confrontation, pieces of Spoke's unusual armor break."
+              },
+              {
+                "start": "00:16:36",
+                "end": "00:26:10",
+                "title": "Locating the vault",
+                "summary": "Wemmbu describes using Parrot's investigation to find Spoke's remote vault. He encounters guards including Tyrad and players identified in the report as RealReeon, Sharkilz_ and Only_A_Squid."
+              },
+              {
+                "start": "00:26:11",
+                "end": "00:36:55",
+                "title": "Fighting the guards",
+                "summary": "Wemmbu struggles past the vault's guards and defenses. The report identifies Tyrad as killed during the raid and describes a later encounter with Only_A_Squid. The exact death message and usernames require visual verification."
+              },
+              {
+                "start": "00:36:56",
+                "end": "00:51:19",
+                "title": "Escaping the prison",
+                "summary": "Spoke reveals the vault is also a custom prison. Wemmbu escapes its minecart chamber and lava defenses, then confronts Spoke again. Spoke ultimately escapes through a stasis mechanism."
+              }
+            ],
+            "details": [
+              [
+                "00:30:54",
+                "The report identifies Tyrad's death as the server's first player death; this is not independently verified."
+              ],
+              [
+                "00:39:34",
+                "The report describes a chamber containing 5,046 chest minecarts."
+              ],
+              [
+                "00:43:45",
+                "The exact escape sequence is unclear from the spoken transcript."
+              ]
+            ],
+            "unresolved": [
+              [
+                "Guard identities",
+                "00:22:42",
+                "RealReeon and Sharkilz_ remain name-resolution candidates. Only_A_Squid has an existing roster entry; visual confirmation is pending."
+              ],
+              [
+                "Tyrad's status",
+                "00:30:54",
+                "Reported death is not promoted to a global life-status change pending corroboration."
+              ]
+            ]
           }
         }
       ],
@@ -10286,6 +10351,67 @@ export const data = {
                 ]
               }
             ]
+          },
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "00:46:31",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "XyK-6IF3M50",
+            "disclosure": "Adapted from contributor-supplied Gemini Batch 1 report. The report describes transcript/metadata research and wiki cross-checks; video frames and nametags were not directly inspected. Claims and timestamps have not been independently verified by UnstableLeaks. Timings refer to the community reupload, not the original upload; canon remains disputed.",
+            "chapters": [
+              {
+                "start": "00:00:02",
+                "end": "00:04:35",
+                "title": "The test crater",
+                "summary": "In this reupload's account, Wemmbu shows Parrot a crater, blames Spoke and directs his attention toward the threatened Wonders. Roshambo reports the loss of his monument; Parrot decides to build a countermeasure."
+              },
+              {
+                "start": "00:04:36",
+                "end": "00:12:10",
+                "title": "Sabotage and a secret deal",
+                "summary": "Parrot's redstone experiments are interrupted. The report describes a private conversation in which Wemmbu and Roshambo discuss recruiting guards with promises of illicit items while obstructing Parrot."
+              },
+              {
+                "start": "00:12:11",
+                "end": "00:22:55",
+                "title": "The statue and ice castle",
+                "summary": "The statue monument falls. Parrot investigates its exposed redstone and searches Wemmbu's ice castle for information. He proposes using observed strike behavior to locate Spoke's cannon."
+              },
+              {
+                "start": "00:22:56",
+                "end": "00:34:07",
+                "title": "The desert monument",
+                "summary": "Another Wonder is destroyed. Parrot investigates the buried machinery and overhears a conversation between Wemmbu and Roshambo, then confronts Wemmbu about what he has learned."
+              },
+              {
+                "start": "00:34:08",
+                "end": "00:46:31",
+                "title": "The final Wonder",
+                "summary": "The Guardians obstruct Parrot's efforts, before cooperating on an improved cannon. The reupload depicts both sides' strikes coinciding and the final Wonder being destroyed. The original episode's possible retcon remains unresolved."
+              }
+            ],
+            "details": [
+              [
+                "00:42:05",
+                "The reupload report compares a six-hour cannon cycle with a four-and-a-half-hour cycle."
+              ],
+              [
+                "00:30:20",
+                "The reported conversation is specific to the disputed perspective."
+              ]
+            ],
+            "unresolved": [
+              [
+                "Original upload and canon",
+                "00:00:02",
+                "The report analyzed a community reupload, not Parrot's original video. The dedicated wiki article was inaccessible; retain the existing possible-retcon note. Timestamps may differ from the original."
+              ],
+              [
+                "Secondary reupload",
+                "00:00:02",
+                "Report also lists W30sIndEDFk; its contents were not reviewed in this import."
+              ]
+            ]
           }
         }
       ],
@@ -10988,6 +11114,88 @@ export const data = {
                 ]
               }
             ]
+          },
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "01:39:16",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "E5jfdzB6RnY",
+            "disclosure": "Adapted from contributor-supplied Gemini Batch 1 report. The report describes transcript/metadata research and wiki cross-checks; video frames and nametags were not directly inspected. Claims and timestamps have not been independently verified by UnstableLeaks.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:09:20",
+                "title": "Roshambo's vault",
+                "summary": "Spoke investigates a stash of duplicated resources, encounters a trap set by Roshambo and escapes. He joins Mapicc to locate and destroy stockpiles without keeping the duplicated wealth."
+              },
+              {
+                "start": "00:09:21",
+                "end": "00:31:40",
+                "title": "PrinceZam's Empire and Squiddo's castle",
+                "summary": "The pair search the empire's territory, encountering guards. Their pursuit of caches leads to the destruction of Squiddo's wooden castle and the discovery of further leads."
+              },
+              {
+                "start": "00:31:41",
+                "end": "00:45:20",
+                "title": "Jepexx's trading city",
+                "summary": "Spoke and Mapicc investigate Jepexx's emerald stores and continue following the cache network. Their search takes them toward a further vault."
+              },
+              {
+                "start": "00:45:21",
+                "end": "01:04:15",
+                "title": "The sky vault",
+                "summary": "PlanetLord and Leow0ok oppose the pair at the jungle vault. Spoke revisits his damaged prison-side orbital cannon; the duo subsequently destroys the sky vault."
+              },
+              {
+                "start": "01:04:16",
+                "end": "01:17:15",
+                "title": "Collateral damage",
+                "summary": "Mapicc's base is burned by an unidentified attacker. A later strike destroys Jepexx's farmhouse, causing Spoke and Mapicc to reconsider their destructive methods."
+              },
+              {
+                "start": "01:17:16",
+                "end": "01:32:50",
+                "title": "The trap in the End",
+                "summary": "Roshambo and associates lure Spoke into a trap connected to the End. Spoke follows them and discovers their base, learning that Roshambo knows about JamatoP."
+              },
+              {
+                "start": "01:32:51",
+                "end": "01:39:16",
+                "title": "The hidden stockpile",
+                "summary": "Spoke and Mapicc return to the first vault and discover the enormous stash within its obsidian walls. The episode ends before the subsequent fate of all those resources is established."
+              }
+            ],
+            "details": [
+              [
+                "00:01:05",
+                "The report identifies an elder guardian as George Junior; do not merge this automatically with Spoke's later fish-bucket item."
+              ],
+              [
+                "00:19:15",
+                "FlameFrags appears in the empire storyline; series debut requires a wider archive check."
+              ],
+              [
+                "01:36:25",
+                "The title's 10,356,000-item stockpile is reportedly located inside the first vault."
+              ]
+            ],
+            "unresolved": [
+              [
+                "Merfinn",
+                "00:09:21",
+                "Guard name needs reconciliation with the existing Merffinn candidate."
+              ],
+              [
+                "Mapicc's base",
+                "01:04:55",
+                "The attacker is not identified."
+              ],
+              [
+                "Leow0ok",
+                "00:45:55",
+                "A death marker on the wiki is reported to refer to a later event, not an episode-four death."
+              ]
+            ]
           }
         },
         {
@@ -11032,6 +11240,89 @@ export const data = {
                   "myreneario7216"
                 ]
               }
+            ]
+          },
+          "research": {
+            "type": "contributor-transcript-report",
+            "duration": "00:59:39",
+            "reviewedAt": "2026-12-12",
+            "sourceVideoId": "wG9dbWNsems",
+            "disclosure": "Adapted from contributor-supplied Gemini Batch 1 report. The report describes transcript/metadata research and wiki cross-checks; video frames and nametags were not directly inspected. Claims and timestamps have not been independently verified by UnstableLeaks.",
+            "chapters": [
+              {
+                "start": "00:00:00",
+                "end": "00:03:17",
+                "title": "The returning exploits",
+                "summary": "Spoke discovers armor combining normally incompatible protection enchantments. JamatoP reveals a hidden vault containing other anomalous objects and a device he calls the world tearer. They agree to investigate the anomalies and gather resources."
+              },
+              {
+                "start": "00:03:18",
+                "end": "00:07:17",
+                "title": "The End encounter",
+                "summary": "Wemmbu questions Spoke's unusual armor and shows him a stockpile of elytras. Spoke eventually obtains a shulker shell; the partners exploit item duplication to accumulate materials."
+              },
+              {
+                "start": "00:07:18",
+                "end": "00:16:57",
+                "title": "Commissioning the Wonders",
+                "summary": "Spoke commissions five monuments from Squiddo's Master Builders, reportedly paying thirteen shulker boxes of riches. The monuments conceal their research. A server crash coincides with an unexplained alteration to a surface portal."
+              },
+              {
+                "start": "00:16:58",
+                "end": "00:26:35",
+                "title": "Smaller anomalies",
+                "summary": "Spoke investigates unusual arrows, a crossbow and stacked totems. Some old exploits fail while others behave unexpectedly. Concern about discovery prompts the decision to hire guards."
+              },
+              {
+                "start": "00:26:36",
+                "end": "00:33:22",
+                "title": "Hiring the Guardians",
+                "summary": "Roshambo, JumperWho and Derapchu join the guard team. Wemmbu demonstrates an orbital cannon before being hired on the condition that he stay outside the Wonders. Spoke temporarily puts away his unusual equipment."
+              },
+              {
+                "start": "00:33:23",
+                "end": "00:40:25",
+                "title": "The Stronghold project",
+                "summary": "JamatoP demonstrates blocks with missing data. The report identifies three weaponless mobs named Greg, Rodrick and Manny. The partners develop a project beneath the statue monument, which requires equipment in the End."
+              },
+              {
+                "start": "00:40:26",
+                "end": "00:50:00",
+                "title": "The partnership fractures",
+                "summary": "Wemmbu attacks Spoke in the End and respawns the dragon, destroying redstone supplies. JamatoP rejects Spoke's increasingly destructive plans. Spoke continues alone and obtains normally unavailable blocks."
+              },
+              {
+                "start": "00:50:01",
+                "end": "00:59:39",
+                "title": "The first Wonder falls",
+                "summary": "JamatoP urges Spoke to destroy the experimental materials. Wemmbu confronts Spoke beneath a Wonder and breaks pieces of his armor. Spoke reaches his remote cannon, fires on the first Wonder and parts ways with JamatoP."
+              }
+            ],
+            "details": [
+              [
+                "00:10:15",
+                "The report describes thirteen shulker boxes as the builders' payment."
+              ],
+              [
+                "00:13:55",
+                "The altered surface portal remains unexplained."
+              ],
+              [
+                "00:35:38",
+                "Greg, Rodrick and Manny are reported named mobs; exact identities require visual review."
+              ]
+            ],
+            "unresolved": [
+              [
+                "Wonders chronology",
+                "00:59:11",
+                "The first strike overlaps episodes 2 and 3. Do not assume the disputed Parrot perspective resolves all details."
+              ],
+              [
+                "JamatoP",
+                "00:57:35",
+                "Departure here does not establish permanent absence from the series."
+              ]
             ]
           }
         }

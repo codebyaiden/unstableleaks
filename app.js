@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.21';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.21';
+import { data } from './data.js?v=2.0.22';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.22';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -394,6 +394,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       profileSource(videoHref(v),'Original upload')+' <span class="small muted">Checked '+e(date(checkedAt))+'</span></details>';
   }
   function episodeChapters(v) {
+    if(v.research?.chapters?.length){const base='https://www.youtube.com/watch?v='+encodeURIComponent(v.research.sourceVideoId||v.id);const seconds=s=>s.split(':').reduce((n,x)=>n*60+Number(x),0);return section('Detailed episode chapters','','<ol class="lore-history">'+v.research.chapters.map(c=>'<li><h3>'+e(c.title)+'</h3>'+profileSource(base+'&t='+seconds(c.start)+'s',c.start+' – '+c.end)+'<p>'+e(c.summary)+'</p></li>').join('')+'</ol>');}
     if (v.summary && !v.research?.chapterId) return '';
     return D.wiki.filter(w=>w.kind==='Storyline'&&(!v.research?.chapterId||w.slug===v.research.chapterId)).map(w=>{
       const history = historyRows(w).filter(h=>h.episodeId===v.id || h.episodeIds?.includes(v.id));
@@ -403,7 +404,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   function episodeResearch(v){
     const r=v.research;if(!r)return '';
     const stamp=s=>s.split(':').reduce((n,x)=>n*60+Number(x),0);
-    const timed=s=>profileSource(videoHref(v)+'&t='+stamp(s)+'s',s);
+    const timed=s=>profileSource('https://www.youtube.com/watch?v='+encodeURIComponent(r.sourceVideoId||v.id)+'&t='+stamp(s)+'s',s);
     return '<section class="profile-block"><h2>Research notes</h2><p class="small muted">'+e(r.disclosure)+'</p>'+
     (r.mentions?.length?'<h3>Mentioned characters</h3><ul class="research-list">'+r.mentions.map(x=>'<li><a href="/wiki/'+e(x.slug)+'">'+e(findWiki(x.slug)?.name||x.slug)+'</a> — '+e(x.detail)+' '+timed(x.time)+'</li>').join('')+'</ul>':'')+
     (r.details?.length?'<h3>Additional details</h3><ul class="research-list">'+r.details.map(([time,detail])=>'<li>'+e(detail)+' '+timed(time)+'</li>').join('')+'</ul>':'')+

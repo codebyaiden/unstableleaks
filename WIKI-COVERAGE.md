@@ -141,3 +141,7 @@ Follow-up: 149 character records now expose their catalogued original directory-
 ## Episode 166 — transcript research
 
 Imported a user-confirmed Gemini transcript-based report for Spoke's END vs NETHER episode: 1 original overview, 11 timestamped narrative chapters, linked cast and eight additional entities plus a perspective storyline. Report claims transcript/metadata access, not frames; direct video verification, exact usernames, uncertain identities, media permissions and other episodes remain open. No wiki page was marked complete and the historical import checkpoint is unchanged.
+
+## Contributor Gemini Batch 1 (episodes 1–4)
+
+Added 25 detailed timestamped chapters and selected uncertainty notes to the four existing episode records. Preserved their prior wiki-based summaries, canonical IDs, upload dates and disputed-canon flag. Episode 2 research timestamps refer only to community reupload XyK-6IF3M50, not canonical record soYelcGVPac. No new video records, character life-status changes, or completed wiki article claims. Source report has not been independently verified. Entity and appearance reconciliation remains pending. The next contributor research episode is #5.
