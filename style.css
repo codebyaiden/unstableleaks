@@ -650,6 +650,7 @@ main {
 .condition {
   color: #f4f1ec;
 }
+.directory .wiki-entry { content-visibility:auto; contain-intrinsic-block-size:auto 72px }
 .compact .cast,
 .compact .wiki-list {
   display: block;
@@ -1578,6 +1579,17 @@ body:has(dialog[open]) {
 .profile-references li{scroll-margin-top:calc(var(--head) + 62px)}
 .profile-block{margin-block:24px}.profile-block h2{margin-bottom:8px}
 .profile-block .relationship{gap:10px}
+.credit-list { list-style:none; margin:16px 0; padding:0 }
+.credit-list li { display:grid; gap:4px; padding:12px 0; border-bottom:1px solid var(--line) }
+.credit-list a { display:block; font-weight:600; overflow-wrap:anywhere }
+.credit-list svg { width:16px; height:16px; vertical-align:middle }
+.credit-list a:hover { text-decoration:underline }
+.chapter { border-bottom:1px solid var(--line); padding:8px 0; margin-bottom:8px }
+.chapter summary { cursor:pointer; padding:12px 0; font-weight:600; overflow-wrap:anywhere }
+.chapter[open] summary { color:var(--wiki-tone) }
+.profile-block .chapter + h3 { margin-top:24px }
+.browse-controls:has(#wiki-role) { flex-wrap:wrap }
+.browse-controls:has(#wiki-role) .browse-field { max-width:100% }
 .spoiler-panel{display:grid;justify-items:start;gap:8px;border-left:2px solid var(--line);padding:8px 14px;margin:16px 0}
 .spoiler-panel h2{font-size:21px}
 .spoiler-panel p{color:var(--muted);max-width:55ch}

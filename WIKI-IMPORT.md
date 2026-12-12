@@ -1,4 +1,4 @@
-# Wiki import contract — v2.0.8
+# Wiki import contract — v2.0.15
 Use one canonical entry per entity (stable slug), and one episode per YouTube ID. Preserve existing IDs and routes. Reference other entries rather than duplicating summaries.
 - description: brief introduction; biography: distinct narrative; history: [{title,summary,season,arc,date,episodeId,source}] in chronological order. Avoid repeating prose.
 - relationships: [{targetId,name,type,state,detail,episodeId,source}]. Use stable slug where known. Preserve distinct historical states, remove identical records. Legacy allies/enemies are supported; populate complete structured relationships before migrating.
@@ -11,3 +11,11 @@ Use one canonical entry per entity (stable slug), and one episode per YouTube ID
 - Unknown fields stay absent. Write original source-linked summaries, respect attribution/licensing and access limits. Keep canon and theories separate. Run node --test and verify browser/mobile profiles before release. No changes to unrelated pages or launch indexing.
 
 Chronology: designate one stable `eventId` for each detailed event in its owning Storyline history. Use ordered `episodeIds` for multiple POVs; legacy `episodeId` still works. A hub may link to a chapter without reproducing its plot. An event `date` is an in-story date only when sourced; upload dates stay on episodes. Keep uncertainty explicit (e.g. unlisted/possible retcon), and note which arc plot was used when individual episodes are still awaiting review.
+
+## Evidence queue
+
+Update WIKI-INVENTORY.json in place. Match the exact source URL and retain unresolved names in reconciliation. Main namespace listings do not establish relevance. A redirect requires a verified destination before merging. Log exclusions with a reason, inaccessible surfaces with lastAttempt, and only read sections in inspected. A complete record requires checking tabs, templates, histories, media, references and linked evidence, then reconciling the website. Keep WIKI-MEDIA.json in sync with assets and source links. Neither file belongs in the runtime bundle.
+
+A directoryOnly character has evidence from memberDirectory, a unique category article and no reviewed personal article implied. roster.article is a reading link. roster.group preserves the directory label. Each roster.credits entry references an episodeId, the original season group and listed, new or returning. These are directory claims. Verify individual scenes before assigning appearanceIds, character status or dates. When upgrading a profile, retain its slug and roster, remove directoryOnly and cite primary evidence. Recheck existing story links before adding a second event.
+
+Run node --test and exercise both spoiler modes, narrow layouts, back navigation, directory filters, episode credits and long histories. Keep the gated sync disabled. After the full historical review, compare changed articles, new titles and official episodes every three days, reconcile affected records and test before publication. No schedule has been configured here.

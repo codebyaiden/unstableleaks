@@ -2,6 +2,24 @@
 
 Status: **import in progress, not exhaustive**. Discovery and reading are counted separately. Dates in this report are UTC.
 
+## Current checkpoint · 2.0.15 · 2026-12-12 UTC
+
+WIKI-INVENTORY.json is the queue. Earlier notes below are historical. Validated parent 924144168565e3720e4f3066c69e87f99638f6b7. Resolve the validated release with git log -1 --format=%H -- WIKI-INVENTORY.json.
+
+| Measure | Count and limits |
+|---|---|
+| Main namespace | 845 titles across 345 + 345 + 155, including 220 marked redirects. No next link on the last listing. Destinations remain open, including eight existing source links. |
+| Queue | 852 records including five category pages and two special pages. 422 discovered, 2 in progress, 0 researched, 207 partially integrated, 0 complete, 220 redirect, 0 duplicate, 0 non-canonical, 0 excluded, 1 temporarily inaccessible. Metadata alone is partial integration. No complete inspections certified. Relevance, duplicate identities and final coverage remain unknown. |
+| Directory inspection | All Members Main and all three season views, both character category listings and the Minor Characters introduction. The category has 221 rows including four categories, two directories and three histories. 15 category candidates remain unlinked. Navigation templates, revision histories, file permissions and subdirectories remain open. |
+| Characters | 199 published including 170 directory entries. Zero complete biographies certified. 17 linked first and 17 linked latest appearances. 288 prior character–episode links, including special appearances and supporting evidence, have not all been scene-verified. |
+| All Members | 197 matched people, 151 cast groups assigned, 246 listings across 88 episode IDs. 22 unmatched headings, 35 associated listings. Keep The Director and yungwillx unresolved. No status inferred from symbols. |
+| Published world | 226 entries, 11 faction entries, 5 location entries, 3 item entries, 8 storyline entries. Six arc histories grouped by source labels Season 1, Season 2 and Season 2+. No independent season records. 25 chapter/event IDs including overview chapters. 23 additional title-based arc candidates need classification. |
+| Episodes | 166 indexed, 11 prior individual article checks, 12 summaries of varying depth. 155 without individual check dates. None certified exhaustive. |
+| Media | 152 candidate images including three unresolved link targets, 50 characters lacking matched candidates, six external skin references, zero cleared portraits or galleries. WIKI-MEDIA.json tracks remote episode previews separately. No media-kit terms accepted or material imported. |
+| QA | 37 Node tests passed with no broken tested internal references. Chromium at 320, 390, 430, 768 and 1440 CSS pixels passed directory filtering, history return, spoiler reset, representative profile, episode and chronology checks. External media blocked for local checks. No physical-device or field metrics. |
+
+Resume at Minor Characters: Miscellaneous, then the ten other linked directories. Arcs returned HTTP 429, so further Fandom work paused there. Resume only when ordinary access is available. Review the four character subcategories, episode 6 and subsequent pages, then remaining rows. Reconcile Rejoicin’s death accounts, LAW succession, the Kingdoms redirect and roster conflicts recorded in the queue. No article meets the full completion criteria yet. Keep synchronization gated.
+
 ## Discovery snapshot · 2026-12-12
 
 | Surface | Observed | How to resume |

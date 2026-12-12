@@ -249,7 +249,23 @@ export const data = {
         "exploit-arc",
         "empire-arc"
       ],
-      "skinReference": "https://namemc.com/profile/Wemmbu.1"
+      "skinReference": "https://namemc.com/profile/Wemmbu.1",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu",
+        "group": "Protagonists",
+        "credits": [
+          {
+            "episodeId": "MXD53PF5nvY",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "La1zClF8jdY",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "parrot",
@@ -307,7 +323,28 @@ export const data = {
         "exploit-arc",
         "empire-arc"
       ],
-      "skinReference": "https://namemc.com/profile/ParrotX2.1"
+      "skinReference": "https://namemc.com/profile/ParrotX2.1",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ParrotX2",
+        "group": "Protagonists",
+        "credits": [
+          {
+            "episodeId": "soYelcGVPac",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "spoke",
@@ -367,7 +404,18 @@ export const data = {
         "exploit-arc",
         "empire-arc"
       ],
-      "skinReference": "https://namemc.com/profile/SpokeIsHere.1"
+      "skinReference": "https://namemc.com/profile/SpokeIsHere.1",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere",
+        "group": "Protagonists",
+        "credits": [
+          {
+            "episodeId": "m0K2HV50fIM",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "flamefrags",
@@ -415,7 +463,23 @@ export const data = {
         "E5jfdzB6RnY",
         "J0Jj6A72OoE"
       ],
-      "skinReference": "https://namemc.com/skin/e8e39aeae7221b72"
+      "skinReference": "https://namemc.com/skin/e8e39aeae7221b72",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/FlameFrags",
+        "group": "Protagonists",
+        "credits": [
+          {
+            "episodeId": "E5jfdzB6RnY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "jaden-man",
@@ -515,7 +579,10 @@ export const data = {
           "title": "Before the Pirates",
           "summary": "Jaden joined two attempts to take down Wemmbu’s colony. Its defenders held both times, although the second attack cost them the front gate. Away from that conflict, Jaden and Spongs ran a quest for Parrot and Wifies.",
           "season": "Season 1",
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_1"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_1",
+          "relatedIds": [
+            "spongs"
+          ]
         },
         {
           "title": "Exile in the Great Sea",
@@ -540,7 +607,8 @@ export const data = {
           "season": "Season 2",
           "episodeId": null,
           "relatedIds": [
-            "great-sea"
+            "great-sea",
+            "thelobsterman"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2"
         },
@@ -550,7 +618,8 @@ export const data = {
           "season": "Season 2",
           "episodeId": "YPWMMa4XxLs",
           "relatedIds": [
-            "jaden-mace"
+            "jaden-mace",
+            "lomedy"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2"
         },
@@ -593,7 +662,28 @@ export const data = {
         }
       ],
       "biography": "Jaden wanted to build a pirate civilization that could hold its own against the server’s major powers. The wiki describes a calculating fighter who could be fiercely loyal after someone earned his trust. His change from Wemmbu’s enemy to one of his closest allies gives his later actions in the caves and the Far Lands a different meaning.",
-      "skinReference": "https://namemc.com/profile/Jaden_MAN.2"
+      "skinReference": "https://namemc.com/profile/Jaden_MAN.2",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "La1zClF8jdY",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "eggchan",
@@ -769,7 +859,28 @@ export const data = {
           "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
         }
       ],
-      "skinReference": "https://namemc.com/skin/2da19aa9be68c5f8"
+      "skinReference": "https://namemc.com/skin/2da19aa9be68c5f8",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Eggchan",
+        "group": "Deuteragonists",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "MXD53PF5nvY",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "La1zClF8jdY",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "wifies",
@@ -837,7 +948,18 @@ export const data = {
         "6dtNsa-MGs8",
         "o8ocybrrdfw",
         "J0Jj6A72OoE"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Wifies",
+        "group": "Deuteragonists",
+        "credits": [
+          {
+            "episodeId": "J0Jj6A72OoE",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
     },
     {
       "slug": "lettucek",
@@ -919,7 +1041,28 @@ export const data = {
       ],
       "relatedIds": [
         "law"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/LettuceK",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "29tLMMQ6YCc",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "ashswagg",
@@ -967,7 +1110,18 @@ export const data = {
         "TcEPha03_WE",
         "ZeTQAuvjFLQ",
         "KyLqZkfv3BU"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Ashswagg",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "KyLqZkfv3BU",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
     },
     {
       "slug": "clownpierce",
@@ -1026,7 +1180,23 @@ export const data = {
         "VSI12NnAnAY",
         "wbTIN42an0o",
         "6dtNsa-MGs8"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ClownPierce",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "6dtNsa-MGs8",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "HDDxxeh3r-E",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "princezam",
@@ -1088,7 +1258,23 @@ export const data = {
         "6dtNsa-MGs8",
         "o8ocybrrdfw",
         "J0Jj6A72OoE"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/PrinceZam",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "J0Jj6A72OoE",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "FET2iLvAeQQ",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "forge",
@@ -1310,6 +1496,22 @@ export const data = {
       "latestSpecialAppearance": {
         "id": "y5IdSoHdkgg",
         "label": "Invisible"
+      },
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "UC17MxP9b0A",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
       }
     },
     {
@@ -1538,14 +1740,24 @@ export const data = {
           "summary": "Wemmbu and Eggchan start over. Theobald repeatedly gets through their defenses, even after Wemmbu brings in Kenadian to help build a more secure base.",
           "season": "Season 2",
           "episodeId": "MXD53PF5nvY",
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot",
+          "eventId": "post-mafia-base",
+          "verifiedAt": "2026-12-12",
+          "relatedIds": [
+            "kenadian",
+            "theobaldthebird",
+            "wemmbu",
+            "eggchan"
+          ]
         },
         {
           "title": "The empire expands",
           "summary": "Eggchan recruits while Wemmbu investigates pirate attacks. When Wemmbu returns, Jaden is holding Eggchan hostage and forces him to hand over equipment.",
           "season": "Season 2",
           "episodeId": "9-LyPLUoX-o",
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot",
+          "eventId": "pirate-expansion",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "Exile and a hidden ally",
@@ -1555,7 +1767,9 @@ export const data = {
           "relatedIds": [
             "great-sea"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot",
+          "eventId": "pirate-exile",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "The abandoned civilization",
@@ -1563,9 +1777,14 @@ export const data = {
           "season": "Season 2",
           "episodeId": "48fZaSwUdmg",
           "relatedIds": [
-            "jaden-man"
+            "jaden-man",
+            "rejoicin",
+            "loppezz",
+            "wemmbu"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot",
+          "eventId": "underground-trap",
+          "verifiedAt": "2026-12-12"
         }
       ]
     },
@@ -1591,13 +1810,19 @@ export const data = {
           "title": "Jaron’s gift",
           "summary": "Jaron offered the mace as the Invisible Mafia threatened Skyblock. Wemmbu withdrew with it after Straight warned him not to join the defense.",
           "season": null,
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit",
+          "relatedIds": [
+            "straight"
+          ]
         },
         {
           "title": "Taken and recovered",
           "summary": "Wemmbu surrendered Gambit to save Eggchan. Flame passed it to ClownPierce, who gave it to FerreMC. Wemmbu eventually recovered it after defeating Ferre in a duel.",
           "season": null,
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit",
+          "relatedIds": [
+            "ferremc"
+          ]
         },
         {
           "title": "Against the LAW",
@@ -1664,7 +1889,10 @@ export const data = {
           "title": "From Lomedy to Jaden",
           "summary": "Jaden took the mace from Lomedy. The Marine Rangers seized it when they imprisoned Jaden and Wemmbu; Wemmbu retrieved it and gave it back to Jaden.",
           "season": null,
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace",
+          "relatedIds": [
+            "lomedy"
+          ]
         },
         {
           "title": "Taken as a trophy",
@@ -2036,7 +2264,18 @@ export const data = {
         "9-j9GWjyWpY",
         "TcEPha03_WE",
         "XbNyc7Azh7A"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "TcEPha03_WE",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
     },
     {
       "slug": "theobaldthebird",
@@ -2141,7 +2380,8 @@ export const data = {
           "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot",
           "episodeId": "29tLMMQ6YCc",
           "relatedIds": [
-            "pirate-arc"
+            "pirate-arc",
+            "kenadian"
           ]
         },
         {
@@ -2171,7 +2411,28 @@ export const data = {
         "qvR50Jh7OmU",
         "AUcJWUH4d1E",
         "-YEo4K3UcRk"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "group": "Deuteragonists",
+        "credits": [
+          {
+            "episodeId": "AUcJWUH4d1E",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "MXD53PF5nvY",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "arachn1d",
@@ -2256,7 +2517,10 @@ export const data = {
           "title": "From election candidate to opposition",
           "summary": "Arachn1d competed for the throne during the election and hunted candidates for votes during the election Purge. Purpled turned on him, and Arachn1d left Spawn after losing.",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d#History",
-          "episodeId": "FW095YeIhmU"
+          "episodeId": "FW095YeIhmU",
+          "relatedIds": [
+            "purpled"
+          ]
         },
         {
           "title": "The underground kingdom",
@@ -2296,7 +2560,23 @@ export const data = {
         "Oa0tqKHb4VA",
         "Ytm8WiQLNZA",
         "rRcSULCJcAI"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "Oa0tqKHb4VA",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "yungyx",
@@ -2429,7 +2709,23 @@ export const data = {
         "Ytm8WiQLNZA",
         "o8ocybrrdfw",
         "-YEo4K3UcRk"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "_486dPklBLU",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "La1zClF8jdY",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "invisible-mafia-arc",
@@ -2473,7 +2769,9 @@ export const data = {
             "spoke",
             "ashswagg"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot",
+          "eventId": "mafia-farm-attacks",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "Parrot: the End settlement and Capital City",
@@ -2482,9 +2780,13 @@ export const data = {
           "episodeId": null,
           "relatedIds": [
             "parrot",
-            "wifies"
+            "wifies",
+            "reddoons",
+            "ashswagg"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot",
+          "eventId": "mafia-end-refuge",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "Wemmbu: a mace and an escape",
@@ -2493,9 +2795,12 @@ export const data = {
           "episodeId": "haxHwlvEN5g",
           "relatedIds": [
             "wemmbu",
-            "gambit"
+            "gambit",
+            "straight"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot",
+          "eventId": "skyblock-gambit",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "Spoke: following a lead to headquarters",
@@ -2506,7 +2811,9 @@ export const data = {
             "minutetech",
             "mafia"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot",
+          "eventId": "mafia-hq-lead",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc",
@@ -2546,7 +2853,9 @@ export const data = {
             "parrot",
             "nether-kingdom"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot",
+          "eventId": "early-invasion",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "The race to reach Ten",
@@ -2556,9 +2865,13 @@ export const data = {
           "relatedIds": [
             "ten",
             "great-sea",
-            "world-destroyer"
+            "world-destroyer",
+            "saparata",
+            "clownpierce"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot",
+          "eventId": "race-for-ten",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc",
@@ -2600,7 +2913,9 @@ export const data = {
             "forge",
             "far-lands"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot",
+          "eventId": "defenses-fail",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "A divided search party",
@@ -2611,7 +2926,9 @@ export const data = {
             "jaden-man",
             "minutetech"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot",
+          "eventId": "search-party-splits",
+          "verifiedAt": "2026-12-12"
         },
         {
           "title": "Below the Nether",
@@ -2620,9 +2937,14 @@ export const data = {
           "episodeId": "rRcSULCJcAI",
           "relatedIds": [
             "underworld",
-            "forge"
+            "forge",
+            "theoathbinder",
+            "wemmbu",
+            "eggchan"
           ],
-          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Explored_Beyond_the_Minecraft_Nether"
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Explored_Beyond_the_Minecraft_Nether",
+          "eventId": "underworld-contact",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc",
@@ -2713,7 +3035,18 @@ export const data = {
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
         }
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "-YEo4K3UcRk",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
     },
     {
       "slug": "exploit-arc",
@@ -3208,7 +3541,28 @@ export const data = {
           "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Mapicc",
+        "group": "Deuteragonists",
+        "credits": [
+          {
+            "episodeId": "E5jfdzB6RnY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "3BrIBpcl6ps",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "cVm98BBkQRY",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "jamato-p",
@@ -3250,7 +3604,23 @@ export const data = {
         "wG9dbWNsems",
         "s4Qm81fKfyk"
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/JamatoP",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "3WzeGqQIqWA",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "u21St-Q58GI",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "leow0ok",
@@ -3304,7 +3674,23 @@ export const data = {
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
         }
       ],
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-12",
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Leow0ok",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "E5jfdzB6RnY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "spawn",
@@ -3395,7 +3781,12 @@ export const data = {
         "wG9dbWNsems",
         "E5jfdzB6RnY",
         "KyLqZkfv3BU"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TheRealSquiddo",
+        "group": "Supporting Cast",
+        "credits": []
+      }
     },
     {
       "slug": "roshambogames",
@@ -3473,7 +3864,12 @@ export const data = {
         "wG9dbWNsems",
         "E5jfdzB6RnY",
         "KyLqZkfv3BU"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Roshambogames",
+        "group": "Supporting Cast",
+        "credits": []
+      }
     },
     {
       "slug": "jepexx",
@@ -3515,7 +3911,22 @@ export const data = {
       "appearanceIds": [
         "E5jfdzB6RnY",
         "KyLqZkfv3BU"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Jepexx",
+        "credits": [
+          {
+            "episodeId": "E5jfdzB6RnY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "aR9APHl0-DY",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "planetlord",
@@ -3559,7 +3970,28 @@ export const data = {
       "appearanceIds": [
         "E5jfdzB6RnY",
         "KyLqZkfv3BU"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/PlanetLord",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "E5jfdzB6RnY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "3BrIBpcl6ps",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "u21St-Q58GI",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "jumperwho",
@@ -3587,7 +4019,23 @@ export const data = {
       ],
       "appearanceIds": [
         "wG9dbWNsems"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/JumperWho",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "m0K2HV50fIM",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "derapchu",
@@ -3615,7 +4063,18 @@ export const data = {
       ],
       "appearanceIds": [
         "wG9dbWNsems"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Derapchu",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
     },
     {
       "slug": "fantst",
@@ -3643,7 +4102,12 @@ export const data = {
       ],
       "appearanceIds": [
         "wG9dbWNsems"
-      ]
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Fantst",
+        "group": "Supporting Cast",
+        "credits": []
+      }
     },
     {
       "slug": "tyrad",
@@ -3695,6 +4159,3142 @@ export const data = {
       "appearanceIds": [
         "KyLqZkfv3BU"
       ]
+    },
+    {
+      "slug": "underscore",
+      "name": "_________",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "aliases": [
+        "(underscore)"
+      ],
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/(underscore)",
+        "group": "Deuteragonists",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lomedy",
+      "name": "Lomedy",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Lomedy",
+        "group": "Deuteragonists",
+        "credits": [
+          {
+            "episodeId": "E3lN0tAufX4",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "notskrilley",
+      "name": "NotSkrilley",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/NotSkrilley",
+        "group": "Deuteragonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "deanthebean9",
+      "name": "Deanthebean9",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Deanthebean9",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "93n-NH9mEL8",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "falconu",
+      "name": "Falconu",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Falconu",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "-WtYNyJlGbI",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "BCiRLHaeHkI",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "manepear",
+      "name": "ManePear",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ManePear",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "E5jfdzB6RnY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "Wcgk8gEV334",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "reinadrop",
+      "name": "ReinaDrop",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ReinaDrop",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "O-ipuD6qy1Q",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "saparata",
+      "name": "Saparata",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Saparata",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "O-ipuD6qy1Q",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "spongs",
+      "name": "Spongs",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Spongs",
+        "group": "Tritagonist",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shoebilly",
+      "name": "ShoeBilly_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ShoeBilly",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "zMoihcFz2kY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "boosfer",
+      "name": "Boosfer",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Boosfer",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "_qc8ZF2KyeQ",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cloudwatch",
+      "name": "Cloudwatch_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Cloudwatch",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "h68WUZ8b0O0",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "flowtives",
+      "name": "Flowtives",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Flowtives",
+        "group": "Antagonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "antaggg",
+      "name": "Antaggg",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Antaggg",
+        "group": "Antagonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "mistrul",
+      "name": "Mistrul",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Mistrul",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "pS1bWc29g0Q",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "purpled",
+      "name": "Purpled",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Purpled",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "AUcJWUH4d1E",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "CaTr9k9nb5E",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "reddoons",
+      "name": "Reddoons",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Reddoons",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "theoathbinder",
+      "name": "TheOathBinder",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TheOathBinder",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "BWmWZTDxFrk",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ven0m",
+      "name": "VEN0M",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/VEN0M",
+        "group": "Antagonists",
+        "credits": [
+          {
+            "episodeId": "E3lN0tAufX4",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "4cvit",
+      "name": "4CVIT",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/4CVIT",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "93n-NH9mEL8",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "kkd96ca-U2Q",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "arcn",
+      "name": "Arcn",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Arcn",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "o8ocybrrdfw",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "athenaeum724",
+      "name": "Athenaeum724",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Athenaeum724",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "lA1ohDqw8XA",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "baconnwaffles0",
+      "name": "Baconnwaffles0",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Baconnwaffles0",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "TcEPha03_WE",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "3BrIBpcl6ps",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-banditking",
+      "name": "The_BanditKing",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/The_BanditKing",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "_6ucSC1-7ZI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hey-b1o",
+      "name": "Hey_b1o",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Hey_b1o",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "we2dBzQxtgQ",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "boomie",
+      "name": "boomie_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Boomie",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "j1cyBXZhqTs",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "branzycraft",
+      "name": "BranzyCraft",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/BranzyCraft",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "VSI12NnAnAY",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "baablu",
+      "name": "Baablu",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Baablu",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "93n-NH9mEL8",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "leadercanary",
+      "name": "LeaderCanary",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/LeaderCanary",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "BkYekSPynVo",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "coinmonke",
+      "name": "CoinMonke",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/CoinMonke",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "deputy-ace",
+      "name": "Deputy_Ace",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Deputy_Ace",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "_cyb2yKhKt4",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dione4k",
+      "name": "Dione4K",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Dione4K",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "_6ucSC1-7ZI",
+            "group": "Season 2+",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "drmae",
+      "name": "DrMae",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DrMae",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "we2dBzQxtgQ",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dylpickleyt",
+      "name": "DylPickleYT",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DylPickleYT",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "j7JddsoUH8A",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cookiebunsquat",
+      "name": "CookieBunsquat",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/CookieBunsquat",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "-WtYNyJlGbI",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "j7JddsoUH8A",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "firestar2008",
+      "name": "Firestar2008",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Firestar2008",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "UC17MxP9b0A",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-codmaster14",
+      "name": "The_CodMaster14",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/The_Codmaster14",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "4tc58Z2iO8g",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "_6ucSC1-7ZI",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "found2",
+      "name": "Found2",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Found2",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fymada",
+      "name": "Fymada",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Fymada",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "4He0k2FSx7Q",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "galsin",
+      "name": "Galsin",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Galsin",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "qvR50Jh7OmU",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "geegeegamer",
+      "name": "GeeGeeGamer",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/GeeGeeGamer",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "QhxnImk2GFQ",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hannahxxrose",
+      "name": "Hannahxxrose",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Hannahxxrose",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "09kYLH4QQ24",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "x9-V64fR9sU",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "horace-altman",
+      "name": "Horace_Altman",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Horace_Altman",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "itzrealme",
+      "name": "ItzRealMe",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ItzRealMe",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yeah-jaron",
+      "name": "Yeah_Jaron",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Yeah_Jaron",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "haxHwlvEN5g",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "3BrIBpcl6ps",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenadian",
+      "name": "_Kenadian_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Kenadian",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "6dtNsa-MGs8",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "MXD53PF5nvY",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lakerek",
+      "name": "Lakerek",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Lakerek",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "kpUHhYpHolg",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "04kl3af",
+      "name": "04KL3AF",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/04KL3AF",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "qvR50Jh7OmU",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "linnwyrm",
+      "name": "Linnwyrm",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Linnwyrm",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "s0UdN6baK2c",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "ZjO0dep5VjU",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "loppezz",
+      "name": "Loppezz",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Loppezz",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "o8ocybrrdfw",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "luigitoan",
+      "name": "LuigiToan",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/LuigiToan",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "J0Jj6A72OoE",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "morr0w",
+      "name": "Morr0w",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Morr0w",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "naparizel",
+      "name": "Naparizel",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Naparizel",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "CaTr9k9nb5E",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nufuli",
+      "name": "Nufuli",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Nufuli",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "TtVKfqquGwA",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "orioncat",
+      "name": "OrionCat",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/OrionCat",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "ouroboroid",
+      "name": "Ouroboroid",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Ouroboroid",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "HNnqJmlLR_w",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "outlawandrew",
+      "name": "OutlawAndrew",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/OutlawAndrew",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "pangi",
+      "name": "Pangi",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Pangi",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pestopasta2009",
+      "name": "PestoPasta2009",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/PestoPasta2009",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "1EgS0othQe4",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "quackenstein123",
+      "name": "Quackenstein123",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Quackenstein123",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "theg0dofwar",
+      "name": "TheG0DofWar",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TheG0DofWar",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "s0UdN6baK2c",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "rejoicin",
+      "name": "Rejoicin",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Rejoicin",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "olL0XFoPRZk",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "48fZaSwUdmg",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "rekrap2",
+      "name": "Rekrap2",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Rekrap2",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "6dtNsa-MGs8",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "imajesticrose",
+      "name": "IMajesticRose",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/IMajesticRose",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "Ss5ggp8Ij14",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sargelaw",
+      "name": "SargeLAW",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/SargeLAW",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "s0UdN6baK2c",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "serpentbound333",
+      "name": "Serpentbound333",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Serpentbound333",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "QhxnImk2GFQ",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shelldon",
+      "name": "Shelldon_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Shelldon",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "y5IdSoHdkgg",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sirpig",
+      "name": "SirPig_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/SirPig",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "oBZ7ydMaQis",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "slicee",
+      "name": "_slicee",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Slicee",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "y5IdSoHdkgg",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "snowlicker",
+      "name": "SnowLicker",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/SnowLicker",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "we2dBzQxtgQ",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "spepticle",
+      "name": "Spepticle",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Spepticle",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "CaTr9k9nb5E",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "beckytronviii",
+      "name": "BeckyTronVIII",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/BeckyTronVIII",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "Ss5ggp8Ij14",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "swight",
+      "name": "Swight",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Swight",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "_486dPklBLU",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "trucksandtrains",
+      "name": "TrucksandTrains",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TrucksandTrains",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "dukevael",
+      "name": "DukeVael",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DukeVael",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "1EgS0othQe4",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wato1876",
+      "name": "Wato1876",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Wato1876",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "EAzylenTscQ",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "9-LyPLUoX-o",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "willsion",
+      "name": "Willsion",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Willsion",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "6dtNsa-MGs8",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "RDsvjW82SRc",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "ZVrQRAf5dJg",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ajthebold",
+      "name": "AJTHEBOLD",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/AJTHEBOLD",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "RDsvjW82SRc",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "th3blurpinstein",
+      "name": "Th3Blurpinstein",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Th3Blurpinstein",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "FET2iLvAeQQ",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "_6ucSC1-7ZI",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "devmcchamp",
+      "name": "devMCchamp",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DevMCchamp",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "u21St-Q58GI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "corporalpaul",
+      "name": "CorporalPaul",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/CorporalPaul",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "bP86n9nFoJY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "its-dev",
+      "name": "Its_Dev_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Its_Dev",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "_qc8ZF2KyeQ",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dragonmc",
+      "name": "DragonMC__",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DragonMC",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "4He0k2FSx7Q",
+            "group": "Season 2",
+            "kind": "new"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dumbisdumb",
+      "name": "DumbIsDumb",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DumbIsDumb",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "haxHwlvEN5g",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "gunter",
+      "name": "Gunter_____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Gunter",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "jagle",
+      "name": "Jagle",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Jagle",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "iH-skNpydl4",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kierrrr",
+      "name": "Kierrrr",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Kierrrr",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "_qc8ZF2KyeQ",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "minerman",
+      "name": "MinerMan",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/MinerMan",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "voidmoon",
+      "name": "VoidMoon",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/VoidMoon",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "ihavenom1c",
+      "name": "IhaveNoM1c",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/IhaveNoM1c",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "we2dBzQxtgQ",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "paramountx",
+      "name": "ParamountX",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ParamountX",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "bP86n9nFoJY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "peentar",
+      "name": "Peentar",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Peentar",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "J0Jj6A72OoE",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "princetetra",
+      "name": "PrinceTetra",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/PrinceTetra",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "HDDxxeh3r-E",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "timedeo",
+      "name": "TimeDeo",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TimeDeo",
+        "group": "Supporting Cast",
+        "credits": []
+      }
+    },
+    {
+      "slug": "halastair",
+      "name": "Halastair",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Halastair",
+        "group": "Supporting Cast",
+        "credits": [
+          {
+            "episodeId": "rRcSULCJcAI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "apexpoint",
+      "name": "ApexPoint",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ApexPoint",
+        "group": "Supporting Antagonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "4blaze",
+      "name": "4Blaze",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/4Blaze",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "y5IdSoHdkgg",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "emberrat",
+      "name": "EmberRat",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/EmberRat",
+        "group": "Supporting Antagonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "ferremc",
+      "name": "FerreMC",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/FerreMC",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "VSI12NnAnAY",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "thelobsterman",
+      "name": "TheLobsterMan",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TheLobsterMan",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "QlW3qCTCfK4",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "straight",
+      "name": "Straight",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Straight",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "haxHwlvEN5g",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mrcube6",
+      "name": "MrCube6",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/MrCube6",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "kkd96ca-U2Q",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "the-oroboros",
+      "name": "the_Oroboros",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/The_Oroboros",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "HNnqJmlLR_w",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ralamus",
+      "name": "Ralamus",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Ralamus",
+        "group": "Supporting Antagonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "sargeraxby",
+      "name": "SargeRaxby",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/SargeRaxby",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "JzOZVD8z7YM",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "conexion",
+      "name": "Conexion",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Conexion",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "RDsvjW82SRc",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kingskybound",
+      "name": "KingSkybound",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/KingSkybound",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "h68WUZ8b0O0",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "torrinthetitan",
+      "name": "TorrinTheTitan",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TorrinTheTitan",
+        "group": "Supporting Antagonists",
+        "credits": []
+      }
+    },
+    {
+      "slug": "truoriginal",
+      "name": "TruOriginal",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TruOriginal",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "QbDvvN2cBbA",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wyll",
+      "name": "WyLL_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/WyLL",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "3N712OoF_FY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "u2CxccaHBhM",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "itsali",
+      "name": "ItsAli_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/ItsAli",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "u21St-Q58GI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "danchogold",
+      "name": "DanchoGold",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DanchoGold",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "zMoihcFz2kY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dizzyu",
+      "name": "dizzyu",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Dizzyu",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "Zw_HE1mQ7rA",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "n3tm3tr1x",
+      "name": "n3tm3tr1x",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/N3tm3tr1x",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mugm",
+      "name": "Mugm_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Mugm",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "VSI12NnAnAY",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "smokebomb",
+      "name": "Smokebomb_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Smokebomb",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "BCiRLHaeHkI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "teamkalal",
+      "name": "TeamKalal",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TeamKalal",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "o8ocybrrdfw",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "twirps",
+      "name": "Twirps",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Twirps",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "agyl",
+      "name": "Agyl",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Agyl",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "rRcSULCJcAI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fluffalssupreme",
+      "name": "FluffalsSupreme_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/FluffalsSupreme",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "pS1bWc29g0Q",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "x",
+      "name": "____X____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/X",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "y",
+      "name": "____Y____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Y",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "z",
+      "name": "____Z____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Z",
+        "group": "Supporting Antagonists",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "zoe444",
+      "name": "Zoe444",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Zoe444",
+        "group": "In Flashbacks",
+        "credits": [
+          {
+            "episodeId": "O-ipuD6qy1Q",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "jincorvus",
+      "name": "JinCorvus",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/JinCorvus",
+        "group": "In Flashbacks",
+        "credits": []
+      }
+    },
+    {
+      "slug": "only-a-squid",
+      "name": "Only_A_Squid",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Only_A_Squid",
+        "credits": [
+          {
+            "episodeId": "s4Qm81fKfyk",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sharooh",
+      "name": "Sharooh",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Sharooh",
+        "credits": [
+          {
+            "episodeId": "o8ocybrrdfw",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "woogiex",
+      "name": "Woogiex",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Woogiex",
+        "credits": [
+          {
+            "episodeId": "6dtNsa-MGs8",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "block-facts",
+      "name": "Block_Facts",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Block_Facts",
+        "credits": [
+          {
+            "episodeId": "wbTIN42an0o",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dol9hin",
+      "name": "Dol9hin",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Dol9hin",
+        "credits": [
+          {
+            "episodeId": "3N712OoF_FY",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "rasplin",
+      "name": "Rasplin",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Rasplin",
+        "credits": [
+          {
+            "episodeId": "3N712OoF_FY",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "irwCY0qNEHg",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pikatm",
+      "name": "PikaTM",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/PikaTM",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "r4trick",
+      "name": "R4trick",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/R4trick",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "QbDvvN2cBbA",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lezy",
+      "name": "lezy",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Lezy",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "4He0k2FSx7Q",
+            "group": "Season 2",
+            "kind": "returning"
+          },
+          {
+            "episodeId": "TphfLyzVbqQ",
+            "group": "Season 2+",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nezoshoki",
+      "name": "nezoshoki",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Nezoshoki",
+        "credits": [
+          {
+            "episodeId": "ZeTQAuvjFLQ",
+            "group": "Season 1",
+            "kind": "listed"
+          },
+          {
+            "episodeId": "-WtYNyJlGbI",
+            "group": "Season 2",
+            "kind": "returning"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "z4ya",
+      "name": "Z4YA",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Z4YA",
+        "credits": [
+          {
+            "episodeId": "AUcJWUH4d1E",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fwendlys",
+      "name": "FwendlyS",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/FwendlyS",
+        "credits": [
+          {
+            "episodeId": "ZBxGfg91HEY",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "im-a-squid-kid",
+      "name": "im_a_squid_kid",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Im_a_squid_kid",
+        "credits": [
+          {
+            "episodeId": "x9-V64fR9sU",
+            "group": "Season 1",
+            "kind": "listed"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mixiku",
+      "name": "Mixiku",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Mixiku",
+        "credits": [
+          {
+            "episodeId": "kkd96ca-U2Q",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "t0x1n",
+      "name": "T0X1N",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/T0X1N",
+        "credits": [
+          {
+            "episodeId": "KSam6yqbA-s",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "epaxialfx",
+      "name": "Epaxialfx",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Epaxialfx",
+        "credits": [
+          {
+            "episodeId": "RDsvjW82SRc",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "puqi",
+      "name": "Puqi_",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Puqi",
+        "credits": [
+          {
+            "episodeId": "4He0k2FSx7Q",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "treeleaf2021",
+      "name": "TREELEAF2021",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TREELEAF2021",
+        "credits": [
+          {
+            "episodeId": "oBZ7ydMaQis",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "luke4472",
+      "name": "Luke4472",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Luke4472",
+        "credits": [
+          {
+            "episodeId": "4tc58Z2iO8g",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "salvationism",
+      "name": "Salvationism",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Salvationism",
+        "credits": [
+          {
+            "episodeId": "j1cyBXZhqTs",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "venthatguy",
+      "name": "__venthatguy",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Venthatguy",
+        "credits": [
+          {
+            "episodeId": "YFmakMh8sWU",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "marlowww",
+      "name": "Marlowww",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Marlowww",
+        "credits": [
+          {
+            "episodeId": "irwCY0qNEHg",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "herobanenair",
+      "name": "HerobaneNair",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/HerobaneNair",
+        "credits": [
+          {
+            "episodeId": "irwCY0qNEHg",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pearitx2",
+      "name": "PearitX2",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/PearitX2",
+        "credits": [
+          {
+            "episodeId": "FW095YeIhmU",
+            "group": "Season 2",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fieldsofelysium",
+      "name": "FieldsOfElysium",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/FieldsOfElysium",
+        "credits": [
+          {
+            "episodeId": "La1zClF8jdY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "1-88-x",
+      "name": "_1_88_____x",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/1_88_x",
+        "credits": [
+          {
+            "episodeId": "m0K2HV50fIM",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "x-6-00",
+      "name": "_x_6_00",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/X_6_00",
+        "credits": [
+          {
+            "episodeId": "cVm98BBkQRY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "29mxq-a",
+      "name": "__29mxq__a",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/29mxq_a",
+        "credits": [
+          {
+            "episodeId": "u21St-Q58GI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "soldier73",
+      "name": "soldier73",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Soldier73",
+        "credits": [
+          {
+            "episodeId": "bP86n9nFoJY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "descentofangel",
+      "name": "DescentOfAngel",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/DescentOfAngel",
+        "credits": [
+          {
+            "episodeId": "bP86n9nFoJY",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "vixuality",
+      "name": "Vixuality",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Vixuality",
+        "credits": [
+          {
+            "episodeId": "FEropZ_Tq7Y",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a",
+      "name": "____A____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/A",
+        "credits": [
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "b",
+      "name": "____B____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/B",
+        "credits": [
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "c",
+      "name": "____C____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/C",
+        "credits": [
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "d",
+      "name": "____D____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/D",
+        "credits": [
+          {
+            "episodeId": "5hG_nAYEC2g",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "waylonblade",
+      "name": "Waylonblade",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Waylonblade",
+        "credits": [
+          {
+            "episodeId": "8t8YBu7bdT0",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "enchantedpickaxe",
+      "name": "enchantedpickaxe",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Enchantedpickaxe",
+        "credits": [
+          {
+            "episodeId": "qvR50Jh7OmU",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fewfewfewd",
+      "name": "fewfewfewd",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Fewfewfewd",
+        "credits": [
+          {
+            "episodeId": "rRcSULCJcAI",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "w",
+      "name": "____W____",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/W",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "them0rtis",
+      "name": "TheM0RTIS",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/TheM0RTIS",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lumadaya",
+      "name": "Lumadaya",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/Lumadaya",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "atlasthebrave",
+      "name": "AtlasTheBrave",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/AtlasTheBrave",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "freyathewise",
+      "name": "FreyaTheWise",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/FreyaTheWise",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kaidothekiller",
+      "name": "KaidoTheKiller",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/KaidoTheKiller",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "astridtheundying",
+      "name": "AstridTheUndying",
+      "kind": "Character",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+      "directoryOnly": true,
+      "roster": {
+        "article": "https://unstable-universe-mc.fandom.com/wiki/AstridTheUndying",
+        "credits": [
+          {
+            "episodeId": "XbNyc7Azh7A",
+            "group": "Season 2+",
+            "kind": "new"
+          }
+        ]
+      }
     }
   ],
   "events": [],
@@ -6332,5 +9932,9 @@ export const data = {
       "verifiedLocations": 1,
       "verifiedAt": "2026-12-11"
     }
+  },
+  "memberDirectory": {
+    "url": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
+    "checkedAt": "2026-12-12"
   }
 };
