@@ -843,7 +843,7 @@ export const data = {
     {
       "slug": "forge",
       "name": "The Forge",
-      "kind": "Storyline",
+      "kind": "Location",
       "description": "A site in the Underworld tied to Halastair and sought by Wemmbu. Its exact function is still undocumented.",
       "role": "Location",
       "debut": "How I Saved the World's Largest Minecraft Server",

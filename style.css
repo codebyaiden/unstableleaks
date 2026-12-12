@@ -1525,3 +1525,45 @@ body:has(dialog[open]) {
 .prototype-notice p { color: var(--muted); font-size: 14px; margin-top: 6px; }
 #leak-results > .section { margin-top: 32px; }
 #leak-results > .section:first-child { margin-top: 0; }
+
+/* Wiki profile layout: distinct identity, sourced facts and exploratory cards. */
+.profile-banner {background:radial-gradient(ellipse at 10% 10%,var(--creator-deep,#35303c),transparent 70%),linear-gradient(145deg,var(--surface),var(--bg));border:1px solid var(--line);box-shadow:none;overflow:hidden;}
+.profile-banner .profile-identity {margin:0;align-items:center;}
+.profile-banner .portrait{flex:none;}
+.profile-banner .portrait .mark{width:clamp(76px,15vw,150px);aspect-ratio:1;border:1px solid var(--line);border-radius:12px;background:#0c0d0f70;display:grid;place-items:center;overflow:hidden;}
+.mark .character-art{width:100%;height:100%;object-fit:contain;}
+.portrait-fallback{display:grid;width:100%;gap:4px;justify-items:center;color:var(--mark-color);font:600 .8em Pixel,monospace;}
+.portrait-fallback svg{width:45%;height:auto;opacity:.75;}
+.profile-banner .portrait-fallback{font-size:clamp(24px,4vw,44px);}
+.profile-ign,.profile-alias{display:block;color:var(--muted);font-size:14px;margin-top:5px;}
+.profile-alias{color:var(--creator-color);font-size:clamp(15px,2vw,20px);}
+.profile-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px;}
+.profile-actions:empty{display:none;}
+.profile-tabs{gap:24px;margin-bottom:0;}
+.profile-intro{margin:24px 0;max-width:75ch;}
+.profile-intro p{font-size:clamp(16px,1.5vw,20px);line-height:1.65;margin-top:12px;white-space:pre-line;}
+.profile-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:24px 0;}
+.profile-facts>div{background:var(--surface);padding:16px;min-width:0;}
+.profile-facts dd{margin-top:5px;font-weight:550;}
+.fact-source{display:inline-flex;align-items:center;gap:4px;color:var(--muted);font-size:12px;margin-top:7px;min-height:24px;}
+.fact-source svg{width:13px;height:13px;}
+.profile-block{margin-block:32px;}.profile-block h2{margin-bottom:12px;}
+.spoiler-panel{display:grid;justify-items:start;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin:24px 0;}
+.spoiler-panel p{color:var(--muted);max-width:55ch;}
+.relations-grid,.equipment-grid,.profile-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px;margin-top:24px;}
+.relation-card,.equipment-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:16px;min-width:0;}
+.relation-card .relationship{border:0;padding:0 0 12px;}
+.relation-records{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px;}
+.relation-record{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;}
+.relation-chip{font-size:12px;font-weight:600;color:var(--muted);text-transform:capitalize;}
+.relation-chip.ally{color:#9ed3ac;}.relation-chip.enemy{color:#efafad;}
+.lore-history{padding:0 0 0 18px;list-style:none;margin:32px 0;border-left:1px solid var(--line);}
+.lore-history li{position:relative;padding:0 0 32px 14px;}.lore-history li:before{content:'';position:absolute;left:-23px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--creator-color);}
+.history-date{color:var(--creator-color);font-size:13px;font-weight:600;margin-bottom:8px;}.lore-history p{margin:10px 0;white-space:pre-line;}
+.equipment-card{display:flex;align-items:start;gap:16px;}.equipment-card>div{min-width:0;}.equipment-card h3{font-size:20px;}.equipment-card p{margin-top:6px;}
+.equipment-symbol,.equipment-card>img{display:grid;place-items:center;width:64px;height:64px;flex:none;background:var(--raised);border-radius:var(--radius);object-fit:contain;}.equipment-symbol .sprite{width:75%;}.equipment-symbol>svg:not(.sprite){width:32px;height:32px;}
+.profile-gallery img{width:100%;aspect-ratio:16/9;object-fit:contain;background:var(--surface);border-radius:var(--radius);}.profile-gallery figcaption{font-size:13px;color:var(--muted);}
+.profile-episode-heading{margin:24px 0;}
+.cast .wiki-entry{background:linear-gradient(145deg,var(--creator-deep,#34313c),var(--surface));}
+@media(max-width:650px){.profile-banner .profile-identity{flex-wrap:nowrap;gap:14px;}.profile-banner .profile-name h1{overflow-wrap:anywhere;}.profile-banner .profile-meta{gap:8px;}.profile-tabs{gap:16px;}.profile-facts{grid-template-columns:1fr;}.profile-actions{margin-top:16px;}.relation-card,.equipment-card{padding:14px;}}
+@media(hover:hover){.relation-card:hover,.equipment-card:hover{border-color:#ffffff40;}.fact-source:hover{color:var(--accent);}}

@@ -57,3 +57,27 @@ export function sprite(k) {
     ? `<svg aria-hidden="true" class="sprite ${k}" viewBox="0 0 20 20" shape-rendering="crispEdges"><path fill="#ad7557" d="${x[4]}"/><path fill="currentColor" d="${x[5]}"/><path fill="#ffe9bf" d="${x[6]}"/></svg>`
     : '';
 }
+
+// Canonical references for imported lore, with compatibility for existing strings.
+export const wikiKey = v => String(v||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+export const wikiAliases = w => [...new Set([w.alias,...(Array.isArray(w.aliases)?w.aliases:[])].filter(Boolean))];
+export const relationName = v => typeof v==='string'?v.replace(/\s*\([^)]*\)\s*$/,'').trim():v?.name||v?.targetId||'';
+export function wikiIndex(entries){
+ const ids=new Map(entries.map(w=>[w.slug,w])), names=new Map();
+ for(const w of entries)for(const name of [w.name,w.ign,...wikiAliases(w)]){if(!name)continue;const k=wikiKey(name);if(!names.has(k))names.set(k,w);else if(names.get(k)!==w)names.set(k,null);}
+ return v=>ids.get(typeof v==='object'?v?.targetId:v)||names.get(wikiKey(relationName(v)))||null;
+}
+export function relationRecord(v,type,resolve){
+ const target=resolve(v),name=relationName(v),detail=typeof v==='string'?v.slice(name.length).trim().replace(/^\(|\)$/g,''):v?.detail||'';
+ return {targetId:target?.slug||(typeof v==='object'?v?.targetId:undefined),name:target?.name||name,type,state:typeof v==='object'&&v.state?v.state:/\b(former|disbanded|destroyed)\b/i.test(detail)?'former':'unspecified',detail,source:typeof v==='object'?v.source:undefined,episodeId:typeof v==='object'?v.episodeId:undefined};
+}
+export function groupRelations(w,resolve){
+ const records=Array.isArray(w.relationships)&&w.relationships.length?w.relationships.map(r=>relationRecord(r,r.type||'connection',resolve)):[...(w.allies||[]).map(r=>relationRecord(r,'ally',resolve)),...(w.enemies||[]).map(r=>relationRecord(r,'enemy',resolve))];
+ const groups=new Map();
+ for(const r of records){const k=r.targetId||wikiKey(r.name);if(!k)continue;if(!groups.has(k))groups.set(k,{targetId:r.targetId,name:r.name,records:[]});const g=groups.get(k);if(!g.records.some(x=>x.type===r.type&&x.state===r.state&&x.detail===r.detail&&x.episodeId===r.episodeId))g.records.push(r);}
+ return [...groups.values()];
+}
+export function profileEpisodes(w,channels,byId){
+ return [...new Set([...(channels[w.slug]?.videos||[]).map(v=>v.id),...(w.appearanceIds||[])])].map(id=>byId.get(id)).filter(Boolean).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+}
+export function approvedMedia(m){return !!(m&&m.rights==='approved'&&/^\/assets\/[\w./-]+$/.test(m.src||'')&&!m.src.includes('..')&&/^https:\/\//.test(m.source||'')&&m.alt?.trim());}
