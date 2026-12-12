@@ -65,3 +65,17 @@ test('media coverage tracks each profile and video without treating a link as pe
     else assert.equal(m.localPath,null);
   }
 });
+
+test('upload checks link to primary evidence and preserve production roles',()=>{
+  const episodes=Object.values(data.channels).flatMap(c=>c.videos);
+  for(const v of episodes.filter(v=>v.uploadNotes)){
+    const evidence=pages.get(v.source).externalEvidence;
+    assert.equal(evidence.url,'https://www.youtube.com/watch?v='+v.id);
+    assert.equal(evidence.checkedAt,v.uploadNotes.checkedAt);
+    if(v.uploadNotes.runtime)assert.match(v.uploadNotes.runtime,/^(?:\d+:)?[0-5]\d:[0-5]\d$/);
+    for(const group of v.uploadNotes.credits)assert(group.role&&group.names.length);
+  }
+  const vault=episodes.find(v=>v.id==='s4Qm81fKfyk');
+  assert(vault.uploadNotes.credits.find(g=>g.role==='Vault design').names.includes('Kenadian'));
+  assert(!vault.characters.includes('kenadian'));
+});

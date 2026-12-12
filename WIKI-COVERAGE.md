@@ -2,7 +2,15 @@
 
 Status: **import in progress, not exhaustive**. Discovery and reading are counted separately. Dates in this report are UTC.
 
-## Current checkpoint · 2.0.15 · 2026-12-12 UTC
+## Original uploads · 2.0.16 · 2026-12-12 UTC
+
+Validated inventory release 30aa3dc9201ae8b5ad81968b481d4530845602e9. For the latest validated revision run git log -1 --format=%H -- WIKI-INVENTORY.json.
+
+Checked the first eleven archive publication dates against the expanded original YouTube descriptions. All matched. Recorded 164 credit labels across those videos, including production designers and acknowledgments. These are not unique people or canonical character appearances. Seven player runtimes were clear. For the other four, ads prevented reliable timing. Added three short premises, exposed existing linked arc chapters on episodes without summaries and preserved the distinction between wiki review and creator evidence. No full video or transcript review claimed. Continue original upload checks with It's Impossible to Find this Player (ybh0HAC88MA). Wiki queue unchanged.
+
+38 Node tests passed. Local Chromium checked 226 wiki and 166 episode routes for rendering and horizontal overflow at 320px. Representative directory, profile, chronology and episode checks passed at 320, 390, 430, 768 and 1440px, including opening credits, hiding spoilers and restoring filters. Third-party media blocked in local tests. No field metrics.
+
+## Inventory checkpoint · 2.0.15 · 2026-12-12 UTC
 
 WIKI-INVENTORY.json is the queue. Earlier notes below are historical. Validated parent 924144168565e3720e4f3066c69e87f99638f6b7. Resolve the validated release with git log -1 --format=%H -- WIKI-INVENTORY.json.
 

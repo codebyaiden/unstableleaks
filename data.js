@@ -8065,7 +8065,31 @@ export const data = {
             "eggchan",
             "wifies",
             "princezam"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "egg",
+                  "ParrotX2",
+                  "Spokeishere",
+                  "MapiccMc",
+                  "Wifies",
+                  "PrinceZam",
+                  "FlameFragsMC",
+                  "peentar",
+                  "ManePear",
+                  "FerreMC",
+                  "Boosfer",
+                  "KIERandDEV",
+                  "Woogie",
+                  "roshambogames"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "wbTIN42an0o",
@@ -8084,7 +8108,44 @@ export const data = {
             "lettucek",
             "clownpierce",
             "princezam"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "3:31:11",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "egg",
+                  "PrinceZam",
+                  "Pangi",
+                  "FlameFragsMC",
+                  "ManePear",
+                  "Sorhin",
+                  "dylan",
+                  "HoraceMinecraft",
+                  "ParrotX2",
+                  "Merffinn",
+                  "ClownPierce",
+                  "BlockFacts",
+                  "Squiddo",
+                  "Falconu",
+                  "Dione4K",
+                  "expchan",
+                  "YouriBuilds",
+                  "LettuceK",
+                  "pheeabee",
+                  "Kiengs",
+                  "Fantst",
+                  "Rejoices",
+                  "SpepticIe",
+                  "Spongs",
+                  "Twirps",
+                  "JadenMAN"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "o8ocybrrdfw",
@@ -8100,7 +8161,51 @@ export const data = {
             "wifies",
             "princezam",
             "yungyx"
-          ]
+          ],
+          "premise": "Wemmbu sets out for revenge. His target keeps slipping away.",
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "3:00:12",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "PrinceZam",
+                  "Spokeishere",
+                  "ParrotX2",
+                  "JamatoP",
+                  "Squiddo",
+                  "ECorridor",
+                  "loppezz",
+                  "LuigiToan",
+                  "ManePear",
+                  "FlameFrags1",
+                  "SharoohTV",
+                  "Sharkilz",
+                  "Sorhin",
+                  "MapiccMc",
+                  "Merffinn",
+                  "Wifies",
+                  "Reeon",
+                  "Fantst",
+                  "OnlyASquid",
+                  "ArchMinecraft",
+                  "jumperwho",
+                  "Derapchu",
+                  "TeamKalalYT",
+                  "What_Max",
+                  "zyye",
+                  "yungwillx",
+                  "Elemental_Man",
+                  "peentar",
+                  "ItsRyanStuff",
+                  "Syker21",
+                  "HoraceMinecraft",
+                  "Chiff"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "s4Qm81fKfyk",
@@ -8126,7 +8231,30 @@ export const data = {
           "relatedIds": [
             "exploit-arc",
             "empire-arc"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "credits": [
+              {
+                "role": "Vault design",
+                "names": [
+                  "Kenadian"
+                ]
+              },
+              {
+                "role": "Participants",
+                "names": [
+                  "Spokeishere",
+                  "JamatoP",
+                  "ParrotX2",
+                  "TyradMC",
+                  "Reeon",
+                  "Sharkilz",
+                  "OnlyASquid"
+                ]
+              }
+            ]
+          }
         }
       ],
       "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/Wemmbu/Videos"
@@ -8726,7 +8854,41 @@ export const data = {
             "lettucek",
             "clownpierce",
             "princezam"
-          ]
+          ],
+          "premise": "A team of skilled players is hunting Parrot. He knows how dangerous they are but has yet to figure out why they want him gone.",
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "3:44:50",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "ClownPierce",
+                  "Wifies",
+                  "Branzy",
+                  "Leowook",
+                  "jumperwho",
+                  "Woogie",
+                  "Derapchu",
+                  "FerreMC",
+                  "MugmV2",
+                  "Willsion",
+                  "wemmbumc",
+                  "SpepticIe",
+                  "Dione4K",
+                  "expchan",
+                  "FlameFragsMC",
+                  "JadenMAN",
+                  "Spongs",
+                  "LettuceK",
+                  "Squiddo",
+                  "BlockFacts",
+                  "Twirps",
+                  "Falconu"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "6dtNsa-MGs8",
@@ -8742,7 +8904,45 @@ export const data = {
             "wifies",
             "clownpierce",
             "princezam"
-          ]
+          ],
+          "premise": "Parrot’s best friend is being held in the center of a prison. Getting in is only half the job. Parrot has to find a way to bring him back out.",
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "3:25:04",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "rekrap2",
+                  "Derapchu",
+                  "Fantst",
+                  "jumperwho",
+                  "Kenadian",
+                  "Wifies",
+                  "PrinceZam",
+                  "Merffinn",
+                  "yungymc",
+                  "ManePear",
+                  "Sorhin",
+                  "Syker1",
+                  "FlameFragsMC",
+                  "Woogie",
+                  "peentar",
+                  "What_Max",
+                  "SmileyyMC",
+                  "Willsion",
+                  "4CVIT",
+                  "loppezz"
+                ]
+              },
+              {
+                "role": "First and last prison designs",
+                "names": [
+                  "avatardotpng"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "J0Jj6A72OoE",
@@ -8768,7 +8968,32 @@ export const data = {
           "summarySource": "https://unstable-universe-mc.fandom.com/wiki/I_Uncovered_Minecraft%27s_Greatest_Secret",
           "relatedIds": [
             "empire-arc"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "Wifies",
+                  "Spokeishere",
+                  "wemmbumc",
+                  "PrinceZam",
+                  "FlameFragsMC",
+                  "ManePear",
+                  "peentar",
+                  "Merffinn",
+                  "LuigiToan"
+                ]
+              },
+              {
+                "role": "Escape room design",
+                "names": [
+                  "Wato1876"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "soYelcGVPac",
@@ -8792,7 +9017,23 @@ export const data = {
             "exploit-arc",
             "empire-arc"
           ],
-          "canonNote": "Unlisted; the community wiki flags a possible retcon. This perspective is not treated as settled canon."
+          "canonNote": "Unlisted; the community wiki flags a possible retcon. This perspective is not treated as settled canon.",
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "46:30",
+            "credits": [
+              {
+                "role": "Participants",
+                "names": [
+                  "wemmbumc",
+                  "roshambogames",
+                  "Fantst",
+                  "jumperwho",
+                  "Derapchu"
+                ]
+              }
+            ]
+          }
         }
       ],
       "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/ParrotX2/Videos"
@@ -9293,7 +9534,36 @@ export const data = {
             "exploit-arc",
             "empire-arc",
             "invisible-mafia-arc"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "3:52:01",
+            "credits": [
+              {
+                "role": "Farm design",
+                "names": [
+                  "RaysWorks",
+                  "ianxofour",
+                  "TheySix",
+                  "Viktor40"
+                ]
+              },
+              {
+                "role": "Featured",
+                "names": [
+                  "MapiccMc",
+                  "ashswag",
+                  "planetlord",
+                  "Squiddo",
+                  "JepexOfficial",
+                  "ManePear",
+                  "jumperwho",
+                  "roshambogames",
+                  "wemmbumc"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "E5jfdzB6RnY",
@@ -9322,7 +9592,25 @@ export const data = {
           "relatedIds": [
             "exploit-arc",
             "empire-arc"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "credits": [
+              {
+                "role": "Shout-outs",
+                "names": [
+                  "MapiccMc",
+                  "roshambogames",
+                  "ManePear",
+                  "FlameFragsMC",
+                  "Leowook",
+                  "Squiddo",
+                  "JepexOfficial",
+                  "planetlord"
+                ]
+              }
+            ]
+          }
         },
         {
           "episodeKey": "wG9dbWNsems",
@@ -9351,7 +9639,23 @@ export const data = {
           "relatedIds": [
             "exploit-arc",
             "empire-arc"
-          ]
+          ],
+          "uploadNotes": {
+            "checkedAt": "2026-12-12",
+            "runtime": "59:39",
+            "credits": [
+              {
+                "role": "Acknowledgments",
+                "names": [
+                  "RaysWorks",
+                  "Igna778",
+                  "JKM115",
+                  "cubicmetre",
+                  "myreneario7216"
+                ]
+              }
+            ]
+          }
         }
       ],
       "episodeSource": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere/Videos"

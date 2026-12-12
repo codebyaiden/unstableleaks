@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.15';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.15';
+import { data } from './data.js?v=2.0.16';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.16';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -271,6 +271,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     [
       titleOf(v),
       guard() ? '' : v.summary,
+      guard() ? '' : v.premise,
+      ...(guard() ? [] : v.uploadNotes?.credits.flatMap(g=>g.names) || []),
       ...(guard() ? [] : rosterByEpisode.get(v.id) || []).map(w => w.name),
       D.channels[v.uploader]?.name,
       ...(guard() ? [] : v.characters || []).map((s) => D.wiki.find((w) => w.slug === s)?.name || s),
@@ -392,6 +394,21 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
           : '')
       : empty('No matching episodes', 'Try another search or creator.');
   }
+  function originalCredits(v) {
+    if (!v.uploadNotes || guard()) return '';
+    const {credits,checkedAt} = v.uploadNotes;
+    return '<details class="chapter"><summary>Video credits</summary>'+
+      '<p class="small muted">Selected names from the creator’s description. A production credit doesn’t confirm a character appearance.</p>'+
+      credits.map(g=>'<h3>'+e(g.role)+'</h3><p class="episode-summary">'+e(g.names.join(' · '))+'</p>').join('')+
+      profileSource(videoHref(v),'Original upload')+' <span class="small muted">Checked '+e(date(checkedAt))+'</span></details>';
+  }
+  function episodeChapters(v) {
+    if (guard() || v.summary) return '';
+    return D.wiki.filter(w=>w.kind==='Storyline').map(w=>{
+      const history = historyRows(w).filter(h=>h.episodeId===v.id || h.episodeIds?.includes(v.id));
+      return history.length ? section(w.name,'/wiki/'+w.slug,historyEntries({history})) : '';
+    }).join('');
+  }
   function episodeDetail(v) {
     const c = D.channels[v.uploader],
       characters = (v.characters || []).map(findWiki).filter(Boolean),
@@ -415,7 +432,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         '">' +
         e(c?.name || 'Creator') +
         '</a><span>' +
-        date(v.date) + (v.wikiEpisodeNumber ? ' · Episode '+e(v.wikiEpisodeNumber) : '') +
+        date(v.date) + (v.uploadNotes?.runtime ? ' · '+e(v.uploadNotes.runtime) : '') + (v.wikiEpisodeNumber ? ' · Episode '+e(v.wikiEpisodeNumber) : '') +
         '</span></div><h1>' +
         e(titleOf(v)) +
         '</h1><div class="row"><a class="button primary" href="' +
@@ -432,7 +449,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         (!guard() && v.summary
           ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + '</p>' + (v.summarySource ? profileSource(v.summarySource, 'Story source') : ''))
           : '') +
-        (!guard() && v.premise && !v.summary ? section('Episode premise', '', '<p class="episode-summary">' + e(v.premise) + '</p>') : '') +
+        (!guard() && v.premise && !v.summary ? section('Episode premise', '', '<p class="episode-summary">' + e(v.premise) + (v.uploadNotes?' '+profileSource(videoHref(v),'Original upload'):'') + '</p>') : '') +
+        episodeChapters(v) + originalCredits(v) +
         (!guard() && rosterByEpisode.has(v.id) ? section('Roster credits', '',
           '<p class="small muted">The member directory lists these names here. A listing alone doesn’t verify an on-screen appearance. '+directoryLink()+'</p>'+
           '<div class="wiki-list">'+rosterByEpisode.get(v.id).map(wikiRow).join('')+'</div>') : '') +
