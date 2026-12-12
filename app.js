@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.43';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.43';
+import { data } from './data.js?v=2.0.44';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.44';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -15,11 +15,11 @@ const icons = {
   "image": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"3\"/><circle cx=\"8.5\" cy=\"9.5\" r=\"1.2\"/><path d=\"m4.5 17 4-4 3.2 3.2 3.5-4 4.3 4.8\"/>",
   "close": "<path d=\"m6.5 6.5 11 11m0-11-11 11\"/>",
   "check": "<path d=\"m5.5 12.5 4.2 4.2 8.8-9\"/>",
-  "book": "<path d=\"M12 6.2C9.8 4.7 7.2 4.2 4.5 4.8A1.3 1.3 0 0 0 3.5 6v11.8c0 .8.7 1.3 1.5 1.1 2.7-.6 4.9-.2 7 1.2 2.1-1.4 4.3-1.8 7-1.2.8.2 1.5-.3 1.5-1.1V6a1.3 1.3 0 0 0-1-1.2c-2.7-.6-5.3-.1-7.5 1.4ZM12 6.2v13.9\"/>",
+  "book": "<path d=\"M12 6C9.7 4.6 7 4.3 4.5 5A1.5 1.5 0 0 0 3.5 6.4v10.8a1.5 1.5 0 0 0 1.9 1.4c2.6-.7 4.6-.1 6.6 1.1 2-1.2 4-1.8 6.6-1.1a1.5 1.5 0 0 0 1.9-1.4V6.4A1.5 1.5 0 0 0 19.5 5C17 4.3 14.3 4.6 12 6Zm0 0v13.7\"/>",
   "refresh": "<path d=\"M19.5 8.5A8 8 0 0 0 5.3 6.7L3.5 10m0-5v5h5m-4 5.5a8 8 0 0 0 14.2 1.8l1.8-3.3m0 5v-5h-5\"/>",
   "wifi": "<path d=\"M3 8.5a14 14 0 0 1 18 0M6.2 12a9 9 0 0 1 11.6 0M9.3 15.5a4.2 4.2 0 0 1 5.4 0M12 19h.01\"/>",
-  "home": "<path d=\"m3.5 10 7-6.1a2.2 2.2 0 0 1 3 0l7 6.1M5.5 9v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V9M10 20v-5a2 2 0 0 1 4 0v5\"/>",
-  "leaks": "<path d=\"M3 12c1.1-1.8 2.5-3.3 4.2-4.4M10 6.2a10.6 10.6 0 0 1 2-.2c4.6 0 7.8 3 9 6-1 1.6-2.1 2.9-3.6 4M14.5 17.7a10 10 0 0 1-2.5.3c-4.6 0-7.8-3-9-6M4 4l16 16M10 10a2.8 2.8 0 0 0 4 4\"/>",
+  "home": "<path d=\"m3.5 10 7.2-6.1a2 2 0 0 1 2.6 0l7.2 6.1M6 10.5v7a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-7\"/>",
+  "leaks": "<path d=\"M3 12c1.1-1.8 2.5-3.2 4.2-4.3M10.2 6.2C15 5.3 19 8.5 21 12c-.8 1.3-1.9 2.5-3.2 3.5M14.2 17.7C9.5 19 5.3 15.7 3 12M4 4l16 16M10.1 10.1a2.7 2.7 0 0 0 3.8 3.8\"/>",
   "poll": "<path d=\"M4.5 19h15M7 15.5V10m5 5.5V5m5 10.5v-3\"/>",
   "play": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"3.5\"/><path d=\"M10 9v6l5-3-5-3Z\"/>",
   "people": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3.5 19v-1.5a5.5 5.5 0 0 1 11 0V19M16 5.2a3 3 0 0 1 0 5.6m1.5 3a4.5 4.5 0 0 1 3 4.2v1\"/>",
@@ -35,7 +35,7 @@ const icons = {
   "settings": "<path d=\"M9.8 4.2 10.5 3h3l.7 1.2 1.4.8 1.5-.1 2.1 2.1-.1 1.5.8 1.4 1.1.7v3l-1.1.7-.8 1.4.1 1.5-2.1 2.1-1.5-.1-1.4.8-.7 1.1h-3l-.7-1.1-1.4-.8-1.5.1-2.1-2.1.1-1.5-.8-1.4L3 13.5v-3l1.1-.7.8-1.4-.1-1.5L6.9 4.8l1.5.1 1.4-.7Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>",
   "discord": "<path d=\"M5.5 5.5c2-.9 4-.9 4-.9L10.5 6h3l1-1.4s2 0 4 .9c1.5 2.5 2.5 6.5 2.5 10.5a12 12 0 0 1-5.5 3l-1-2.2m-5 0-1 2.2a12 12 0 0 1-5.5-3c0-4 1-8 2.5-10.5ZM7.5 15.5c2.5 1.2 6.5 1.2 9 0\"/><path d=\"M8.5 11.5h.01m7 0h.01\"/>",
   "upload": "<path d=\"M12 15.5V4m-4 4 4-4 4 4M4 14v4.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V14\"/>",
-  "film": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\"/><path d=\"M8 4.5v15m8-15v15M4 9.5h4m-4 5h4m8-5h4m-4 5h4\"/>",
+  "film": "<rect x=\"3.5\" y=\"4\" width=\"17\" height=\"16\" rx=\"3\"/><path d=\"M8 4v16m8-16v16M4 9.5h4m-4 5h4m8-5h4m-4 5h4\"/>",
   "grid": "<rect x=\"4\" y=\"4\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"14\" y=\"4\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"4\" y=\"14\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"6\" height=\"6\" rx=\"1.5\"/>",
   "list": "<path d=\"M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01\"/>",
   "eye": "<path d=\"M3 12c2.4-4 5.4-6 9-6s6.6 2 9 6c-2.4 4-5.4 6-9 6s-6.6-2-9-6Z\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>"
@@ -1316,13 +1316,45 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       )?.focus({ preventScroll: true });
     } else if (restore) (menuTrigger.getClientRects().length?menuTrigger:moreButton.getClientRects().length?moreButton:menuButton).focus({preventScroll:true});
   }
-  function syncMobileNav(){
-    const index=mobilePrimary.findIndex(([p])=>p==='/'?route==='/':route===p||route.startsWith(p+'/'));
-    const dock=$('#mobile-nav'),active=menuOpen||index<0?4:index;
-    dock.style.setProperty('--nav-index',String(active));dock.style.setProperty('--dock-spot',(active*20+10)+'%');
-    [...dock.children].forEach((node,i)=>node.classList.toggle('dock-active',i===active));
-    moreButton.classList.toggle('section-current',index<0);
+  // One geometry source for the notch and the real icon-bearing selection.
+  // Avoid registered CSS properties and independently moving pseudo-elements.
+  const dock=$('#mobile-nav'),dockBody=$('.dock-body',dock),dockMarker=$('.dock-selection',dock);
+  const dockMaskBase=$('.dock-mask-base',dock),dockNotch=$('.dock-notch',dock),dockShell=$('.dock-shell',dock);
+  let dockX=null,dockTarget=null,dockFrame=0,dockWidth=0,dockHeight=0,dockGlyph='';
+  function paintDock(x){
+    dockX=x;
+    const y=13,r=23;
+    dockNotch.setAttribute('d','M '+(x-32)+' -2 H '+(x+32)+' C '+(x+27)+' 0 '+(x+r)+' 6 '+(x+r)+' '+y+' A '+r+' '+r+' 0 0 1 '+(x-r)+' '+y+' C '+(x-r)+' 6 '+(x-27)+' 0 '+(x-32)+' -2 Z');
+    dockMarker.style.transform='translate3d('+(x-20)+'px, -7px, 0)';
+    dockMarker.dataset.center=String(x);
   }
+  function syncMobileNav(instant=false){
+    const index=mobilePrimary.findIndex(([p])=>p==='/'?route==='/':route===p||route.startsWith(p+'/'));
+    const active=menuOpen||index<0?4:index,items=[...dock.querySelectorAll(':scope > a, :scope > button')];
+    dock.style.setProperty('--nav-index',String(active));
+    items.forEach((node,i)=>node.classList.toggle('dock-active',i===active));
+    moreButton.classList.toggle('section-current',index<0);
+    if(items.length!==5)return;
+    const glyph=active===4?(menuOpen?'close':'more'):mobilePrimary[active][2];
+    if(glyph!==dockGlyph){dockMarker.innerHTML=icon(glyph);dockGlyph=glyph;dockMarker.dataset.glyph=glyph;}
+    const width=dock.clientWidth,height=dock.clientHeight;
+    if(!width||!height){cancelAnimationFrame(dockFrame);dockFrame=0;dockX=null;dockTarget=null;return;}
+    const resized=width!==dockWidth||height!==dockHeight;
+    if(resized){
+      dockWidth=width;dockHeight=height;dockBody.setAttribute('viewBox','0 0 '+width+' '+height);
+      for(const rect of [dockMaskBase,dockShell]){rect.setAttribute('width',width);rect.setAttribute('height',height);}
+      dockShell.setAttribute('rx',height/2);
+    }
+    const target=items[active].offsetLeft+items[active].offsetWidth/2;
+    if(!instant&&!resized&&target===dockTarget&&!reduced.matches)return;
+    cancelAnimationFrame(dockFrame);dockFrame=0;dockTarget=target;
+    if(instant||resized||dockX===null||reduced.matches||Math.abs(target-dockX)<.5){paintDock(target);return;}
+    const from=dockX,start=performance.now();
+    const tick=now=>{const t=Math.max(0,Math.min(1,(now-start)/300)),p=1-Math.pow(1-t,3);paintDock(from+(target-from)*p);if(t<1)dockFrame=requestAnimationFrame(tick);else{dockFrame=0;paintDock(target);}};
+    dockFrame=requestAnimationFrame(tick);
+  }
+  if(typeof ResizeObserver==='function')new ResizeObserver(()=>syncMobileNav(true)).observe(dock);
+  reduced.addEventListener('change',()=>syncMobileNav(true));
   let chromeReady = false;
   function chrome() {
     const current = (path) =>
@@ -1363,10 +1395,10 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   let compactHeader=false,scrollFrame=0;
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
-    const p=mobileLayout.matches?Math.max(0,Math.min(1,(scrollY-8)/172)):0;
+    const p=mobileLayout.matches?Math.max(0,Math.min(1,(scrollY-8)/212)):0;
     const progress=p*p*(3-2*p);
     $('#header').style.setProperty('--header-progress',progress.toFixed(4));
-    const compact=mobileLayout.matches&&(compactHeader?scrollY>100:scrollY>140);
+    const compact=mobileLayout.matches&&(compactHeader?scrollY>135:scrollY>185);
     if(compact===compactHeader)return;
     compactHeader=compact;
     document.body.classList.toggle('header-compact',compact);
@@ -1881,7 +1913,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   let resizeFrame;
   window.addEventListener('resize', () => {
     cancelAnimationFrame(resizeFrame);
-    resizeFrame = requestAnimationFrame(() => {if(menuOpen&&!menuTrigger.getClientRects().length)setMenu(false,false);syncSegments(false);});
+    resizeFrame = requestAnimationFrame(() => {if(menuOpen&&!menuTrigger.getClientRects().length)setMenu(false,false);syncMobileNav(true);syncSegments(false);});
   }, { passive: true });
   history.scrollRestoration = 'manual';
   window.addEventListener('scroll', scheduleScroll, { passive: true });

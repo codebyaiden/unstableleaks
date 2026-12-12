@@ -49,7 +49,7 @@ try{
    assert.equal(await nav.locator('[aria-current=page]').textContent(),'Episodes');
    await page.evaluate(()=>window.scrollTo(0,800));
    await page.waitForFunction(()=>document.body.classList.contains('header-compact'));
-   const header=await page.locator('#header').boundingBox(),brand=await page.locator('#header .brand').boundingBox();assert(header.y>=-1&&header.y<=1,'header stays at top');assert(Math.abs(brand.x+brand.width/2-width/2)<2,'brand is centered');assert.equal(await page.locator('#search-icon').isVisible(),false);assert.equal(await page.locator('#search-icon').getAttribute('tabindex'),'-1');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--nav-index')),'2');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--dock-spot')),'50%');assert.equal(await nav.locator('a.dock-active').getAttribute('aria-label'),'Episodes');
+   const header=await page.locator('#header').boundingBox(),brand=await page.locator('#header .brand').boundingBox();assert(header.y>=-1&&header.y<=1,'header stays at top');assert(Math.abs(brand.x+brand.width/2-width/2)<2,'brand is centered');assert.equal(await page.locator('#search-icon').isVisible(),false);assert.equal(await page.locator('#search-icon').getAttribute('tabindex'),'-1');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--nav-index')),'2');assert.equal(await nav.locator('a.dock-active').getAttribute('aria-label'),'Episodes');
    const b=await nav.boundingBox();assert(b.y+b.height<=height+1&&b.y>=0,'bottom nav fits viewport');
   }
   await trigger.click();
