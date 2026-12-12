@@ -2736,7 +2736,13 @@ export const data = {
         "spoke",
         "wemmbu",
         "parrot",
-        "ashswagg"
+        "ashswagg",
+        "jamato-p",
+        "mapicc",
+        "therealsquiddo",
+        "roshambogames",
+        "jepexx",
+        "planetlord"
       ],
       "history": [
         {
@@ -2748,7 +2754,8 @@ export const data = {
             "wG9dbWNsems"
           ],
           "relatedIds": [
-            "spoke"
+            "spoke",
+            "jamato-p"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
           "verifiedAt": "2026-12-12"
@@ -2764,7 +2771,10 @@ export const data = {
           ],
           "relatedIds": [
             "spoke",
-            "wemmbu"
+            "wemmbu",
+            "therealsquiddo",
+            "jamato-p",
+            "roshambogames"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
           "verifiedAt": "2026-12-12"
@@ -2782,7 +2792,8 @@ export const data = {
           "relatedIds": [
             "spoke",
             "parrot",
-            "wemmbu"
+            "wemmbu",
+            "jamato-p"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
           "verifiedAt": "2026-12-12"
@@ -2798,7 +2809,12 @@ export const data = {
           "relatedIds": [
             "spoke",
             "princezam",
-            "flamefrags"
+            "flamefrags",
+            "mapicc",
+            "roshambogames",
+            "jepexx",
+            "planetlord",
+            "leow0ok"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
           "verifiedAt": "2026-12-12"
@@ -2814,7 +2830,10 @@ export const data = {
           "relatedIds": [
             "spoke",
             "ashswagg",
-            "invisible-mafia-arc"
+            "invisible-mafia-arc",
+            "mapicc",
+            "therealsquiddo",
+            "garlic-hamster"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization",
           "verifiedAt": "2026-12-12"
@@ -2846,7 +2865,9 @@ export const data = {
         "parrot",
         "wifies",
         "eggchan",
-        "flamefrags"
+        "flamefrags",
+        "tyrad",
+        "leow0ok"
       ],
       "history": [
         {
@@ -2860,7 +2881,8 @@ export const data = {
           "relatedIds": [
             "wemmbu",
             "spoke",
-            "exploit-arc"
+            "exploit-arc",
+            "tyrad"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
           "verifiedAt": "2026-12-12"
@@ -3136,9 +3158,35 @@ export const data = {
         "mafia"
       ],
       "appearanceIds": [
-        "x9-V64fR9sU"
+        "x9-V64fR9sU",
+        "E5jfdzB6RnY",
+        "KyLqZkfv3BU"
       ],
       "history": [
+        {
+          "title": "Raiding the vaults",
+          "summary": "Mapicc agrees to help Spoke clear Roshambo’s caches rather than keep the duplicated wealth. Destroying Jepexx’s home shows them that their attempts to restore order have hurt another player.",
+          "episodeId": "E5jfdzB6RnY",
+          "relatedIds": [
+            "spoke",
+            "roshambogames",
+            "jepexx"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "title": "Leaving Ashswagg behind",
+          "summary": "Mapicc objects to trusting Ash with Squiddo’s list. Spoke eventually reconciles with him, but Ash has already used the list to turn the server against them.",
+          "episodeId": "KyLqZkfv3BU",
+          "relatedIds": [
+            "spoke",
+            "ashswagg",
+            "therealsquiddo"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        },
         {
           "title": "Against the Mafia",
           "summary": "Mapicc and Spoke investigated the prison at spawn and returned to District 13 to discuss their discoveries.",
@@ -3159,7 +3207,8 @@ export const data = {
           "detail": "Close friend and teammate",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
         }
-      ]
+      ],
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "jamato-p",
@@ -3180,11 +3229,28 @@ export const data = {
       ],
       "history": [
         {
+          "title": "Where the partnership broke",
+          "summary": "Jamato shows Spoke the old anomalies and helps conceal testing beneath the Wonders. When Spoke wants to push further, Jamato refuses; he returns to help destroy their work before saying goodbye.",
+          "episodeId": "wG9dbWNsems",
+          "relatedIds": [
+            "spoke",
+            "exploit-arc",
+            "therealsquiddo"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+        },
+        {
           "title": "Mapicc and the Far Lands",
           "summary": "JamatoP tried to keep Mapicc away from Spoke, but the two eventually encountered each other in the Far Lands.",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Mapicc"
         }
-      ]
+      ],
+      "appearanceIds": [
+        "wG9dbWNsems",
+        "s4Qm81fKfyk"
+      ],
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "leow0ok",
@@ -3211,7 +3277,34 @@ export const data = {
           "detail": "Documented leadership",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Leow0ok"
         }
-      ]
+      ],
+      "appearanceIds": [
+        "E5jfdzB6RnY"
+      ],
+      "history": [
+        {
+          "title": "Guarding the Empire and the sky vault",
+          "summary": "Leow0ok is among the guards who pursue Spoke and Mapicc in PrinceZam’s territory, and later defends the sky vault beside PlanetLord.",
+          "episodeId": "E5jfdzB6RnY",
+          "relatedIds": [
+            "zam-empire",
+            "planetlord",
+            "mapicc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "zam-empire",
+          "name": "Zam Empire",
+          "state": "unspecified",
+          "detail": "Documented as a guard in the early story; later membership not verified.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        }
+      ],
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "spawn",
@@ -3236,6 +3329,371 @@ export const data = {
           "summary": "Wemmbu, Spoke and Parrot built houses at spawn before the Zam Empire began expanding in the area.",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Spawn"
         }
+      ]
+    },
+    {
+      "slug": "therealsquiddo",
+      "name": "TheRealSquiddo",
+      "kind": "Character",
+      "role": "Builder",
+      "description": "Squiddo led the team Spoke hired to build the Wonders. The projects gave his experiments a hiding place, while his payment drew Squiddo into the later hunt for duplicated goods.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+      "verifiedAt": "2026-12-12",
+      "aliases": [
+        "Squiddo"
+      ],
+      "relatedIds": [
+        "exploit-arc",
+        "spoke",
+        "jamato-p",
+        "mapicc",
+        "garlic-hamster"
+      ],
+      "history": [
+        {
+          "title": "Building the Wonders",
+          "summary": "Squiddo accepts Spoke’s commission for five monuments. After a server crash, she finds a broken Nether portal; Spoke persuades her not to alert the others.",
+          "episodeId": "wG9dbWNsems",
+          "relatedIds": [
+            "spoke",
+            "jamato-p",
+            "exploit-arc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+        },
+        {
+          "title": "The list of farms",
+          "summary": "Spoke acquires Squiddo’s farm list while Mapicc distracts her. Ashswagg’s effort to get the same list later makes it central to the betrayal.",
+          "episodeId": "KyLqZkfv3BU",
+          "relatedIds": [
+            "mapicc",
+            "ashswagg",
+            "exploit-arc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "detail": "Hired Squiddo to build the Wonders.",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+        },
+        {
+          "targetId": "garlic-hamster",
+          "type": "companion",
+          "detail": "Squiddo’s hamster appears with her when Spoke and Mapicc visit.",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        }
+      ],
+      "appearanceIds": [
+        "wG9dbWNsems",
+        "E5jfdzB6RnY",
+        "KyLqZkfv3BU"
+      ]
+    },
+    {
+      "slug": "roshambogames",
+      "name": "Roshambogames",
+      "kind": "Character",
+      "role": "Guardian of the Wonders",
+      "description": "One of the guards recruited by Spoke. Roshambo later controls stockpiles of duplicated goods that draw Spoke and Mapicc into a fight over the server’s resources.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+      "verifiedAt": "2026-12-12",
+      "aliases": [
+        "Roshambo",
+        "Ro"
+      ],
+      "relatedIds": [
+        "exploit-arc",
+        "spoke",
+        "mapicc",
+        "planetlord",
+        "zam-empire"
+      ],
+      "history": [
+        {
+          "title": "Recruitment",
+          "summary": "Spoke recruits Roshambo to guard the Wonders while trying to keep the experiments hidden.",
+          "episodeId": "wG9dbWNsems",
+          "relatedIds": [
+            "spoke",
+            "exploit-arc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+        },
+        {
+          "title": "The vaults",
+          "summary": "Roshambo confronts Spoke after the latter destroys a stockpile and later sets a trap in the End. Recovery of the remaining goods becomes a goal for Spoke and Mapicc.",
+          "episodeId": "E5jfdzB6RnY",
+          "relatedIds": [
+            "spoke",
+            "mapicc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "title": "The flower farm",
+          "summary": "Roshambo and PlanetLord say they have left exploits behind. A farm is destroyed during their encounter with Spoke and Mapicc, and Roshambo initially blames the pair.",
+          "episodeId": "KyLqZkfv3BU",
+          "relatedIds": [
+            "mapicc",
+            "planetlord",
+            "ashswagg"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "detail": "Spoke recruited him as a guardian.",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "state": "former"
+        },
+        {
+          "targetId": "spoke",
+          "type": "enemy",
+          "detail": "They clash over Roshambo’s stockpiles.",
+          "episodeId": "E5jfdzB6RnY",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        }
+      ],
+      "appearanceIds": [
+        "wG9dbWNsems",
+        "E5jfdzB6RnY",
+        "KyLqZkfv3BU"
+      ]
+    },
+    {
+      "slug": "jepexx",
+      "name": "Jepexx",
+      "kind": "Character",
+      "role": "Trader and farm builder",
+      "description": "Jepexx’s trading hall and home become collateral in Spoke and Mapicc’s hunt for duplicated resources.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "exploit-arc",
+        "spoke",
+        "mapicc"
+      ],
+      "history": [
+        {
+          "title": "A vault beneath his field",
+          "summary": "Spoke and Mapicc find a hidden vault under Jepexx’s wheat field after targeting the coordinates. The strike destroys his home; they realize they have harmed someone who did not appear to know about the cache.",
+          "episodeId": "E5jfdzB6RnY",
+          "relatedIds": [
+            "spoke",
+            "mapicc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "title": "Return to the trading hall",
+          "summary": "When Spoke and Mapicc return, Jepexx shows them the guardian farm he has been working on. His farms later suffer further damage in Ashswagg’s campaign.",
+          "episodeId": "KyLqZkfv3BU",
+          "relatedIds": [
+            "mapicc",
+            "ashswagg"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        }
+      ],
+      "appearanceIds": [
+        "E5jfdzB6RnY",
+        "KyLqZkfv3BU"
+      ]
+    },
+    {
+      "slug": "planetlord",
+      "name": "PlanetLord",
+      "kind": "Character",
+      "role": "Vault guard",
+      "description": "A guard at the sky vault who later crosses paths with Spoke and Mapicc again while collecting supplies.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "exploit-arc",
+        "roshambogames",
+        "spoke",
+        "mapicc"
+      ],
+      "history": [
+        {
+          "title": "The sky vault",
+          "summary": "PlanetLord and Leow0ok defend the vault against Spoke and Mapicc. The attackers return after their first attempt and destroy the stored goods.",
+          "episodeId": "E5jfdzB6RnY",
+          "relatedIds": [
+            "spoke",
+            "mapicc",
+            "leow0ok"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "title": "Return of the stockpiles",
+          "summary": "Spoke and Mapicc take supplies from PlanetLord but lose him in the pursuit. He later appears with Roshambo at the flower farm.",
+          "episodeId": "KyLqZkfv3BU",
+          "relatedIds": [
+            "roshambogames",
+            "mapicc"
+          ],
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        }
+      ],
+      "appearanceIds": [
+        "E5jfdzB6RnY",
+        "KyLqZkfv3BU"
+      ]
+    },
+    {
+      "slug": "jumperwho",
+      "name": "JumperWho",
+      "kind": "Character",
+      "role": "Guardian of the Wonders",
+      "description": "JumperWho was among the players Spoke recruited to guard the Wonders during his experiments with JamatoP.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "exploit-arc",
+        "spoke",
+        "jamato-p",
+        "roshambogames"
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "detail": "Recruited by Spoke as a guardian in the opening episode.",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "state": "former"
+        }
+      ],
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ]
+    },
+    {
+      "slug": "derapchu",
+      "name": "Derapchu",
+      "kind": "Character",
+      "role": "Guardian of the Wonders",
+      "description": "Derapchu was among the players Spoke recruited to guard the Wonders during his experiments with JamatoP.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "exploit-arc",
+        "spoke",
+        "jamato-p",
+        "roshambogames"
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "detail": "Recruited by Spoke as a guardian in the opening episode.",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "state": "former"
+        }
+      ],
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ]
+    },
+    {
+      "slug": "fantst",
+      "name": "Fantst",
+      "kind": "Character",
+      "role": "Guardian of the Wonders",
+      "description": "Fantst was among the players Spoke recruited to guard the Wonders during his experiments with JamatoP.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "exploit-arc",
+        "spoke",
+        "jamato-p",
+        "roshambogames"
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "detail": "Recruited by Spoke as a guardian in the opening episode.",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
+          "state": "former"
+        }
+      ],
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ]
+    },
+    {
+      "slug": "tyrad",
+      "name": "Tyrad",
+      "kind": "Character",
+      "role": "Vault guard",
+      "description": "Tyrad spots Wemmbu during his attempt to enter Spoke’s vault and fights him as he tries to advance.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "empire-arc",
+        "wemmbu",
+        "spoke"
+      ],
+      "relationships": [
+        {
+          "targetId": "wemmbu",
+          "type": "opponent",
+          "detail": "Fights Wemmbu during the vault intrusion.",
+          "episodeId": "s4Qm81fKfyk",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault"
+        }
+      ],
+      "appearanceIds": [
+        "s4Qm81fKfyk"
+      ]
+    },
+    {
+      "slug": "garlic-hamster",
+      "name": "Garlic Hamster",
+      "kind": "Character",
+      "role": "Pet",
+      "description": "Squiddo’s named hamster is with her when Spoke and Mapicc visit in search of the farm list.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization",
+      "verifiedAt": "2026-12-12",
+      "relatedIds": [
+        "therealsquiddo",
+        "exploit-arc"
+      ],
+      "relationships": [
+        {
+          "targetId": "therealsquiddo",
+          "type": "companion",
+          "detail": "Observed as Squiddo’s hamster in this episode.",
+          "episodeId": "KyLqZkfv3BU",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Bankrupted_Minecraft%27s_Richest_Civilization"
+        }
+      ],
+      "appearanceIds": [
+        "KyLqZkfv3BU"
       ]
     }
   ],
@@ -4057,7 +4515,9 @@ export const data = {
           "characters": [
             "wemmbu",
             "spoke",
-            "parrot"
+            "parrot",
+            "tyrad",
+            "jamato-p"
           ],
           "wikiEpisodeNumber": 3,
           "articleVerifiedAt": "2026-12-12",
@@ -5217,7 +5677,13 @@ export const data = {
             "eggchan",
             "ashswagg",
             "spoke",
-            "wemmbu"
+            "wemmbu",
+            "therealsquiddo",
+            "roshambogames",
+            "jepexx",
+            "planetlord",
+            "garlic-hamster",
+            "mapicc"
           ],
           "wikiEpisodeNumber": 11,
           "articleVerifiedAt": "2026-12-12",
@@ -5241,7 +5707,13 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "flamefrags",
-            "spoke"
+            "spoke",
+            "therealsquiddo",
+            "roshambogames",
+            "jepexx",
+            "planetlord",
+            "mapicc",
+            "leow0ok"
           ],
           "wikiEpisodeNumber": 4,
           "articleVerifiedAt": "2026-12-12",
@@ -5264,7 +5736,13 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "wemmbu",
-            "spoke"
+            "spoke",
+            "therealsquiddo",
+            "roshambogames",
+            "jumperwho",
+            "derapchu",
+            "fantst",
+            "jamato-p"
           ],
           "wikiEpisodeNumber": 1,
           "articleVerifiedAt": "2026-12-12",

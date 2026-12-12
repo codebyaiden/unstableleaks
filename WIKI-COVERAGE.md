@@ -101,3 +101,7 @@ The complete inventory remains open. The chronology starts before the first rele
 ## Supplemental indexed-source batch
 
 9 new partial profiles: District 13, Zam Empire, Bounty Assassin Team, Spoke Galactic Empire, Wemmbu's Civilization, Mapicc, JamatoP, Leow0ok, Spawn. Historical claims are drawn only from indexed wiki excerpts, crawled approximately five months before this review; direct Fandom article requests were blocked. Do not count these as individually reviewed live articles, complete biographies, or current-status verification. Revisit the full articles and resolve exact chronology before upgrading coverage. Existing routes and source inventory are preserved. Added six external NameMC skin references; no artwork was copied or marked approved. No new episode articles individually verified.
+
+## Character inventory and early cast batch · 2026-12-12 UTC
+
+The [character coverage inventory](WIKI-CHARACTERS.md) records 29 published character IDs (all partial) plus 14 named identities to verify. Nine new profiles derive from already-read live Season 1 pages, including the named pet Garlic Hamster and minor vault guard Tyrad. JamatoP, Mapicc and Leow0ok gained early plot and episode links. Verified portions were wired into arc history and episode casts; no new episode articles were reviewed for this batch and no ending status, actor identity, or portrait license was inferred. The archive stays at 166 episodes. Follow the character discovery queue and resume the chronology at episode 6. Do not replace either track with the other.

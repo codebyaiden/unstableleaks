@@ -128,3 +128,19 @@ test('chronology links unique events to documented episodes and concurrent viewp
     assert(matches[0].summary&&matches[0].articleVerifiedAt);
   }
 });
+
+test('minor roles and named pets resolve in the episode archive without inferred status',()=>{
+  const extra={
+    therealsquiddo:'wG9dbWNsems',roshambogames:'E5jfdzB6RnY',jepexx:'E5jfdzB6RnY',
+    planetlord:'E5jfdzB6RnY',jumperwho:'wG9dbWNsems',derapchu:'wG9dbWNsems',
+    fantst:'wG9dbWNsems',tyrad:'s4Qm81fKfyk','garlic-hamster':'KyLqZkfv3BU'
+  };
+  for(const [slug,id] of Object.entries(extra)){
+    const p=bySlug.get(slug);assert(p.appearanceIds.includes(id));assert(byId.get(id).characters.includes(slug));
+    assert(!p.status);assert(!p.portrait);
+  }
+  assert.equal(bySlug.get('garlic-hamster').relationships[0].targetId,'therealsquiddo');
+  assert.equal(bySlug.get('roshambogames').relationships.filter(r=>r.targetId==='spoke'&&r.state==='former').length,1);
+  assert.equal(bySlug.get('mapicc').history[0].episodeId,'E5jfdzB6RnY');
+  assert(bySlug.get('exploit-arc').history.find(e=>e.eventId==='ash-farm-betrayal').relatedIds.includes('garlic-hamster'));
+});
