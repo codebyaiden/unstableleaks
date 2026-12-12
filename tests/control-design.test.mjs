@@ -25,7 +25,7 @@ test('full viewport hero and enhanced controls preserve native filtering',()=>{
  assert(app.includes("select.dispatchEvent(new Event('change',{bubbles:true}))"));
  assert(app.includes('enhanceSelects();'));
  assert(app.includes('data-head-fallback'));
- assert(!app.includes('startHero('));
+ assert(app.includes('startHero('));assert(app.includes('the Forge'));assert(css.includes('url(/assets/valley.svg)'));assert(app.includes('stopHero();'));
 });
 
 test('mobile navigation exposes four primary routes and a reachable more button',()=>{

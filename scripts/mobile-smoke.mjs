@@ -11,6 +11,17 @@ try{
   const page=await context.newPage(),errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:4173')?r.continue():r.abort());
+  await page.goto('http://127.0.0.1:4173/');
+  await page.locator('#hero-prefix').waitFor();
+  assert.equal(await page.locator('#hero-prefix').textContent(),'what happens next');
+  assert((await page.locator('.hero').evaluate(el=>getComputedStyle(el).backgroundImage)).includes('valley.svg'));
+  if(width===393){
+   await page.emulateMedia({reducedMotion:'no-preference'});
+   await page.waitForFunction(()=>document.querySelector('#hero-topic')?.textContent==='the Forge',{},{timeout:12000});
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'animated hero must fit mobile');
+   await page.emulateMedia({reducedMotion:'reduce'});
+   await page.waitForFunction(()=>document.querySelector('#hero-prefix')?.textContent==='what happens next');
+  }
   await page.goto('http://127.0.0.1:4173/episodes');
   await page.locator('#episode-results .episode-card').first().waitFor();
   const mobile=width<=900,nav=page.locator('#mobile-nav'),menu=page.locator('#menu'),trigger=page.locator(mobile?'#mobile-more':'#menu-button');

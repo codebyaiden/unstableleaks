@@ -486,7 +486,7 @@ main {
   place-items: center;
   text-align: center;
   padding: calc(var(--head) + 36px) 16px 72px;
-  background: var(--hero-image, none) center/cover, var(--bg);
+  background: linear-gradient(#07081266, transparent 25%, #100c1d66 52%, #101112 100%), radial-gradient(ellipse at 50% 46%, #150e2277, transparent 68%), var(--hero-image, url(/assets/valley.svg)) center/cover;
 }
 .hero h1 {
   font-size: clamp(36px, 6vw, 72px);
@@ -2002,3 +2002,19 @@ svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrin
   .hero{min-height:calc(100dvh - var(--bottom) - var(--mobile-header));padding:14px var(--edge) 30px}
 }
 @media(prefers-reduced-motion:reduce){#menu,#mobile-nav a,#mobile-more{transition:none!important}}
+
+/* Preserve the original homepage's cinematic valley and typewriter identity. */
+.hero .hero-inner{width:100%;max-width:1100px;min-width:0}
+.hero h1{max-width:none;width:100%;font-size:clamp(40px,7vw,98px);font-weight:650;line-height:1.08;letter-spacing:-.045em;color:white;text-shadow:0 4px 28px #140f2580}
+.hero h1>span:first-child{display:block}
+.hero .hero-line{display:block;width:100%;height:1.35em;font-size:clamp(24px,6.5vw,88px);line-height:1.3;white-space:nowrap;text-wrap:nowrap}
+.hero .hero-line.long-phrase{font-size:clamp(20px,5.4vw,73px);height:calc(clamp(24px,6.5vw,88px)*1.35);line-height:calc(clamp(24px,6.5vw,88px)*1.3)}
+.hero-topic{color:var(--topic-from,#edbc87)}
+.hero-inner p{color:#f1edf4;text-shadow:0 1px 8px #000}
+.hero .prototype-note{color:#e2dce5;text-shadow:0 1px 6px #000}
+@media(max-width:900px){
+ .hero h1{font-size:clamp(36px,11vw,72px)}
+ .hero .hero-line{font-size:clamp(21px,8.1vw,60px);height:1.4em}
+ .hero .hero-line.long-phrase{font-size:clamp(17px,6.25vw,46px);height:calc(clamp(21px,8.1vw,60px)*1.4);line-height:calc(clamp(21px,8.1vw,60px)*1.3)}
+}
+@media(max-height:540px){.hero h1{font-size:clamp(30px,6vw,52px)}.hero .hero-line{font-size:clamp(21px,4.8vw,42px)}.hero .hero-line.long-phrase{font-size:clamp(17px,4vw,36px);height:calc(clamp(21px,4.8vw,42px)*1.35);line-height:calc(clamp(21px,4.8vw,42px)*1.3)}}

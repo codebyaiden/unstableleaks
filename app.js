@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.34';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.34';
+import { data } from './data.js?v=2.0.35';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.35';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -604,6 +604,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   }
   const timeline = (events) =>
     `<ol class="timeline">${events.map((ev) => `<li><time datetime="${e(ev.date)}">${date(ev.date)}</time><div><h3>${e(ev.title)}</h3><p>${e(ev.desc)}</p>${ev.id ? `<a class="text-link" href="/l/${ev.id}">View discovery ${icon('arrow')}</a>` : ''}</div></li>`).join('')}</ol>`;
+  let heroTimer=0,heroObserver=null;
+  function stopHero(){clearTimeout(heroTimer);heroObserver?.disconnect();heroObserver=null;}
   function home() {
     const reports = D.leaks.filter(isReport),
       featured = reports.length ? reports : D.leaks.filter(isExample),
@@ -612,7 +614,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1>Know what happens next.</h1><p>Explore the story, characters, episodes and latest discoveries from Unstable Universe.</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/wiki', 'Explore the wiki', 'book', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>Explore the story, characters, episodes and latest discoveries from Unstable Universe.</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/wiki', 'Explore the wiki', 'book', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -630,6 +632,60 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         .join('')}</div>`,
     )}${D.config.discordUrl ? section('Community', '', button(D.config.discordUrl, 'Join Discord', 'up')) : ''}</div>`;
   }
+  function startHero() {
+    clearTimeout(heroTimer);
+    const prefix = $('#hero-prefix'),
+      topic = $('#hero-topic');
+    if (!prefix || !topic) return;
+    prefix.textContent='what happens next';topic.textContent='';prefix.parentElement.classList.remove('long-phrase');
+    if(reduced.matches||document.hidden)return;
+    const phrases = [
+      ['what happens next', '', '', ''],
+      ['about ', 'the Forge', '#edbc87', '#f3d6af'],
+      ['about the ', 'World Destroyer', '#aebce9', '#d2b1f1'],
+      ['before ', 'the next upload', '#b0d4ce', '#c7dff5'],
+    ];
+    let i = 0,
+      pos = phrases[0][0].length,
+      erasing = true;
+    const tick = () => {
+      if (!prefix.isConnected || reduced.matches) return;
+      if (document.hidden || route!=='/') return;
+      const [a, b, c, d] = phrases[i];
+      prefix.textContent = a.slice(0, pos);
+      prefix.parentElement.classList.toggle('long-phrase', a.length + b.length > 19);
+      topic.textContent = b.slice(0, Math.max(0, pos - a.length));
+      topic.style.setProperty('--topic-from', c);
+      topic.style.setProperty('--topic-to', d);
+      if (erasing) {
+        if (pos > 0) {
+          pos--;
+          heroTimer = setTimeout(tick, 24);
+        } else {
+          i = (i + 1) % phrases.length;
+          erasing = false;
+          heroTimer = setTimeout(tick, 180);
+        }
+      } else if (pos < a.length + b.length) {
+        pos++;
+        heroTimer = setTimeout(tick, 48);
+      } else {
+        erasing = true;
+        heroTimer = setTimeout(tick, 3200);
+      }
+    };
+    heroTimer = setTimeout(tick, 3200);
+  }
+  function mountHero(){
+    stopHero();
+    const hero=$('.hero');if(!hero)return;
+    if(typeof IntersectionObserver==='function'){
+      heroObserver=new IntersectionObserver(entries=>{if(!hero.isConnected)return;if(entries[0]?.isIntersecting)startHero();else clearTimeout(heroTimer);},{threshold:0.05});
+      heroObserver.observe(hero);
+    }else startHero();
+  }
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopHero();else if(route==='/')mountHero();});
+  reduced.addEventListener('change',()=>{if(route==='/'){startHero();mountHero();}});
   function archive() {
     return page(
       heading('Leaks', 'Reports, clearly labeled examples and community theories.') +
@@ -1400,7 +1456,9 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
 
   function render({ animate = false, focus = false } = {}) {
     closeDropdown(false,true);
+    stopHero();
     main.innerHTML = content();
+    if(route==='/')mountHero();
     if (animate && !reduced.matches && main.firstElementChild?.animate) {
       const heading = main.querySelector('.page-heading, .profile-top, .article-head, .episode-hero, .hero-inner') || main.firstElementChild;
       heading.animate([{ transform: 'translateX(' + (document.documentElement.classList.contains('back') ? '-8' : '8') + 'px)' }, { transform: 'translateX(0)' }], {duration: 180, easing: 'cubic-bezier(.22,.75,.22,1)'});

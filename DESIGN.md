@@ -6,7 +6,7 @@ A restrained, dark, editorial Minecraft fan encyclopedia. Use the existing Geist
 - Use 12px controls, 16px popovers, modestly rounded cards, and pills only where they communicate selection or a switch. No glass, colored edge stripes, decorative grids, spotlight gradients or wide shadows.
 - Body and interactive text 15–16px, supporting text 13–14px, readable paragraph measure; clear heading hierarchy and balanced wrapping. Use ordinary sentence case.
 - Shared dropdowns retain native select values and events, with a custom opaque popup, checkmarks, keyboard navigation, reduced-motion support and viewport-aware placement. Search, status, cast group and other filters keep their existing semantics.
-- The home hero fills the usable viewport above mobile navigation. Stable headline, clear actions, no looping typewriter. Use meaningful source imagery if available; avoid illustrative placeholders as decorative backgrounds.
+- The home hero fills the usable viewport above mobile navigation. Restore the owner-approved typewriter headline and original local valley illustration; reserve stable text space, pause offscreen and on hidden tabs, respect reduced motion. Preserve clear actions.
 - Reuse the four existing YouTube channel avatars and retain current-account head and neutral fallback behavior. No new artwork approval is implied.
 - Motion communicates state: 140–220ms non-elastic transitions; disable nonessential motion when requested.
 
@@ -28,3 +28,5 @@ Faction profiles prioritize documented leaders, affiliates, opposition, technolo
 Wiki reading uses contextual blue inline links, article-first histories and sourced trim schematics. Non-character directory previews use related episode thumbnails only, never invented portraits. Creator filters reuse official channel avatars, category filters have type icons, and popularity uses real views with unknown values last.
 
 Mobile navigation: compact non-fixed top header (brand and search), four core bottom destinations (Home, Leaks, Episodes, Wiki) and More. More opens a thumb-reachable opaque bottom popover with search, uploads, predictions, saved and settings, plus Discord when configured. Desktop retains its navigation. Respect safe areas, keyboard focus, 44px targets and reduced motion. Shared original rounded 24-unit SVG UI glyphs use 2-unit strokes and consistent optical padding, inspired by the supplied Onyx reference; no proprietary icon pack was copied. Keep Minecraft textures, portraits and creator art distinct from UI icons.
+
+Owner-approved homepage identity is a deliberate exception to generic minimalism: preserve the original valley.svg art and four rotating Know phrases. Do not delete established visuals or animations during unrelated UI cleanups. Restore features selectively, never roll back lore, navigation or statistics.
