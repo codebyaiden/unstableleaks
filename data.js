@@ -2316,6 +2316,113 @@ export const data = {
       ],
       "history": [
         {
+          "researchKey": "complete-report-null-m0K2HV50fIM",
+          "title": "The first encounters",
+          "summary": "Spoke investigates anonymous bounty hunters after Mapicc disappears. The report describes NULL's distinctive shield pattern, stasis escapes and missing-player scheme.",
+          "episodeId": "m0K2HV50fIM",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "mapicc",
+            "jumperwho"
+          ],
+          "source": "https://www.youtube.com/watch?v=m0K2HV50fIM",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-cVm98BBkQRY",
+          "title": "Investigating missing players",
+          "summary": "Spoke and JumperWho recover a book listing missing players and coordinates, then investigate the bounty hunters' activities.",
+          "episodeId": "cVm98BBkQRY",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "jumperwho"
+          ],
+          "source": "https://www.youtube.com/watch?v=cVm98BBkQRY",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-FEropZ_Tq7Y",
+          "title": "Purgatory",
+          "summary": "Spoke is captured and taken to Purgatory, where the report identifies JamatoP as the prison's operator.",
+          "episodeId": "FEropZ_Tq7Y",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "jamato-p"
+          ],
+          "source": "https://www.youtube.com/watch?v=FEropZ_Tq7Y",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-8_Au10osdEo",
+          "title": "The struggle for command",
+          "summary": "The Commander defects during the Purgatory conflict. The report connects JamatoP's control of NULL with the Totem of NULL.",
+          "episodeId": "8_Au10osdEo",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "jamato-p",
+            "underscore"
+          ],
+          "source": "https://www.youtube.com/watch?v=8_Au10osdEo",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-ynkhNRpQ9Xc",
+          "title": "The End civilization",
+          "summary": "After the Purgatory conflict, Spoke leads NULL into the End and establishes a civilization there.",
+          "episodeId": "ynkhNRpQ9Xc",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "underscore"
+          ],
+          "source": "https://www.youtube.com/watch?v=ynkhNRpQ9Xc",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-V9HzAdwgf-I",
+          "title": "Expansion into the Overworld",
+          "summary": "Spoke's forces establish an Overworld capital, encounter JamatoP again and face unexplained attacks on their strongholds.",
+          "episodeId": "V9HzAdwgf-I",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "jamato-p"
+          ],
+          "source": "https://www.youtube.com/watch?v=V9HzAdwgf-I",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-y5IdSoHdkgg",
+          "title": "The dimensional arms race",
+          "summary": "NULL technology supports Spoke's expansion. ClownPierce's counterattack intensifies the conflict; Spoke assists the Worms and Neverworm.",
+          "episodeId": "y5IdSoHdkgg",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "clownpierce",
+            "worms",
+            "netherworm"
+          ],
+          "source": "https://www.youtube.com/watch?v=y5IdSoHdkgg",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "complete-report-null-XbNyc7Azh7A",
+          "title": "Conflict over the Mafia's Tomb",
+          "summary": "FlameFrags's report describes a struggle between NULL and the defenders of the Tomb of the Mafia.",
+          "episodeId": "XbNyc7Azh7A",
+          "season": "Season 2+",
+          "relatedIds": [
+            "flamefrags"
+          ],
+          "source": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
           "researchKey": "null-166-92",
           "title": "Defense of Neverworm",
           "summary": "NULL reinforces Slice's defenders and repairs the settlement. It locates a flaw in Nether defenses but loses contact with the infiltration squad.",
@@ -2333,7 +2440,19 @@ export const data = {
           "evidenceType": "contributor-transcript-report"
         }
       ],
-      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+      "evidenceNote": "Includes contributor report evidence from the complete episode archive. Individual claims are provisional; see Sources and linked episodes.",
+      "debutEpisodeId": "m0K2HV50fIM",
+      "appearanceIds": [
+        "m0K2HV50fIM",
+        "cVm98BBkQRY",
+        "FEropZ_Tq7Y",
+        "8_Au10osdEo",
+        "ynkhNRpQ9Xc",
+        "V9HzAdwgf-I",
+        "y5IdSoHdkgg",
+        "XbNyc7Azh7A",
+        "FZcTjE_PdBU"
+      ]
     },
     {
       "slug": "nether-kingdom",
@@ -14517,7 +14636,8 @@ export const data = {
             "nitenly"
           ],
           "relatedIds": [
-            "jaden-mace"
+            "jaden-mace",
+            "null"
           ]
         },
         {
@@ -14559,7 +14679,10 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [],
+          "relatedIds": [
+            "null"
+          ]
         },
         {
           "episodeKey": "ynkhNRpQ9Xc",
@@ -14573,6 +14696,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "minutetech"
+          ],
+          "relatedIds": [
+            "null"
           ]
         },
         {
@@ -14585,7 +14711,10 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [],
+          "relatedIds": [
+            "null"
+          ]
         },
         {
           "episodeKey": "ipEi6kkTIlI",
@@ -14609,7 +14738,10 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [],
+          "relatedIds": [
+            "null"
+          ]
         },
         {
           "episodeKey": "j7JddsoUH8A",
@@ -14645,7 +14777,10 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [],
+          "relatedIds": [
+            "null"
+          ]
         },
         {
           "episodeKey": "m0K2HV50fIM",
@@ -14657,7 +14792,10 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [],
+          "relatedIds": [
+            "null"
+          ]
         },
         {
           "episodeKey": "xDypUdR_8d0",
@@ -15346,7 +15484,10 @@ export const data = {
             "MinuteTech",
             "LettuceK"
           ],
-          "articleVerifiedAt": "2026-12-11"
+          "articleVerifiedAt": "2026-12-11",
+          "relatedIds": [
+            "null"
+          ]
         },
         {
           "episodeKey": "ZT-k42SC7L0",

@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.26';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.26';
+import { data } from './data.js?v=2.0.27';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.27';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -420,6 +420,38 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       return history.length ? section(w.name,'/wiki/'+w.slug,historyEntries({history},v.id)) : '';
     }).join('');
   }
+  function researchBody(value){
+    const inline=s=>e(s).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/`([^`]+)`/g,'<span class="research-code">$1</span>');
+    return String(value||'').split(/\n\s*\n/).filter(s=>s.trim()).map(block=>{
+      const lines=block.split('\n').filter(l=>l.trim());
+      if(lines.length>1&&lines.every(l=>/^\s*\|/.test(l))){
+        return '<div class="research-table"><table>'+lines.filter(l=>!/^\s*\|[\s|:-]+\|\s*$/.test(l)).map((l,i)=>'<tr>'+l.trim().replace(/^\||\|$/g,'').split('|').map(x=>'<'+(i?'td':'th')+'>'+inline(x.trim())+'</'+(i?'td':'th')+'>').join('')+'</tr>').join('')+'</table></div>';
+      }
+      return '<div class="research-paragraph">'+lines.map(l=>/^\s*[-*]\s+/.test(l)?'<div class="research-bullet">'+inline(l.replace(/^\s*[-*]\s+/,''))+'</div>':'<p>'+inline(l)+'</p>').join('')+'</div>';
+    }).join('');
+  }
+  async function loadArchivePanel(node){
+    if(!node||node.dataset.loaded==='true'||node.dataset.loading==='true')return;
+    const vid=node.dataset.archiveEpisode,slug=node.dataset.archiveEntity;
+    if(vid&&!/^[\w-]{11}$/.test(vid)||slug&&!/^[a-z0-9-]+$/.test(slug)||!vid&&!slug)return;
+    node.dataset.loading='true';node.textContent='Loading research…';
+    try{
+      const res=await fetch('/research/'+(vid?'episodes/'+vid:'entities/'+slug)+'.json');
+      if(!res.ok)throw Error('Unavailable');const r=await res.json();if(!node.isConnected)return;
+      if(vid){
+        if(!Array.isArray(r.sections))throw Error('Invalid report');
+        const groups=[];for(const s of r.sections){if(s.level===2||!groups.length)groups.push({title:s.title,sections:[]});groups.at(-1).sections.push(s);}
+        node.innerHTML='<p class="small muted">'+e(r.disclosure||'Contributor report')+'</p>'+groups.map(g=>'<details class="chapter report-section"><summary>'+e(g.title)+' '+icon('down')+'</summary>'+g.sections.map((s,i)=>(i?'<h3>'+e(s.title)+'</h3>':'')+researchBody(s.body)).join('')+'</details>').join('');
+      }else{
+        if(!Array.isArray(r.references))throw Error('Invalid references');
+        const groups=new Map();for(const row of r.references){if(!episodeById.has(row.episodeId))continue;if(!groups.has(row.episodeId))groups.set(row.episodeId,[]);groups.get(row.episodeId).push(row);}
+        node.innerHTML=[...groups].map(([id,rows])=>'<details class="chapter report-section"><summary>'+e(titleOf(episodeById.get(id)))+' '+icon('down')+'</summary>'+profileEpisodeFact(episodeById.get(id))+rows.map(x=>researchBody(x.text)).join('')+'</details>').join('')||'<p class="muted">No matched references.</p>';
+      }
+      node.dataset.loaded='true';
+    }catch{if(node.isConnected){node.innerHTML='<p class="muted">Research unavailable.</p><button class="button" type="button">Retry</button>';node.querySelector('button').addEventListener('click',()=>loadArchivePanel(node));}}
+    finally{delete node.dataset.loading;}
+  }
+  document.addEventListener('toggle',event=>{const t=event.target;if(t.matches?.('[data-research-disclosure]')&&t.open)loadArchivePanel(t.querySelector('[data-archive-episode]'));},true);
   function episodeResearch(v){
     const r=v.research;if(!r)return '';
     const stamp=s=>s.split(':').reduce((n,x)=>n*60+Number(x),0);
@@ -468,7 +500,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
           ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + (v.summarySource ? ' '+profileSource(v.summarySource, 'Story source') : '')+'</p>')
           : '') +
         (v.premise && !v.summary ? section('Episode premise', '', '<p class="episode-summary">' + e(v.premise) + (v.uploadNotes?' '+profileSource(videoHref(v),'Original upload'):'') + '</p>') : '') +
-        episodeChapters(v) +
+        episodeChapters(v) + (v.archiveReport?'<details class="chapter archive-research" data-research-disclosure><summary>Full episode dossier '+icon('down')+'</summary><div data-archive-episode="'+e(v.id)+'">Open to read the complete contributor report.</div></details>':'')+
         (characters.length
           ? section('Characters in this episode','',reveal()+'<div class="wiki-list episode-cast">'+characters.map(wikiRow).join('')+'</div>')
           : '') +
@@ -742,20 +774,41 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       '<details class="chapter"'+(w.directoryOnly?' open':'')+'><summary>'+e(x.name)+'</summary>'+historyEntries({history:rows})+profileSourceInternal(x)+'</details>').join('')+'</section>':'';
   }
   const profileSourceInternal = w => '<a class="fact-source" href="/wiki/'+e(w.slug)+'">Read '+e(w.name)+' '+icon('arrow')+'</a>';
+  const profileSectionName=w=>({Faction:'Operations',Storyline:'Chronology'}[w.kind]||'History');
+  function profileContext(w){
+    const related=[...new Map((w.relatedIds||[]).map(findWiki).filter(x=>x&&x.slug!==w.slug).map(x=>[x.slug,x])).values()];
+    const relations=groupRelations(w,findWiki);
+    const lead=relations.flatMap(g=>g.records.filter(r=>/\bleader\b/i.test(r.detail||'')).map(r=>({person:findWiki(g.targetId||g.name),label:r.state==='former'?'Former leader':r.detail||'Leader'}))).filter(r=>r.person);
+    const members=w.kind==='Faction'?D.wiki.filter(x=>x.kind==='Character'&&refs(x).some(r=>r.targetId===w.slug)):[], leaders=new Set(lead.map(x=>x.person.slug));
+    const connected=(title,rows)=>rows.length?'<section class="entity-context-section"><h2>'+e(title)+'</h2><div class="entity-people">'+rows.map(wikiRow).join('')+'</div></section>':'';
+    if(w.kind==='Faction'){
+      const named=lead.length?'<section class="entity-context-section"><h2>Leadership</h2><div class="entity-leadership">'+lead.map(({person,label})=>'<a class="entity-person" href="/wiki/'+e(person.slug)+'">'+wikiPortrait(person)+'<span><strong>'+e(person.name)+'</strong><span class="meta">'+e(label)+'</span></span>'+icon('arrow')+'</a>').join('')+'</div></section>':'';
+      const allies=relations.filter(g=>g.records.some(r=>r.type==='ally')&&!leaders.has(g.targetId)).map(g=>findWiki(g.targetId)).filter(Boolean);
+      const opponents=relations.filter(g=>g.records.some(r=>r.type==='enemy')).map(g=>findWiki(g.targetId)).filter(Boolean);
+      return named+connected('Documented members & affiliates',members.filter(x=>!leaders.has(x.slug)))+connected('Allies',allies)+connected('Opponents',opponents)+connected('Technology & equipment',related.filter(x=>['Item','Artifact'].includes(x.kind)))+connected('Territory & associated places',related.filter(x=>x.kind==='Location'));
+    }
+    if(w.kind==='Location')return connected('People & factions',related.filter(x=>['Character','Faction'].includes(x.kind)))+connected('Connected places',related.filter(x=>x.kind==='Location'));
+    if(['Item','Artifact'].includes(w.kind)){
+      const owners=D.wiki.filter(x=>x.kind==='Character'&&equipmentRows(x).some(r=>findWiki(r.targetId||r.name)?.slug===w.slug));
+      return connected('Documented users & owners',owners)+connected('Associated lore',related.filter(x=>x.kind!=='Character'));
+    }
+    return '';
+  }
   function profile(w){
     const c=D.channels[w.slug],aliases=wikiAliases(w).filter(a=>wikiKey(a)!==wikiKey(w.name)&&wikiKey(a)!==wikiKey(w.ign)), tabs=[
       'Overview',...(w.biography&&w.biography!==w.description||historyRows(w).length?['History']:[]),
       ...(groupRelations(w,findWiki).length?['Relationships']:[]),...(items[w.slug]||equipmentRows(w).length?['Equipment']:[]),
       ...(profileEpisodes(w,D.channels,episodeById).length?['Episodes']:[]),...(galleryRows(w).length?['Gallery']:[]),
-      ...(D.leaks.some(l=>l.creator===w.name||l.topic===w.name)?['Leaks']:[]),...(w.source?['Sources']:[])];
+      ...(w.archiveResearchCount?['Research']:[]),...(D.leaks.some(l=>l.creator===w.name||l.topic===w.name)?['Leaks']:[]),...(w.source?['Sources']:[])];
     if(profileTab==='Appearances')profileTab='Episodes';if(!tabs.includes(profileTab))profileTab='Overview';
     const role=D.creators.some(x=>x[1]===w.slug)?'Protagonist':w.role||w.roster?.group||w.kind;
+    const cover=w.kind==='Character'?null:episodeById.get(w.debutEpisodeId)||profileEpisodes(w,D.channels,episodeById).at(-1)||historyRows(w).map(r=>episodeById.get(r.episodeId||r.episodeIds?.[0])).find(Boolean);
     return page('<article class="profile-page" data-kind="'+e(w.kind)+'" style="--wiki-tone:'+e(wikiColor(w))+';'+theme(c)+'"><div class="profile-top"><a class="backlink" href="/wiki">'+icon('back')+' Wiki</a>'+(w.kind==='Character'&&w.status?reveal():'')+'</div>'+
-      '<div class="profile-hero profile-banner"><div class="profile-identity"><div class="portrait">'+wikiPortrait(w,{hero:true})+'</div><div class="profile-name"><h1>'+e(w.name)+'</h1>'+
+      '<div class="profile-hero profile-banner entity-banner"><div class="profile-identity">'+(w.kind==='Character'?'<div class="portrait">'+wikiPortrait(w,{hero:true})+'</div>':'')+'<div class="profile-name"><span class="entity-kind">'+e(w.kind)+'</span><h1>'+e(w.name)+'</h1>'+
       (w.ign&&w.ign!==w.name?'<span class="profile-ign">'+e(w.ign)+'</span>':'')+(aliases.length?'<span class="profile-alias">'+e(aliases.join(' · '))+'</span>':'')+
       '<div class="profile-meta">'+statusMark(w)+'<span>'+e(role)+'</span></div>'+(w.condition?'<span class="condition">'+e(w.condition)+'</span>':'')+(w.kind==='Character'&&w.imageReference&&!approvedMedia(w.portrait)?'<div class="profile-art-reference">'+profileSource(w.imageReference.url,'View character artwork')+'</div>':'')+
-      '</div></div></div>'+
-      '<div class="profile-info"><div class="profile-tab-sticky"><div class="profile-tabs" role="group" aria-label="Profile sections">'+tabs.map(t=>'<button data-profile-tab="'+e(t)+'" aria-pressed="'+(profileTab===t)+'">'+e(t)+'</button>').join('')+'</div></div><div id="profile-panel" aria-live="polite"></div></div></article>');
+      '</div>'+(cover?'<a class="entity-cover" href="/episodes/'+e(cover.id)+'">'+videoThumb(cover,true)+'<span>Featured episode</span><strong>'+e(titleOf(cover))+'</strong></a>':'')+'</div></div>'+
+      '<div class="profile-info"><div class="profile-tab-sticky"><div class="profile-tabs" role="group" aria-label="Profile sections">'+tabs.map(t=>'<button data-profile-tab="'+e(t)+'" aria-pressed="'+(profileTab===t)+'">'+e(t==='History'?profileSectionName(w):t)+'</button>').join('')+'</div></div><div id="profile-panel" aria-live="polite"></div></div></article>');
   }
   function relationCards(w){
     return '<div class="relations-list">'+groupRelations(w,findWiki).map(g=>{
@@ -776,11 +829,11 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const facts=[w.pronouns?['Pronouns',e(w.pronouns),'identity']:null,w.portrayedBy?['Portrayed by',e(w.portrayedBy),'portrayal']:null,w.debut?['First appearance',debut?profileEpisodeFact(debut):e(w.debut),'debut']:null,latest&&latest.id!==debut?.id?['Latest documented appearance',profileEpisodeFact(latest)+(special?.id===latest.id?' · '+e(w.latestSpecialAppearance.label):''),'latestAppearance']:null,special&&special.id!==latest?.id?['Special appearance',profileEpisodeFact(special)+' · '+e(w.latestSpecialAppearance.label),'latestAppearance']:null,w.knownFor?.length?['Known for',e([...new Set(w.knownFor.filter(n=>!aff.some(r=>wikiKey(r.name)===wikiKey(n))))].join(' · ')),'summary']:null].filter(x=>x&&x[1]);
     const factsHtml=facts.length?'<dl class="profile-facts">'+facts.map(([k,v,s])=>'<div><dt>'+k+'</dt><dd>'+v+' '+citeFact(w,s)+'</dd></div>').join('')+'</dl>':'';
     const related=[...new Map((w.relatedIds||[]).map(id=>findWiki(id)).filter(x=>x&&x.slug!==w.slug).map(x=>[x.slug,x])).values()],members=w.kind==='Faction'?D.wiki.filter(x=>x.kind==='Character'&&refs(x).some(r=>r.targetId===w.slug)):[];
-    return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+e(w.description)+' '+citeFact(w,'summary')+'</p>'+(w.evidenceNote?'<details class="evidence-disclosure"><summary>Research & coverage</summary><p>'+e(w.evidenceNote)+'</p></details>':'')+'</section>':'')+factsHtml+
-    (w.kind==='Character'&&historyRows(w).length?'<section class="profile-story-preview"><h2>Story so far</h2><p>'+e(historyRows(w)[0].summary||historyRows(w)[0].title)+'</p><button class="button" data-open-tab="History">Read the history '+icon('arrow')+'</button></section>':'')+linkedChapters(w)+
+    return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+e(w.description)+' '+citeFact(w,'summary')+'</p>'+(w.evidenceNote?'<details class="evidence-disclosure"><summary>Research & coverage</summary><p>'+e(w.evidenceNote)+'</p></details>':'')+'</section>':'')+factsHtml+profileContext(w)+
+    (w.kind==='Character'&&historyRows(w).length?'<section class="profile-story-preview"><h2>Story so far</h2><p>'+e(historyRows(w)[0].summary||historyRows(w)[0].title)+'</p><button class="button" data-open-tab="History">Read the history '+icon('arrow')+'</button></section>':'')+(w.kind==='Character'||w.slug==='story-chronology'?linkedChapters(w):'')+
     (aff.length?'<section class="profile-block"><h2>Affiliations</h2>'+affiliationList(other)+(former.length?'<details><summary>Former or disbanded groups '+former.length+' '+icon('down')+'</summary>'+affiliationList(former)+'</details>':'')+citeFact(w,'affiliations')+'</section>':'')+
     (w.banHistory?'<section class="profile-block"><h2>Account or ban history</h2><p>'+e(w.banHistory.label)+'</p>'+profileSource(w.banHistory.source)+'</section>':'')+
-    (members.length?section('Associated characters','','<div class="wiki-list">'+members.map(wikiRow).join('')+'</div>'):'')+
+    (w.kind==='Faction'&&historyRows(w).length?'<section class="entity-context-section"><h2>Key operations</h2><div class="entity-operation-list">'+historyRows(w).slice(-3).reverse().map(r=>'<article><h3>'+e(r.title)+'</h3><p>'+e(r.summary)+'</p>'+(episodeById.has(r.episodeId)?profileEpisodeFact(episodeById.get(r.episodeId)):'')+'</article>').join('')+'</div><button class="button" data-open-tab="History">View all operations '+icon('arrow')+'</button></section>':'')+
     (related.length?'<details class="chapter profile-related"><summary>Related lore ('+related.length+') '+icon('down')+'</summary>'+loreGroups(related)+'</details>':'')+rosterNotes(w)+(!w.source?'<p class="small muted">Source not yet documented. This entry is incomplete.</p>':'');
   }
   function equipment(w){
@@ -812,6 +865,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if(profileTab==='Overview')panel.innerHTML=overview(w);
     else if(profileTab==='History')panel.innerHTML=(w.biography&&w.biography!==w.description?'<div class="profile-intro"><p>'+e(w.biography)+'</p>'+citeFact(w,'biography')+'</div>':'')+historyEntries(w)+(w.slug==='story-chronology'?linkedChapters(w):'');
     else if(profileTab==='Relationships')panel.innerHTML=relationCards(w);
+    else if(profileTab==='Research'){panel.innerHTML='<section class="archive-research"><h2>Episode research</h2><p class="muted small">Reported references, not confirmed physical appearances or present-day status.</p><div data-archive-entity="'+e(w.slug)+'" role="status">Loading research…</div></section>';loadArchivePanel(panel.querySelector('[data-archive-entity]'));}
     else if(profileTab==='Equipment')panel.innerHTML=equipment(w);
     else if(profileTab==='Episodes'){const own=D.channels[w.slug]?.videos?.length||0,others=profileEpisodes(w,D.channels,episodeById).length-own;panel.innerHTML='<div class="profile-episode-heading"><h2>Episodes</h2><p class="small muted">'+(own?own+' indexed uploads'+(others?' · '+others+' documented appearances in other videos':''):e(w.linkedEpisodeLabel|| (w.kind==='Character'?'Documented appearances':'Documented episodes'))+' · coverage may be incomplete')+'</p></div>'+episodeBrowser(false);}
     else if(profileTab==='Gallery')panel.innerHTML='<div class="profile-gallery">'+galleryRows(w).map(m=>'<figure><a href="'+e(m.src)+'" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="'+e(m.src)+'" alt="'+e(m.alt)+'"></a><figcaption>'+e(m.caption||m.alt)+' '+profileSource(m.source,'Credit')+'</figcaption></figure>').join('')+'</div>';
