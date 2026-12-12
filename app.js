@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.6';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate } from './model.js?v=2.0.6';
+import { data } from './data.js?v=2.0.7';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate } from './model.js?v=2.0.7';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -66,7 +66,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       return false;
     }
   };
-  const defaults = { hideSpoilers: true, topics: [], frequency: 'Instant', previewSpoilers: false };
+  const defaults = { showThumbnails: true, hideSpoilers: true, topics: [], frequency: 'Instant', previewSpoilers: false };
   let saved = read('saved', []),
     votes = read('votes', {}),
     prefs = read('prefs', defaults);
@@ -97,7 +97,9 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
           revealed,
         )
       : '';
-  const verification = (l) => (l.status === 'Discord' ? 'Unrated' : l.status);
+  const verification = (l) => (l.status === 'Discord' ? 'Discussion' : l.status);
+  const isExample = l => l.status === 'Example leak';
+  const isReport = l => !isExample(l) && l.status !== 'Theory' && l.status !== 'Discord';
   const identity = (n) => D.creators.find((c) => c[0] === n)?.[1];
   const titleOf = (x) => (guard() && x.spoilerTitle ? 'Spoiler hidden' : x.title);
   function inspect(k) {
@@ -161,7 +163,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   const filterButtons = (items, current, name) =>
     `<div class="filterbar" aria-label="${e(name)}">${items.map((v) => `<button data-${name}="${e(v)}" aria-pressed="${v === current}">${e(v)}</button>`).join('')}</div>`;
   function leakRow(l) {
-    return `<a class="archive-row" href="${leakPath(l)}">${mark(l.creator)}<div class="grow"><div class="meta"><span class="${l.access === 'discord' ? 'exclusive' : l.status === 'Unconfirmed' ? 'warning' : ''} inline">${l.access === 'discord' ? icon('lock') : ''}${e(verification(l))}${l.access === 'discord' ? ' · Discord' : ''}</span><span>${e(l.creator)}</span><time datetime="${e(l.date)}">${date(l.date)}</time></div><span class="row-title">${e(titleOf(l))}</span><p>${guard() ? '' : e(l.summary)}</p></div>${icon(l.access === 'discord' ? 'lock' : 'arrow')}</a>`;
+    return `<a class="archive-row" href="${leakPath(l)}">${mark(l.creator)}<div class="grow"><div class="meta"><span class="${l.access === 'discord' ? 'exclusive' : isExample(l) ? 'example-label' : l.status === 'Unconfirmed' ? 'warning' : ''} inline">${l.access === 'discord' ? icon('lock') : ''}${e(verification(l))}${l.access === 'discord' ? ' · Discord' : ''}</span><span>${e(l.creator)}</span><time datetime="${e(l.date)}">${date(l.date)}</time></div><span class="row-title">${e(titleOf(l))}</span><p>${guard() && !isExample(l) ? '' : e(l.summary)}</p></div>${icon(l.access === 'discord' ? 'lock' : 'arrow')}</a>`;
   }
   const leakList = (ls) =>
     ls.map(leakRow).join('') || empty('Nothing found', 'Try another search or clear your filters.');
@@ -278,10 +280,14 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       .join(' ')
       .toLowerCase()
       .includes(q.toLowerCase());
-  const videoThumb = (v) => {
+  const videoThumb = (v, eager = false) => {
     const c = D.channels[v.uploader],
       pos = c?.videos.findIndex((x) => x.id === v.id);
-    return `<span class="episode-thumb" style="${theme(c)};--crop:${(pos * 29 + 13) % 100}%">${v.thumbnail && v.thumbnailRights === 'approved' && !guard() ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + e(v.thumbnail) + '" alt="">' : ''}${sprite(v.uploader)}<span class="folio">${pos >= 0 ? '#' + (c.videos.length - pos) : ''}</span></span>`;
+    const id = /^[\w-]{11}$/.test(v.id || '') ? v.id : '';
+    const thumb = id && prefs.showThumbnails !== false
+      ? '<img class="youtube-thumb" data-video-id="' + e(id) + '" data-quality="0" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/' + e(id) + '/maxresdefault.jpg" alt="">'
+      : '';
+    return `<span class="episode-thumb" style="${theme(c)};--crop:${(pos * 29 + 13) % 100}%">${thumb}${sprite(v.uploader)}<span class="folio">${pos >= 0 ? '#' + (c.videos.length - pos) : ''}</span></span>`;
   };
   const videoRow = (v) =>
     '<a class="video-row" href="/episodes/' +
@@ -291,7 +297,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     '<div class="grow"><strong>' +
     e(titleOf(v)) +
     '</strong><span class="meta">' +
-    (v.date ? date(v.date) : 'Episode guide') +
+    (v.date ? date(v.date) : 'Episode guide') + ' · YouTube' +
     '</span></div>' +
     icon('arrow') +
     '</a>';
@@ -303,7 +309,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     '<div class="episode-copy"><span class="episode-byline">' +
     e(D.channels[v.uploader]?.name || 'Episode') +
     ' · ' +
-    (v.date ? date(v.date) : 'Undated') +
+    (v.date ? date(v.date) : 'Undated') + ' · YouTube' +
     '</span><strong>' +
     e(titleOf(v)) +
     '</strong>' +
@@ -402,7 +408,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         ' Episodes</a><div class="episode-hero" style="' +
         theme(c) +
         '">' +
-        videoThumb(v) +
+        videoThumb(v, true) +
         '<div class="episode-owner">' +
         mark(c?.name || 'Episode') +
         '<a href="/wiki/' +
@@ -557,12 +563,14 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   const timeline = (events) =>
     `<ol class="timeline">${events.map((ev) => `<li><time datetime="${e(ev.date)}">${date(ev.date)}</time><div><h3>${e(ev.title)}</h3><p>${e(ev.desc)}</p>${ev.id ? `<a class="text-link" href="/l/${ev.id}">View discovery ${icon('arrow')}</a>` : ''}</div></li>`).join('')}</ol>`;
   function home() {
-    const first = D.leaks[0],
+    const reports = D.leaks.filter(isReport),
+      featured = reports.length ? reports : D.leaks.filter(isExample),
+      first = featured[0],
       bg =
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/search', 'Search', 'search', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section('Latest leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="warning">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${guard() ? date(first.date) : e(first.summary)}</p><span class="feature-link inline">Read leak ${icon('arrow')}</span></div></a><div>${leakList(D.leaks.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/search', 'Search', 'search', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${guard() && !isExample(first) ? date(first.date) : e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -624,9 +632,10 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   }
   function archive() {
     return page(
-      heading('Leaks') +
+      heading('Leaks', 'Reports, clearly labeled examples and community theories.') +
+        '<div class="prototype-notice"><strong>' + (D.leaks.some(isReport) ? 'About example leaks' : 'No real leak reports published yet.') + '</strong><p>Example leaks are fictional demonstrations. Theories and Discord discussions are not confirmed reports.</p></div>' +
         searchbox('leak-search', new URLSearchParams(location.search).get('q') || '', 'Search leaks…') +
-        filterButtons(['All', 'Public', 'Discord exclusive'], filter, 'filter') +
+        filterButtons(['All', 'Example leaks', 'Theories', 'Public', 'Discord exclusive'], filter, 'filter') +
         `<div class="browse-controls"><label class="browse-field">Creator <select id="creator-filter"><option value="All">All creators</option>${D.creators.map((c) => `<option ${creator === c[0] ? 'selected' : ''}>${e(c[0])}</option>`).join('')}</select></label><label class="browse-field">Verification<select id="verification"><option value="">Any status</option>${[...new Set(D.leaks.map(verification))].map((s) => '<option>' + e(s) + '</option>').join('')}</select></label><label class="browse-field">Order<select id="leak-order"><option>Newest</option><option>Oldest</option></select></label></div><div class="with-rail" style="margin-top:24px"><div><div id="leak-results" aria-live="polite"></div></div></div>`,
     );
   }
@@ -638,22 +647,25 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       (l) =>
         (!$('#verification').value || verification(l) === $('#verification').value) &&
         matches(guard() ? { title: titleOf(l), creator: l.creator, status: verification(l) } : l, q) &&
-        (filter === 'All' || (filter === 'Public' ? l.access === 'public' : l.access === 'discord')) &&
+        (filter === 'All' || (filter === 'Example leaks' ? isExample(l) : filter === 'Theories' ? l.status === 'Theory' : filter === 'Public' ? l.access === 'public' : l.access === 'discord')) &&
         (creator === 'All' || l.creator === creator),
     );
     list.sort((a, b) => b.date.localeCompare(a.date));
     if ($('#leak-order').value === 'Oldest') list.reverse();
-    target.innerHTML = leakList(list);
+    target.innerHTML = filter === 'All' && list.length ? [['Reports', list.filter(isReport)], ['Example leaks', list.filter(isExample)], ['Theories', list.filter(l => l.status === 'Theory')], ['Community discussions', list.filter(l => l.status === 'Discord')]].filter(([, rows]) => rows.length).map(([title, rows]) => section(title, '', leakList(rows))).join('') : leakList(list);
   }
   function leakDetail(l) {
     const isLocked = l.access === 'discord';
     const similar = D.leaks
       .filter((x) => x.id !== l.id && (x.creator === l.creator || x.topic === l.topic))
       .slice(0, 3);
-    return page(`<a class="backlink" href="/leaks">${icon('back')} Leaks</a><div class="with-rail"><article class="article"><div class="article-head"><div class="meta"><span class="${isLocked ? 'exclusive' : l.status === 'Unconfirmed' ? 'warning' : ''} inline">${isLocked ? icon('lock') : ''}${e(verification(l))}</span><span>${e(l.creator)}</span><time datetime="${e(l.date)}">${date(l.date)}</time></div><h1>${e(titleOf(l))}</h1><div class="row">${action('save:' + l.id, saved.includes(l.id) ? 'Saved' : 'Save', 'bookmark', saved.includes(l.id))}${action('share:' + l.id, 'Share', 'share')}${isLocked ? '' : reveal()}</div></div>
+    return page(`<a class="backlink" href="/leaks">${icon('back')} Leaks</a><div class="with-rail"><article class="article"><div class="article-head"><div class="meta"><span class="${isLocked ? 'exclusive' : isExample(l) ? 'example-label' : l.status === 'Unconfirmed' ? 'warning' : ''} inline">${isLocked ? icon('lock') : ''}${e(verification(l))}</span><span>${e(l.creator)}</span><time datetime="${e(l.date)}">${date(l.date)}</time></div><h1>${e(titleOf(l))}</h1><div class="row">${action('save:' + l.id, saved.includes(l.id) ? 'Saved' : 'Save', 'bookmark', saved.includes(l.id))}${action('share:' + l.id, 'Share', 'share')}${isLocked || isExample(l) ? '' : reveal()}</div></div>
+${isExample(l) ? '<div class="prototype-notice"><strong>Fictional example, not a real leak</strong><p>No evidence, eyewitness or actual event is claimed.</p></div>' : ''}
 ${
   isLocked
     ? `<div class="evidence">${icon('lock')}<h2>Only on Discord</h2>${D.config.discordUrl ? button(D.config.discordUrl, 'Continue on Discord', 'up', 'primary') : '<p>The invite isn’t available yet.</p>'}</div>`
+    : isExample(l)
+      ? `<p>${e(l.summary)}</p><p>${e(l.body)}</p><div class="prototype-notice"><strong>Evidence not available</strong><p>Demo only. Source, permission, date and authenticity must be checked before a real report is published.</p></div>`
     : guard()
       ? l.spoilerTitle
         ? ''
@@ -1217,13 +1229,13 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function settings() {
     return page(
       heading('Settings') +
-        `<div class="settings"><h2>Content</h2><label class="setting"><div><strong>Hide spoilers</strong><p>Hide plot details, evidence and character status until you reveal them. Episode titles may give clues.</p></div><input type="checkbox" data-pref="hideSpoilers" ${prefs.hideSpoilers ? 'checked' : ''}></label><section class="section"><h2>Notifications</h2><p class="muted small">Preview only. No notifications are sent or permissions requested.</p><h3 style="margin-top:22px">Follow your interests</h3><div class="filterbar">${topics.map((t) => `<button data-action="topic:${e(t)}" aria-pressed="${prefs.topics.includes(t)}">${e(t)}</button>`).join('')}</div><label class="setting"><div><strong>Spoilers in previews</strong><p>Include details in the notification preview.</p></div><input type="checkbox" data-pref="previewSpoilers" ${prefs.previewSpoilers ? 'checked' : ''}></label><div style="margin-top:20px">${action('notification', 'Preview notification', 'bell')}</div><div id="notification-preview" style="margin-top:16px" ${preview ? '' : 'hidden'}>${notification()}</div></section><section class="section"><h2>Local data</h2><p class="muted">Preferences, saved leaks and picks are stored on this device.</p><div style="margin-top:15px">${action('reset', 'Reset local preferences', 'refresh')}</div></section></div>`,
+        `<div class="settings"><h2>Content</h2><label class="setting"><div><strong>Hide spoilers</strong><p>Hide plot details, evidence and character status until you reveal them. Episode titles and thumbnails may give clues.</p></div><input type="checkbox" data-pref="hideSpoilers" ${prefs.hideSpoilers ? 'checked' : ''}></label><label class="setting"><div><strong>Show episode thumbnails</strong><p>Original YouTube previews may contain spoilers. Turn this off to use spoiler-safe artwork instead.</p></div><input type="checkbox" data-pref="showThumbnails" ${prefs.showThumbnails !== false ? 'checked' : ''}></label><section class="section"><h2>Notifications</h2><p class="muted small">Preview only. No notifications are sent or permissions requested.</p><h3 style="margin-top:22px">Follow your interests</h3><div class="filterbar">${topics.map((t) => `<button data-action="topic:${e(t)}" aria-pressed="${prefs.topics.includes(t)}">${e(t)}</button>`).join('')}</div><label class="setting"><div><strong>Spoilers in previews</strong><p>Include details in the notification preview.</p></div><input type="checkbox" data-pref="previewSpoilers" ${prefs.previewSpoilers ? 'checked' : ''}></label><div style="margin-top:20px">${action('notification', 'Preview notification', 'bell')}</div><div id="notification-preview" style="margin-top:16px" ${preview ? '' : 'hidden'}>${notification()}</div></section><section class="section"><h2>Local data</h2><p class="muted">Preferences, saved leaks and picks are stored on this device.</p><div style="margin-top:15px">${action('reset', 'Reset local preferences', 'refresh')}</div></section></div>`,
     );
   }
   function notification() {
     const topic = prefs.topics.find((t) => D.creators.some((c) => c[0] === t)) || 'Wemmbu',
       l = D.leaks.find((x) => x.creator === topic && x.access === 'public') || D.leaks[0];
-    return `<a class="notification" href="${leakPath(l)}"><div class="meta">${icon('bell')} UnstableLeaks · Example notification</div><strong>New ${e(l.creator)} Leak</strong><p>${!prefs.hideSpoilers && prefs.previewSpoilers ? e(l.summary) : 'A new example discovery is available. Tap to read it.'}</p><span class="meta">Open leak ${icon('arrow')}</span></a>`;
+    return `<a class="notification" href="${leakPath(l)}"><div class="meta">${icon('bell')} UnstableLeaks · Example notification</div><strong>${isExample(l) ? 'Example report' : 'Example notification'} · ${e(l.creator)}</strong><p>${!prefs.hideSpoilers && prefs.previewSpoilers ? e(l.summary) : 'A new example discovery is available. Tap to read it.'}</p><span class="meta">Open leak ${icon('arrow')}</span></a>`;
   }
   const policies = {
     terms: [
@@ -1236,7 +1248,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       'Privacy Policy',
       'Draft pending legal review.',
       'Data on your device',
-      'Saved leaks, predictions and preferences are stored locally. The site does not currently use accounts, analytics, push subscriptions or ad scripts. Fonts and illustrations load from this site. Hosting providers may process normal request logs.',
+      'Saved leaks, predictions and preferences are stored locally. The site does not currently use accounts, analytics, push subscriptions or ad scripts. Fonts and illustrations load from this site. Episode thumbnails are fetched from YouTube’s image service unless disabled in Settings; requests may disclose IP address and browser information to that service. Hosting providers may process normal request logs.',
     ],
     cookies: [
       'Cookie Policy',
@@ -1254,7 +1266,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       'Credits and attribution',
       'UnstableLeaks is an independent fan project.',
       'Sources',
-      'The community wiki is linked for reference. Character summaries are adapted from the Unstable Universe Wiki, with source links on each profile. See the wiki for contributor history and applicable CC BY-SA licensing. The landscape and item symbols are original illustrations, not episode footage or official Minecraft assets. Geist and Pixelify Sans are self-hosted from Fontsource under the SIL Open Font License.',
+      'The community wiki is linked for reference. Character summaries are adapted from the Unstable Universe Wiki, with source links on each profile. See the wiki for contributor history and applicable CC BY-SA licensing. Episode thumbnails are YouTube-hosted previews associated with the linked creator videos, not artwork owned by UnstableLeaks. The landscape and item symbols are original illustrations, not episode footage or official Minecraft assets. Geist and Pixelify Sans are self-hosted from Fontsource under the SIL Open Font License.',
     ],
     contact: [
       'Contact',
@@ -1880,10 +1892,25 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       startHero();
     }
   });
+  function nextThumbnail(img) {
+    const qualities = ['maxresdefault', 'sddefault', 'hqdefault'];
+    const next = Number(img.dataset.quality) + 1;
+    if (next >= qualities.length) {
+      img.hidden = true;
+      img.classList.remove('ready');
+      return;
+    }
+    img.dataset.quality = String(next);
+    img.src = 'https://i.ytimg.com/vi/' + img.dataset.videoId + '/' + qualities[next] + '.jpg';
+  }
   document.addEventListener(
     'load',
     (ev) => {
-      if (ev.target instanceof HTMLImageElement) ev.target.classList.add('ready');
+      if (ev.target instanceof HTMLImageElement) {
+        const img = ev.target;
+        if (img.dataset.videoId && img.naturalWidth < 320) { nextThumbnail(img); return; }
+        img.classList.add('ready');
+      }
     },
     true,
   );
@@ -1891,6 +1918,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     'error',
     (ev) => {
       if (ev.target instanceof HTMLImageElement) {
+        if (ev.target.dataset.videoId) { nextThumbnail(ev.target); return; }
         ev.target.hidden = true;
         ev.target.classList.remove('ready');
       }

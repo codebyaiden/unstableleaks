@@ -1515,3 +1515,13 @@ body:has(dialog[open]) {
   .vote { min-height: 48px; }
 }
 @media (prefers-reduced-motion: reduce) { .boot-line, .boot-grid > div { animation: none; } }
+
+/* Original previews: preserve artwork and aspect ratio. */
+.episode-thumb .youtube-thumb { object-fit: contain; background: #101014; }
+.episode-thumb:has(.youtube-thumb.ready:not([hidden])) .sprite,
+.episode-thumb:has(.youtube-thumb.ready:not([hidden])) .folio { visibility: hidden; }
+.example-label { color: #d0c2f4; font-weight: 650; }
+.prototype-notice { border: 1px solid #c5b2ec45; border-left: 3px solid #c5b2ec; border-radius: var(--radius); padding: 14px 18px; background: #a891d00b; margin: 20px 0; }
+.prototype-notice p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+#leak-results > .section { margin-top: 32px; }
+#leak-results > .section:first-child { margin-top: 0; }
