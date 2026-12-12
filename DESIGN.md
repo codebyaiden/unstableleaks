@@ -32,3 +32,5 @@ Mobile navigation: compact non-fixed top header (brand and search), four core bo
 Owner-approved homepage identity is a deliberate exception to generic minimalism: preserve the original valley.svg art and lore-focused rotating Know phrases. Do not delete established visuals or animations during unrelated UI cleanups. Restore features selectively, never roll back lore, navigation or statistics.
 
 Homepage messaging prioritizes the encyclopedia and episode archive, not predictions of future releases. Preserve the typewriter, topic colors and local valley artwork; never promise complete independently verified lore merely because all indexed episode dossiers are imported.
+
+Hero typography is invariant between phrases: two reserved rows, one viewport-responsive font size, no per-phrase shrinking. Small original pixel glyphs appear inline before each topic and share its semantic accent. Invisible Mafia uses white invisibility-effect-inspired art; the remaining colors follow each subject. Preserve the background, pause behavior and typewriter.

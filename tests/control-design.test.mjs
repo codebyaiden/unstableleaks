@@ -25,7 +25,7 @@ test('full viewport hero and enhanced controls preserve native filtering',()=>{
  assert(app.includes("select.dispatchEvent(new Event('change',{bubbles:true}))"));
  assert(app.includes('enhanceSelects();'));
  assert(app.includes('data-head-fallback'));
- assert(app.includes('startHero('));assert(app.includes('the Forge'));assert(css.includes('url(/assets/valley.svg)'));assert(app.includes('stopHero();'));
+ assert(app.includes('startHero('));assert(app.includes("topic:'Forge'"));assert(css.includes('url(/assets/valley.svg)'));assert(app.includes('stopHero();'));
 });
 
 test('mobile navigation exposes four primary routes and a reachable more button',()=>{
@@ -35,4 +35,6 @@ test('mobile navigation exposes four primary routes and a reachable more button'
  assert(css.includes('position:relative;inset:auto;z-index:1'));assert(css.includes('svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round'));
 });
 
-test('homepage identity centers the encyclopedia rather than promising future leaks',()=>{const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');const hero=app.slice(app.indexOf('  function home()'),app.indexOf('  function archive()'));assert(hero.includes('Know Unstable Universe'));assert(hero.includes('the Invisible Mafia'));assert(hero.includes('whole story'));assert(!hero.includes('what happens next'));assert(!hero.includes('the next upload'));assert(hero.includes("button('/wiki', 'Explore the wiki', 'book', 'primary')"));});
+test('homepage identity centers the encyclopedia rather than promising future leaks',()=>{const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');const hero=app.slice(app.indexOf('  const heroGlyphs='),app.indexOf('  function archive()'));assert(hero.includes('Know Unstable Universe'));assert(hero.includes('Invisible Mafia'));assert(hero.includes('whole story'));assert(!hero.includes('what happens next'));assert(!hero.includes('the next upload'));assert(hero.includes("button('/wiki', 'Explore the wiki', 'book', 'primary')"));});
+
+test('all hero topics share typography and the Mafia uses white invisibility art',()=>{const app=readFileSync(new URL('../app.js',import.meta.url),'utf8'),css=readFileSync(new URL('../style.css',import.meta.url),'utf8');assert(app.includes("topic:'Invisible Mafia',glyph:'invisibility',color:'#ffffff'"));assert(!app.includes('long-phrase'));assert(!css.includes('.long-phrase'));assert(css.includes('height:1.3em;font-size:inherit'));assert(app.includes('glyph.hidden=count===0'));});

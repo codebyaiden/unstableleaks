@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.37';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.37';
+import { data } from './data.js?v=2.0.38';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.38';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -604,6 +604,24 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   }
   const timeline = (events) =>
     `<ol class="timeline">${events.map((ev) => `<li><time datetime="${e(ev.date)}">${date(ev.date)}</time><div><h3>${e(ev.title)}</h3><p>${e(ev.desc)}</p>${ev.id ? `<a class="text-link" href="/l/${ev.id}">View discovery ${icon('arrow')}</a>` : ''}</div></li>`).join('')}</ol>`;
+  // Original game-inspired pixel symbols, not extracted game textures.
+  const heroGlyphs={
+    universe:'<path fill="currentColor" d="M2 3h12v3h2v8H0V6h2z"/><path fill="#101112" opacity=".55" d="M0 8h16v6H0z"/><path fill="#fff" opacity=".28" d="M2 3h12v3H2z"/><path fill="currentColor" d="M2 8h3v3H2zm7 2h3v2H9z"/>',
+    forge:'<path fill="currentColor" d="M1 3h14v3h-2v2H9v3h3v3H4v-3h3V8H3V6H1z"/><path fill="#fff" opacity=".35" d="M1 3h14v2H1z"/><path fill="#101112" opacity=".42" d="M4 12h8v2H4z"/>',
+    destroyer:'<path fill="currentColor" d="M2 2h12v12H2zM1 5h1v6H1zm13 0h1v6h-1z"/><path fill="#fff" opacity=".85" d="M2 5h12v6H2z"/><path fill="#41211c" d="M3 6h3v1H5v3H4V7H3zm4 0h1v1h1v3H8V8H7v2H6V6zm3 0h3v1h-1v3h-1V7h-1z"/>',
+    invisibility:'<path fill="currentColor" d="M6 1h4v2h2v2h2v2h2v2h-2v2h-2v2h-2v2H6v-2H4v-2H2V9H0V7h2V5h2V3h2zm0 4H4v2H2v2h2v2h2v2h4v-2h2V9h2V7h-2V5h-2V3H6z"/><path fill="currentColor" opacity=".55" d="M7 5h2v6H7z"/>',
+    null:'<path fill="currentColor" opacity=".95" d="M3 2h10v2h2v10H1V4h2z"/><path fill="#17141e" d="M3 5h10v7H3z"/><path fill="currentColor" d="M4 7h3v2H4zm5 0h3v2H9z"/><path fill="#fff" opacity=".2" d="M3 2h10v2H3z"/>',
+    story:'<path fill="currentColor" d="M1 2h5v1h2v1h1V3h2V2h4v11h-5v1H6v-1H1z"/><path fill="#101112" opacity=".6" d="M7 5h2v8H7zM3 5h3v1H3zm0 3h3v1H3zm7-3h3v1h-3zm0 3h3v1h-3z"/>'
+  };
+  const heroPhrases=[
+    {prefix:'',topic:'Unstable Universe',glyph:'universe',color:'#b8d69b'},
+    {prefix:' about the',topic:'Forge',glyph:'forge',color:'#edbc87'},
+    {prefix:' about the',topic:'World Destroyer',glyph:'destroyer',color:'#f2a093'},
+    {prefix:' about the',topic:'Invisible Mafia',glyph:'invisibility',color:'#ffffff'},
+    {prefix:' about',topic:'NULL',glyph:'null',color:'#c2a9f3'},
+    {prefix:' the',topic:'whole story',glyph:'story',color:'#e9d3a0'},
+  ];
+  const heroGlyph=name=>'<svg viewBox="0 0 16 16" class="hero-glyph" aria-hidden="true" focusable="false" shape-rendering="crispEdges">'+heroGlyphs[name]+'</svg>';
   let heroTimer=0,heroObserver=null;
   function stopHero(){clearTimeout(heroTimer);heroObserver?.disconnect();heroObserver=null;}
   function home() {
@@ -614,7 +632,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">Unstable Universe</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>Explore the characters, factions, history and episodes of Unstable Universe, from the beginning.</p><div class="hero-actions">${button('/wiki', 'Explore the wiki', 'book', 'primary')}${button('/episodes', 'Browse episodes', 'film', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe"><span class="hero-lead" aria-hidden="true">Know<span id="hero-prefix"></span></span><span class="hero-line" aria-hidden="true" style="--topic-color:${heroPhrases[0].color}"><span id="hero-topic-icon" class="hero-topic-icon">${heroGlyph(heroPhrases[0].glyph)}</span><span class="hero-topic" id="hero-topic">Unstable Universe</span></span></h1><p>Explore the characters, factions, history and episodes of Unstable Universe, from the beginning.</p><div class="hero-actions">${button('/wiki', 'Explore the wiki', 'book', 'primary')}${button('/episodes', 'Browse episodes', 'film', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -634,49 +652,29 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   }
   function startHero() {
     clearTimeout(heroTimer);
-    const prefix = $('#hero-prefix'),
-      topic = $('#hero-topic');
-    if (!prefix || !topic) return;
-    prefix.textContent='Unstable Universe';topic.textContent='';prefix.parentElement.classList.remove('long-phrase');
-    if(reduced.matches||document.hidden)return;
-    const phrases = [
-      ['Unstable Universe', '', '', ''],
-      ['about ', 'the Forge', '#edbc87', '#f3d6af'],
-      ['about the ', 'World Destroyer', '#aebce9', '#d2b1f1'],
-      ['about ', 'the Invisible Mafia', '#c6a8e5', '#d2b1f1'],
-      ['about ', 'NULL', '#b6a0e8', '#d2b1f1'],
-      ['the ', 'whole story', '#b0d4ce', '#c7dff5'],
-    ];
-    let i = 0,
-      pos = phrases[0][0].length,
-      erasing = true;
-    const tick = () => {
-      if (!prefix.isConnected || reduced.matches) return;
-      if (document.hidden || route!=='/') return;
-      const [a, b, c, d] = phrases[i];
-      prefix.textContent = a.slice(0, pos);
-      prefix.parentElement.classList.toggle('long-phrase', a.length + b.length > 19);
-      topic.textContent = b.slice(0, Math.max(0, pos - a.length));
-      topic.style.setProperty('--topic-from', c);
-      topic.style.setProperty('--topic-to', d);
-      if (erasing) {
-        if (pos > 0) {
-          pos--;
-          heroTimer = setTimeout(tick, 24);
-        } else {
-          i = (i + 1) % phrases.length;
-          erasing = false;
-          heroTimer = setTimeout(tick, 180);
-        }
-      } else if (pos < a.length + b.length) {
-        pos++;
-        heroTimer = setTimeout(tick, 48);
-      } else {
-        erasing = true;
-        heroTimer = setTimeout(tick, 3200);
-      }
+    const prefix=$('#hero-prefix'),topic=$('#hero-topic'),glyph=$('#hero-topic-icon');
+    if(!prefix||!topic||!glyph)return;
+    const line=topic.parentElement;
+    let i=0,pos=heroPhrases[0].topic.length,erasing=true,painted=-1;
+    const paint=()=>{
+      const p=heroPhrases[i],count=Math.max(0,pos-p.prefix.length);
+      prefix.textContent=p.prefix.slice(0,pos);
+      topic.textContent=p.topic.slice(0,count);
+      if(painted!==i){line.style.setProperty('--topic-color',p.color);glyph.innerHTML=heroGlyph(p.glyph);painted=i;}
+      glyph.hidden=count===0;
     };
-    heroTimer = setTimeout(tick, 3200);
+    paint();
+    if(reduced.matches||document.hidden)return;
+    const tick=()=>{
+      if(!prefix.isConnected||reduced.matches||document.hidden||route!=='/')return;
+      const p=heroPhrases[i],length=p.prefix.length+p.topic.length;
+      if(erasing){
+        if(pos>0){pos--;paint();heroTimer=setTimeout(tick,24);}
+        else{i=(i+1)%heroPhrases.length;erasing=false;paint();heroTimer=setTimeout(tick,180);}
+      }else if(pos<length){pos++;paint();heroTimer=setTimeout(tick,48);}
+      else{erasing=true;heroTimer=setTimeout(tick,3200);}
+    };
+    heroTimer=setTimeout(tick,3200);
   }
   function mountHero(){
     stopHero();

@@ -12,15 +12,21 @@ try{
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:4173')?r.continue():r.abort());
   await page.goto('http://127.0.0.1:4173/');
-  await page.locator('#hero-prefix').waitFor();
-  assert.equal(await page.locator('#hero-prefix').textContent(),'Unstable Universe');
+  await page.locator('#hero-topic').waitFor();
+  assert.equal(await page.locator('#hero-topic').textContent(),'Unstable Universe');
   assert((await page.locator('.hero').evaluate(el=>getComputedStyle(el).backgroundImage)).includes('valley.svg'));
   if(width===393){
+   const metrics=()=>page.locator('.hero-line').evaluate(el=>({font:getComputedStyle(el).fontSize,height:el.getBoundingClientRect().height,top:el.getBoundingClientRect().top,body:document.documentElement.scrollWidth,viewport:innerWidth,fit:el.scrollWidth<=el.clientWidth+1}));
+   const baseline=await metrics();
    await page.emulateMedia({reducedMotion:'no-preference'});
-   await page.waitForFunction(()=>document.querySelector('#hero-topic')?.textContent==='the Forge',{},{timeout:12000});
-   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'animated hero must fit mobile');
+   for(const [topic,color] of [['Forge','rgb(237, 188, 135)'],['World Destroyer','rgb(242, 160, 147)'],['Invisible Mafia','rgb(255, 255, 255)'],['NULL','rgb(194, 169, 243)'],['whole story','rgb(233, 211, 160)']]){
+    await page.waitForFunction(t=>document.querySelector('#hero-topic')?.textContent===t,topic,{timeout:12000});
+    const m=await metrics();assert.equal(m.font,baseline.font);assert.equal(m.height,baseline.height);assert.equal(m.top,baseline.top);assert(m.fit&&m.body<=m.viewport+1,'animated hero must fit mobile');
+    assert.equal(await page.locator('#hero-topic').evaluate(el=>getComputedStyle(el).color),color);
+    assert(await page.locator('#hero-topic-icon svg').isVisible());
+   }
    await page.emulateMedia({reducedMotion:'reduce'});
-   await page.waitForFunction(()=>document.querySelector('#hero-prefix')?.textContent==='Unstable Universe');
+   await page.waitForFunction(()=>document.querySelector('#hero-topic')?.textContent==='Unstable Universe');
   }
   await page.goto('http://127.0.0.1:4173/episodes');
   await page.locator('#episode-results .episode-card').first().waitFor();
