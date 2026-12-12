@@ -2467,7 +2467,83 @@ export const data = {
         "XbNyc7Azh7A",
         "FZcTjE_PdBU"
       ],
-      "archiveResearchCount": 3
+      "archiveResearchCount": 3,
+      "aliases": [
+        "NULL Hunters",
+        "End Empire",
+        "Empire of the End",
+        "Elite Bounty Hunters",
+        "The Diamond Miners"
+      ],
+      "leadership": [
+        {
+          "targetId": "spoke",
+          "state": "documented",
+          "detail": "Leader after the Purgatory conflict",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL"
+        },
+        {
+          "targetId": "jamato-p",
+          "state": "former",
+          "detail": "Former leader",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL"
+        },
+        {
+          "targetId": "underscore",
+          "state": "documented",
+          "detail": "Commander",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL"
+        }
+      ],
+      "goals": [
+        {
+          "text": "Under Spoke, guard dimensions and portal access and support his operations.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL"
+        }
+      ],
+      "trivia": [
+        {
+          "text": "Armor markings distinguish ranks within the otherwise anonymous faction.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL"
+        }
+      ],
+      "trimSets": [
+        {
+          "name": "NULL Soldier",
+          "color": "#a079dc",
+          "chest": "#a079dc",
+          "detail": "Boots: Netherite, Flow trim, Netherite material, Protection IV, Unbreaking III.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL#Trims"
+        },
+        {
+          "name": "General",
+          "color": "#a079dc",
+          "chest": "#e7605a",
+          "detail": "Red chest marking in the reference.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL#Trims"
+        },
+        {
+          "name": "Commander",
+          "color": "#a079dc",
+          "chest": "#ede5f6",
+          "detail": "Pale chest marking; elytra and totem shown.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL#Trims"
+        },
+        {
+          "name": "JamatoP",
+          "color": "#41be7a",
+          "chest": "#41be7a",
+          "detail": "Green markings.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL#Trims"
+        },
+        {
+          "name": "SpokeIsHere",
+          "color": "#777780",
+          "chest": "#777780",
+          "detail": "Dark markings; mace and totem shown.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/NULL#Trims"
+        }
+      ]
     },
     {
       "slug": "nether-kingdom",
@@ -4122,7 +4198,8 @@ export const data = {
       "name": "Ten",
       "ign": "Ten",
       "aliases": [
-        "10"
+        "10",
+        "The only person who can build the World Destroyer"
       ],
       "pronouns": "He/him",
       "role": "Supporting character",
@@ -4230,7 +4307,33 @@ export const data = {
         "permission": "unverified"
       },
       "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
-      "archiveResearchCount": 1
+      "archiveResearchCount": 1,
+      "goals": [
+        {
+          "text": "Live freely away from the dimensional conflict.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "nether-kingdom",
+          "name": "Nether Kingdom",
+          "state": "unspecified",
+          "detail": "Sided with ClownPierce during the documented confrontation.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten"
+        },
+        {
+          "name": "PatchThePrince’s civilization",
+          "state": "former",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        }
+      ],
+      "trivia": [
+        {
+          "text": "His redstone expertise is why both sides seek him out.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        }
+      ]
     },
     {
       "slug": "exploit-arc",

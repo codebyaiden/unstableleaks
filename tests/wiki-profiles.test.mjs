@@ -27,3 +27,7 @@ test('deduplicating a relationship preserves distinct citations',()=>{
  assert.equal(records.length,1);
  assert.deepEqual(records[0].sources,['https://example.com/a','https://example.com/b']);
 });
+
+import {loreSegments,wikiSubcategory} from '../model.js';
+test('context links match exact names once and preserve original text',()=>{const s='Ten met Spoke. Tenfold Ten.',v=loreSegments(s,[{slug:'ten',name:'Ten'},{slug:'spoke',name:'Spoke'}]);assert.deepEqual(v.filter(x=>x.slug).map(x=>x.slug),['ten','spoke']);assert.equal(v.map(x=>x.text).join(''),s);assert(!loreSegments('Ten',[{slug:'a',name:'Ten'},{slug:'b',name:'Ten'}]).some(x=>x.slug));});
+test('NULL trim comparison includes sourced records',()=>{assert.equal(resolve('null').trimSets.length,5);assert(resolve('null').trimSets.every(x=>x.source.startsWith('https://')));assert.equal(wikiSubcategory({kind:'Character'}),'Unclassified');});

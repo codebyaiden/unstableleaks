@@ -1948,3 +1948,11 @@ p{overflow-wrap:break-word}
 .research-table td,.research-table th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top;min-width:110px}
 .research-code{font-variant-numeric:tabular-nums;color:var(--muted)}
 @media(max-width:680px){.entity-banner .profile-identity{flex-wrap:wrap;gap:16px}.entity-cover{width:100%;max-width:420px}.entity-leadership,.entity-people{grid-template-columns:minmax(0,1fr)}.entity-person,.entity-people .wiki-entry{padding:12px}.entity-banner .profile-name h1{font-size:clamp(30px,8vw,48px)}}
+
+.lore-inline{color:#8ebcff;text-decoration:underline;text-decoration-color:#8ebcff66;text-underline-offset:3px}.lore-inline:hover{color:#c6ddff;text-decoration-color:currentColor}
+.wiki-entity-preview{width:78px;flex:none;overflow:hidden;border-radius:6px}.wiki-entity-preview .episode-thumb{width:100%;aspect-ratio:16/9}.wiki-entity-preview .folio,.wiki-entity-preview .sprite{display:none}
+.filter-avatar{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none}.select-value{display:flex;align-items:center;gap:8px;min-width:0}.select-option{gap:8px}.select-option .select-check{margin-left:auto}
+.wiki-story .lore-history p{max-width:74ch}.lore-notes{padding-left:22px;line-height:1.65}.lore-notes li+li{margin-top:12px}
+.skin-preview{margin-top:12px}.skin-preview img{display:block;height:180px;max-width:100%;object-fit:contain;image-rendering:pixelated}
+.trim-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}.trim-set{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface)}.trim-set summary{display:flex;flex-direction:column;gap:8px;text-align:center;min-height:44px}.trim-set p{font-size:14px;margin-top:10px}.armor-figure{display:grid;place-items:center;width:100%;height:118px}.armor-svg{width:64px;height:96px;stroke-linecap:square;stroke-linejoin:miter}
+@media(max-width:480px){.wiki-entity-preview{width:64px}.trim-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

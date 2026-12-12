@@ -117,3 +117,15 @@ export function menuPlacement(rect,viewportWidth,viewportHeight,desiredHeight,mi
   const top=Math.max(margin,Math.min(viewportHeight-margin-maxHeight,up?rect.top-gap-maxHeight:rect.bottom+gap));
   return {width,left:Math.max(margin,Math.min(rect.left,viewportWidth-margin-width)),top,maxHeight,up};
 }
+
+export function loreSegments(value,entries){
+ const text=String(value??''),names=new Map(),ambiguous=new Set();
+ for(const w of entries||[]){if(!w?.slug)continue;for(const name of [w.name,w.ign]){if(typeof name!=='string'||name.length<3)continue;if(names.has(name)&&names.get(name)!==w.slug)ambiguous.add(name);else names.set(name,w.slug);}}
+ for(const name of ambiguous)names.delete(name);
+ const terms=[...names.keys()].sort((a,b)=>b.length-a.length);if(!terms.length)return [{text}];
+ const esc=s=>s.replace(/[.*+?^$(){}|[\]\\]/g,'\\$&');
+ const pattern=new RegExp('(^|[^\\p{L}\\p{N}_])('+terms.map(esc).join('|')+')(?=$|[^\\p{L}\\p{N}_])','gu');
+ const out=[],used=new Set();let start=0;for(const match of text.matchAll(pattern)){const name=match[2],slug=names.get(name),i=match.index+match[1].length;if(used.has(slug))continue;if(i>start)out.push({text:text.slice(start,i)});out.push({text:name,slug});used.add(slug);start=i+name.length;}if(start<text.length)out.push({text:text.slice(start)});return out.length?out:[{text}];
+}
+export function wikiSubcategory(w){return w.kind==='Character'?(w.role||w.roster?.group||'Unclassified'):(w.role||w.kind);}
+export function accountBody(w,enabled=true){const head=accountHead(w,enabled);return head?head.replace('/avatar/','/body/').replace(/\/96$/,'/240'):null;}
