@@ -34,3 +34,5 @@ test('mobile navigation exposes four primary routes and a reachable more button'
  assert(html.includes('id="mobile-more"'));assert(app.includes('b === menuButton || b === moreButton'));assert(app.includes("for(const link of $('#mobile-nav').querySelectorAll('a'))link.inert=open"));assert(css.includes('#menu .mobile-primary-link{display:none}'));
  assert(css.includes('position:relative;inset:auto;z-index:1'));assert(css.includes('svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round'));
 });
+
+test('homepage identity centers the encyclopedia rather than promising future leaks',()=>{const app=readFileSync(new URL('../app.js',import.meta.url),'utf8');const hero=app.slice(app.indexOf('  function home()'),app.indexOf('  function archive()'));assert(hero.includes('Know Unstable Universe'));assert(hero.includes('the Invisible Mafia'));assert(hero.includes('whole story'));assert(!hero.includes('what happens next'));assert(!hero.includes('the next upload'));assert(hero.includes("button('/wiki', 'Explore the wiki', 'book', 'primary')"));});

@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.35';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.35';
+import { data } from './data.js?v=2.0.36';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.36';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -614,7 +614,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>Explore the story, characters, episodes and latest discoveries from Unstable Universe.</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/wiki', 'Explore the wiki', 'book', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">Unstable Universe</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>Explore the characters, factions, history and episodes of Unstable Universe, from the beginning.</p><div class="hero-actions">${button('/wiki', 'Explore the wiki', 'book', 'primary')}${button('/episodes', 'Browse episodes', 'film', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : 'warning'}">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -637,13 +637,15 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     const prefix = $('#hero-prefix'),
       topic = $('#hero-topic');
     if (!prefix || !topic) return;
-    prefix.textContent='what happens next';topic.textContent='';prefix.parentElement.classList.remove('long-phrase');
+    prefix.textContent='Unstable Universe';topic.textContent='';prefix.parentElement.classList.remove('long-phrase');
     if(reduced.matches||document.hidden)return;
     const phrases = [
-      ['what happens next', '', '', ''],
+      ['Unstable Universe', '', '', ''],
       ['about ', 'the Forge', '#edbc87', '#f3d6af'],
       ['about the ', 'World Destroyer', '#aebce9', '#d2b1f1'],
-      ['before ', 'the next upload', '#b0d4ce', '#c7dff5'],
+      ['about ', 'the Invisible Mafia', '#c6a8e5', '#d2b1f1'],
+      ['about ', 'NULL', '#b6a0e8', '#d2b1f1'],
+      ['the ', 'whole story', '#b0d4ce', '#c7dff5'],
     ];
     let i = 0,
       pos = phrases[0][0].length,
