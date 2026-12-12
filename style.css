@@ -1429,9 +1429,6 @@ body:has(dialog[open]) {
   .hero {
     padding: calc(var(--head) + 20px) 16px 36px;
   }
-  .hero h1,
-  .hero-line,
-
   .hero-down {
     display: none;
   }
