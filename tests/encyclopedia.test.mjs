@@ -7,6 +7,7 @@ const sourceOk = url => {
   const u=new URL(url);
   return u.protocol==='https:'&&u.hostname===wikiHost&&u.pathname.startsWith('/wiki/');
 };
+const evidenceOk=url=>sourceOk(url)||/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}(?:&t=\d+s)?$/.test(url);
 const episodes=Object.values(data.channels).flatMap(c=>c.videos);
 const byId=new Map(episodes.map(e=>[e.id,e]));
 const bySlug=new Map(data.wiki.map(w=>[w.slug,w]));
@@ -36,8 +37,8 @@ test('character references resolve in both directions, including partial profile
   assert.equal(bySlug.size,data.wiki.length);
   for(const slug of ['wemmbu','parrot','spoke','flamefrags','jaden-man','forge','world-destroyer','mafia'])assert(bySlug.has(slug));
   for(const w of data.wiki){
-    if(w.source)assert(sourceOk(w.source));
-    for(const [field,url] of Object.entries(w.citations??{}))assert(sourceOk(url),field);
+    if(w.source)assert(evidenceOk(w.source));
+    for(const [field,url] of Object.entries(w.citations??{}))assert(evidenceOk(url),field);
     for(const id of [w.debutEpisodeId,w.latestAppearanceId,w.latestSpecialAppearance?.id].filter(Boolean)){
       assert(byId.has(id),id);
       assert(w.appearanceIds.includes(id),id);
@@ -66,7 +67,7 @@ test('batch links share real entity and episode identifiers',()=>{
   for(const w of data.wiki){
     for(const id of w.relatedIds||[])assert(bySlug.has(id),w.slug+': '+id);
     for(const row of w.history||[]){
-      assert(sourceOk(row.source),w.slug);
+      assert(evidenceOk(row.source),w.slug);
       if(row.episodeId)assert(byId.has(row.episodeId),w.slug+': '+row.episodeId);
       for(const id of row.relatedIds||[])assert(bySlug.has(id),id);
     }
@@ -76,13 +77,15 @@ test('batch links share real entity and episode identifiers',()=>{
   for(const episode of episodes)for(const id of episode.relatedIds||[])assert(bySlug.has(id),id);
 });
 
-test('the newest Spoke episode is a documented stub, not invented plot or cast',()=>{
+test('episode 166 uses transcript-derived research without promoting mentions to appearances',()=>{
   const ep=byId.get('FZcTjE_PdBU');
   assert.equal(ep.wikiEpisodeNumber,166);
   assert.equal(ep.date,'2026-12-11');
   assert.equal(ep.uploader,'spoke');
-  assert.deepEqual(ep.characters,[]);
-  assert(!ep.summary);
+  assert(ep.summary&&ep.research.type==='user-confirmed-transcript-report');
+  assert(!ep.characters.includes('ten')&&!ep.characters.includes('parrot'));
+  assert.equal(bySlug.get(ep.research.chapterId).history.length,11);
+  assert(ep.research.unresolved.length>=10);
   assert(ep.premise&&ep.articleVerifiedAt);
 });
 
@@ -101,7 +104,7 @@ test('cross-perspective arcs and arc-sourced synopsis provenance stay distinct',
   assert.deepEqual(bySlug.get('dimensional-war-parrot').appearanceIds,['bHxLy6Qza3M','-YEo4K3UcRk']);
   for(const v of episodes.filter(e=>e.summarySource)){
     assert(v.summary);
-    assert(sourceOk(v.summarySource));
+    assert(evidenceOk(v.summarySource));
   }
   assert(byId.get('-YEo4K3UcRk').characters.includes('ten'));
   assert.equal(bySlug.get('ten').ign,'Ten');
@@ -114,7 +117,7 @@ test('chronology links unique events to documented episodes and concurrent viewp
   const ids=new Set();
   for(const w of data.wiki)for(const event of w.history?.filter(r=>r.eventId)||[]){
     assert(!ids.has(event.eventId),event.eventId); ids.add(event.eventId);
-    assert(event.verifiedAt && sourceOk(event.source));
+    assert(event.verifiedAt && evidenceOk(event.source));
     const epIds=event.episodeIds||[];
     assert.equal(epIds.length,new Set(epIds).size);
     for(const id of epIds)assert(byId.has(id),id);

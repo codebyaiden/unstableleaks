@@ -395,17 +395,18 @@ export const data = {
         "status": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere",
         "relationships": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere",
         "debut": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere",
-        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/SpokeIsHere"
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=0s"
       },
       "debutEpisodeId": "wG9dbWNsems",
-      "latestAppearanceId": "qvR50Jh7OmU",
+      "latestAppearanceId": "FZcTjE_PdBU",
       "appearanceIds": [
         "qvR50Jh7OmU",
         "wG9dbWNsems",
         "s4Qm81fKfyk",
         "E5jfdzB6RnY",
         "J0Jj6A72OoE",
-        "KyLqZkfv3BU"
+        "KyLqZkfv3BU",
+        "FZcTjE_PdBU"
       ],
       "equipment": [
         {
@@ -422,7 +423,8 @@ export const data = {
         "underworld-arc",
         "story-chronology",
         "exploit-arc",
-        "empire-arc"
+        "empire-arc",
+        "dimensional-war-spoke"
       ],
       "skinReference": "https://namemc.com/profile/SpokeIsHere.1",
       "roster": {
@@ -1224,7 +1226,7 @@ export const data = {
       "alias": "Executioner",
       "debut": "I Broke into Minecraft's Most Secure Prison",
       "debutSource": "https://unstable-universe-mc.fandom.com/wiki/I_Broke_into_Minecraft%27s_Most_Secure_Prison",
-      "latestAppearanceId": "-YEo4K3UcRk",
+      "latestAppearanceId": "FZcTjE_PdBU",
       "affiliations": [
         "Nether Kingdom (leader)",
         "Invisible Mafia (former)"
@@ -1246,7 +1248,7 @@ export const data = {
         "status": "https://unstable-universe-mc.fandom.com/wiki/ClownPierce",
         "relationships": "https://unstable-universe-mc.fandom.com/wiki/ClownPierce",
         "debut": "https://unstable-universe-mc.fandom.com/wiki/ClownPierce",
-        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/ClownPierce"
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12862s"
       },
       "debutEpisodeId": "6dtNsa-MGs8",
       "appearanceIds": [
@@ -1269,7 +1271,8 @@ export const data = {
         "ybh0HAC88MA",
         "VSI12NnAnAY",
         "wbTIN42an0o",
-        "6dtNsa-MGs8"
+        "6dtNsa-MGs8",
+        "FZcTjE_PdBU"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/ClownPierce",
@@ -1296,7 +1299,10 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/9/94/ClownPierce.png/revision/latest/scale-to-width-down/139?cb=20251207223502",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "relatedIds": [
+        "dimensional-war-spoke"
+      ]
     },
     {
       "slug": "princezam",
@@ -3437,7 +3443,9 @@ export const data = {
         "law",
         "null",
         "world-destroyer",
-        "forge"
+        "forge",
+        "dimensional-war-spoke",
+        "dimensional-war-parrot"
       ],
       "history": [
         {
@@ -6100,7 +6108,6 @@ export const data = {
       "name": "_slicee",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Slicee",
         "group": "Supporting Cast",
@@ -6116,7 +6123,19 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/a/ad/Slice.png/revision/latest/scale-to-width-down/142?cb=20261023035108",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "description": "Slice, identified in the report as the leader of the Netherworm settlement and Spoke's ally. The existing roster links this character to _slicee; the exact on-screen spelling still needs visual confirmation.",
+      "evidenceNote": "Identity matched to the existing Slice roster article; transcript spelling is not a visually verified username.",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "latestAppearanceId": "FZcTjE_PdBU",
+      "citations": {
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s"
+      },
+      "relatedIds": [
+        "dimensional-war-spoke"
+      ]
     },
     {
       "slug": "snowlicker",
@@ -8175,6 +8194,360 @@ export const data = {
           }
         ]
       }
+    },
+    {
+      "slug": "grim-nether-titan",
+      "name": "Grim (Nether Titan)",
+      "kind": "Character",
+      "description": "A former associate of ClownPierce who built the Nether's defenses and was banished beneath the Soul Canyon. In this episode, he helps Spoke after his defeat.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s",
+      "relatedIds": [
+        "clownpierce",
+        "spoke",
+        "soul-canyon",
+        "nether-defense-machine",
+        "dimensional-war-spoke"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked.",
+      "aliases": [
+        "Grim",
+        "Nether Titan"
+      ],
+      "latestAppearanceId": "FZcTjE_PdBU",
+      "citations": {
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s"
+      }
+    },
+    {
+      "slug": "netherworm",
+      "name": "Netherworm",
+      "kind": "Location",
+      "description": "Slice's Overworld settlement, defended by Spoke and repaired by NULL after the battle. The transcript also renders its name as Neverworm.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
+      "relatedIds": [
+        "slicee",
+        "spoke",
+        "null"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "the-perimeter",
+      "name": "The Perimeter",
+      "kind": "Location",
+      "description": "Remote End Empire facility containing teleportation technology and prisoner enclosures.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=811s",
+      "relatedIds": [
+        "spoke",
+        "null"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "nether-market",
+      "name": "Nether Market",
+      "kind": "Location",
+      "description": "A trading complex in the Nether where Spoke's infiltration team encounters a captive former Monarch and is subsequently ambushed.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=2674s",
+      "relatedIds": [
+        "spoke",
+        "slicee"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "soul-canyon",
+      "name": "Soul Canyon",
+      "kind": "Location",
+      "description": "A canyon attributed to Grim, containing dangerous passages and the route toward the Titan's trials and the Nether defense complex.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=4461s",
+      "relatedIds": [
+        "grim-nether-titan",
+        "house-of-clown"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "house-of-clown",
+      "name": "House of Clown",
+      "kind": "Location",
+      "description": "ClownPierce's fortress above the Soul Canyon, containing the holding room where the Commander is rescued and the Vortex.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12321s",
+      "relatedIds": [
+        "clownpierce",
+        "soul-canyon",
+        "vortex"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "vortex",
+      "name": "The Vortex",
+      "kind": "Location",
+      "description": "Control area of the Nether defense system at the House of Clown, where Spoke's group confronts ClownPierce.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12810s",
+      "relatedIds": [
+        "house-of-clown",
+        "nether-defense-machine"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "nether-defense-machine",
+      "name": "Nether Defense Machine",
+      "kind": "Artifact",
+      "description": "A Nether defense system built with Grim's involvement that prevents hostile entry. Spoke disables it in this episode.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12115s",
+      "relatedIds": [
+        "grim-nether-titan",
+        "clownpierce",
+        "vortex"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+    },
+    {
+      "slug": "dimensional-war-spoke",
+      "name": "Dimensional War — Spoke's Perspective",
+      "kind": "Storyline",
+      "description": "Spoke's campaign against the Nether's defenses, documented here through episode 166. Other episodes and the complete chronology remain under research.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=0s",
+      "relatedIds": [
+        "dimensional-war-parrot",
+        "spoke",
+        "null",
+        "nether-kingdom",
+        "ten"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked.",
+      "history": [
+        {
+          "eventId": "end-nether-166-1",
+          "title": "Netherworm and the ultimatum",
+          "summary": "Spoke returns to protect Slice's settlement from the Nether army. NULL reinforces the defense, and the Wither Cannon damages the settlement as the attackers retreat. Slice refuses relocation to the End. He and Spoke exchange maces. A Nether emissary offers to unite against Parrot's resistance; Spoke refuses. The first attempt to enter the Nether fails when its defenses kill advancing soldiers.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "null",
+            "nether-kingdom"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=0s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 0,
+          "timestampEnd": 810
+        },
+        {
+          "eventId": "end-nether-166-2",
+          "title": "The Perimeter and the faulty portal",
+          "summary": "At the End's remote technology base, the Commander tests the Nether's defenses using prisoners. Several forms of protection fail. NULL searches for a defective portal and locates one that permits initial entry. Spoke assembles a small infiltration team with Slice, the Commander and soldiers.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "null",
+            "the-perimeter"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=811s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 811,
+          "timestampEnd": 1853
+        },
+        {
+          "eventId": "end-nether-166-3",
+          "title": "Entering the Nether",
+          "summary": "The group conceals its entrance and establishes a waterless pearl stasis system as a possible escape route. An attempt to reach the Nether roof proves fatal to a soldier. The team searches for another route and discovers the Nether Market.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "nether-market"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=1854s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 1854,
+          "timestampEnd": 2673
+        },
+        {
+          "eventId": "end-nether-166-4",
+          "title": "The market betrayal",
+          "summary": "Spoke's team enters the market under a false pretext. Inside, they encounter an imprisoned former Monarch who previously exploited Slice. She bargains for release, then alerts the Nether soldiers. The fighting separates the group from its soldiers and Commander. The compromised stasis system prevents an immediate retreat.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "nether-market",
+            "nether-kingdom"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=2674s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 2674,
+          "timestampEnd": 3739
+        },
+        {
+          "eventId": "end-nether-166-5",
+          "title": "A reluctant guide",
+          "summary": "Spoke and Slice shelter in a bastion and encounter the former Monarch again. She agrees to guide them toward the Nether's weapon. They reach the Soul Canyon and see the defended structure overhead.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "soul-canyon"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3740s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 3740,
+          "timestampEnd": 4620
+        },
+        {
+          "eventId": "end-nether-166-6",
+          "title": "The canyon's hunters",
+          "summary": "Flying soldiers force the group into caves, where bandits and a returning merchant complicate their search for supplies. A captured informant tells them that the route to the center runs through the Titan's trials.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "soul-canyon",
+            "grim-nether-titan"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=4621s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 4621,
+          "timestampEnd": 6959
+        },
+        {
+          "eventId": "end-nether-166-7",
+          "title": "The failed retreat",
+          "summary": "The group crosses dangerous gaps and encounters hostile defenders. The former Monarch disappears briefly and is found near a portal. Their proposed escape fails, leaving them to continue toward the House of Clown.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "soul-canyon",
+            "house-of-clown"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=6960s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 6960,
+          "timestampEnd": 8779
+        },
+        {
+          "eventId": "end-nether-166-8",
+          "title": "Four trials",
+          "summary": "The group faces combat, a logic riddle involving three prisoners, a tower with hidden buttons and an explosive survival challenge. They clear the four trials and reach the Titan's arena.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "grim-nether-titan"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=8780s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 8780,
+          "timestampEnd": 11090
+        },
+        {
+          "eventId": "end-nether-166-9",
+          "title": "Grim's revelation",
+          "summary": "The group defeats Grim's combat machine. Grim explains that he helped build the Nether's defenses before ClownPierce betrayed and banished him. He gives Spoke a device that can destroy the defenses from the Vortex and holds back pursuing soldiers.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "grim-nether-titan",
+            "clownpierce",
+            "vortex",
+            "nether-defense-machine"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=11091s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 11091,
+          "timestampEnd": 12320
+        },
+        {
+          "eventId": "end-nether-166-10",
+          "title": "The Vortex collapses",
+          "summary": "Spoke's group rescues the Commander in the House of Clown. ClownPierce confronts them in the Vortex; Grim joins the fight, and Clown reveals that Ten has replaced him. Clown retreats as the fortress's destruction approaches. Spoke activates Grim's device and is rescued aboard a Happy Ghast as the defense system collapses.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "grim-nether-titan",
+            "clownpierce",
+            "house-of-clown",
+            "vortex",
+            "nether-defense-machine"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12321s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 12321,
+          "timestampEnd": 14060
+        },
+        {
+          "eventId": "end-nether-166-11",
+          "title": "The next target",
+          "summary": "The former Monarch declines an invitation to the End and leaves. Spoke, Slice and the Commander return to the repaired Netherworm settlement. With Ten now associated with ClownPierce, Spoke orders the pearl cannons aimed at Utopia; the episode leaves the target's precise significance unresolved.",
+          "season": "Season 2+",
+          "episodeId": "FZcTjE_PdBU",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "ten",
+            "netherworm"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=14061s",
+          "verifiedAt": "2026-12-12",
+          "evidenceType": "user-confirmed-transcript-report",
+          "timestampStart": 14061,
+          "timestampEnd": 14394
+        }
+      ]
     }
   ],
   "events": [],
@@ -9937,13 +10310,138 @@ export const data = {
           "verifiedAt": "2026-12-12",
           "articleVerifiedAt": "2026-12-12",
           "thumbnailRights": "unverified",
-          "characters": [],
+          "characters": [
+            "spoke",
+            "slicee",
+            "clownpierce",
+            "grim-nether-titan"
+          ],
           "relatedIds": [
-            "far-lands"
+            "far-lands",
+            "dimensional-war-spoke",
+            "netherworm",
+            "the-perimeter",
+            "nether-market",
+            "soul-canyon",
+            "house-of-clown",
+            "vortex",
+            "nether-defense-machine",
+            "null",
+            "nether-kingdom",
+            "ten"
           ],
           "wikiEpisodeNumber": 166,
           "previousStorySourceId": "qvR50Jh7OmU",
-          "premise": "Spoke’s description frames the episode around the End losing its technological advantage when the Nether reveals a new weapon. The wiki entry has not yet documented the battle’s full plot."
+          "premise": "Spoke’s description frames the episode around the End losing its technological advantage when the Nether reveals a new weapon. The wiki entry has not yet documented the battle’s full plot.",
+          "summary": "Spoke defends Slice's settlement and rejects a Nether alliance against the Overworld. When the Nether's new defenses block invasion, he leads a small team inside. Betrayal and a failed escape separate them from NULL. With Slice and a former Monarch, he survives the Titan's trials, learns of Grim's betrayal by ClownPierce and obtains a way to destroy the defense system. After rescuing the Commander and confronting ClownPierce, the group escapes the collapse. The episode ends with Spoke targeting Utopia.",
+          "summarySource": "https://www.youtube.com/watch?v=FZcTjE_PdBU",
+          "research": {
+            "type": "user-confirmed-transcript-report",
+            "duration": "3:59:54",
+            "reviewedAt": "2026-12-12",
+            "chapterId": "dimensional-war-spoke",
+            "disclosure": "Research based on a Gemini report of the full spoken transcript and metadata, confirmed by the contributor. Direct video frames, chat, nametags and inventory were not independently inspected. Timestamps are report-derived and may need correction.",
+            "mentions": [
+              {
+                "slug": "parrot",
+                "time": "00:09:11",
+                "detail": "Discussed as leader of the Overworld resistance."
+              },
+              {
+                "slug": "ten",
+                "time": "03:39:15",
+                "detail": "Named by ClownPierce as Grim's replacement; not a confirmed physical appearance in this report."
+              }
+            ],
+            "unresolved": [
+              [
+                "Commander",
+                "00:01:55",
+                "Exact identity not established; do not merge with the underscore profile without visual evidence."
+              ],
+              [
+                "Torin / Torrent",
+                "00:08:10",
+                "Nether emissary; possible TorrinTheTitan match, not confirmed."
+              ],
+              [
+                "Former Monarch / Devil Girl",
+                "00:50:15",
+                "Caption variants Thor, Thora, Dara and Zara. Do not merge with any known profile yet."
+              ],
+              [
+                "Market trader (Luma?)",
+                "00:47:24",
+                "Possible Lumadaya match; spelling and identity unconfirmed."
+              ],
+              [
+                "Titan informant (Licks?)",
+                "01:52:30",
+                "Identity and reported death need checking."
+              ],
+              [
+                "Enzo",
+                "00:19:00",
+                "Prisoner; username unverified."
+              ],
+              [
+                "VH4K",
+                "00:38:45",
+                "NULL soldier; username unverified."
+              ],
+              [
+                "Draero 11 / Nitrocast 4 / Pixel 27",
+                "02:42:20",
+                "Three riddle prisoners; exact usernames unverified."
+              ],
+              [
+                "Gausson / Oak Leaf",
+                "01:13:10",
+                "Mentioned names; spelling unverified."
+              ],
+              [
+                "Fish Fry",
+                "01:03:31",
+                "Mentioned companion of Slice; spelling unverified."
+              ],
+              [
+                "Michael",
+                "03:58:35",
+                "Possible caption artifact."
+              ],
+              [
+                "Utopia",
+                "03:59:25",
+                "Named target; relationship to existing locations remains unresolved."
+              ]
+            ],
+            "details": [
+              [
+                "00:07:15",
+                "Spoke and Slice exchange maces: the report identifies Wind Charge and Density respectively."
+              ],
+              [
+                "00:33:45",
+                "The Commander constructs a waterless Nether stasis system."
+              ],
+              [
+                "03:10:35",
+                "Spoke's named totem, Slice Jr., is used during the Titan encounter."
+              ],
+              [
+                "03:23:22",
+                "Grim provides a device for destroying the Nether defense system."
+              ],
+              [
+                "03:53:10",
+                "The group rescues Spoke using a Happy Ghast."
+              ],
+              [
+                "03:57:42",
+                "The former Monarch expresses ambitions before leaving; her future intentions remain speculative."
+              ]
+            ]
+          }
         },
         {
           "episodeKey": "qvR50Jh7OmU",

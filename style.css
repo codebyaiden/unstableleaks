@@ -1743,3 +1743,5 @@ p{overflow-wrap:break-word}
 @media(prefers-reduced-motion:reduce){
  .select-popup,.select-trigger svg,.segment-ready:after,#menu{transition:none!important}
 }
+
+.research-list{padding-left:22px;margin:12px 0 24px}.research-list li{margin-bottom:10px;line-height:1.6}.research-list li>a:not(.fact-source){text-decoration:underline;text-underline-offset:3px}

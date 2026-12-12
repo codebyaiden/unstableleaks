@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.20';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.20';
+import { data } from './data.js?v=2.0.21';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.21';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -394,11 +394,20 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       profileSource(videoHref(v),'Original upload')+' <span class="small muted">Checked '+e(date(checkedAt))+'</span></details>';
   }
   function episodeChapters(v) {
-    if (v.summary) return '';
-    return D.wiki.filter(w=>w.kind==='Storyline').map(w=>{
+    if (v.summary && !v.research?.chapterId) return '';
+    return D.wiki.filter(w=>w.kind==='Storyline'&&(!v.research?.chapterId||w.slug===v.research.chapterId)).map(w=>{
       const history = historyRows(w).filter(h=>h.episodeId===v.id || h.episodeIds?.includes(v.id));
       return history.length ? section(w.name,'/wiki/'+w.slug,historyEntries({history})) : '';
     }).join('');
+  }
+  function episodeResearch(v){
+    const r=v.research;if(!r)return '';
+    const stamp=s=>s.split(':').reduce((n,x)=>n*60+Number(x),0);
+    const timed=s=>profileSource(videoHref(v)+'&t='+stamp(s)+'s',s);
+    return '<section class="profile-block"><h2>Research notes</h2><p class="small muted">'+e(r.disclosure)+'</p>'+
+    (r.mentions?.length?'<h3>Mentioned characters</h3><ul class="research-list">'+r.mentions.map(x=>'<li><a href="/wiki/'+e(x.slug)+'">'+e(findWiki(x.slug)?.name||x.slug)+'</a> — '+e(x.detail)+' '+timed(x.time)+'</li>').join('')+'</ul>':'')+
+    (r.details?.length?'<h3>Additional details</h3><ul class="research-list">'+r.details.map(([time,detail])=>'<li>'+e(detail)+' '+timed(time)+'</li>').join('')+'</ul>':'')+
+    (r.unresolved?.length?'<details class="chapter"><summary>Unresolved names and details '+icon('down')+'</summary><ul class="research-list">'+r.unresolved.map(([name,time,detail])=>'<li><strong>'+e(name)+'</strong> — '+e(detail)+' '+timed(time)+'</li>').join('')+'</ul></details>':'')+'</section>';
   }
   function episodeDetail(v) {
     const c = D.channels[v.uploader],
@@ -423,7 +432,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         '">' +
         e(c?.name || 'Creator') +
         '</a><span>' +
-        date(v.date) + (v.uploadNotes?.runtime ? ' · '+e(v.uploadNotes.runtime) : '') + (v.wikiEpisodeNumber ? ' · Episode '+e(v.wikiEpisodeNumber) : '') +
+        date(v.date) + ((v.uploadNotes?.runtime||v.research?.duration) ? ' · '+e(v.uploadNotes?.runtime||v.research.duration) : '') + (v.wikiEpisodeNumber ? ' · Episode '+e(v.wikiEpisodeNumber) : '') +
         '</span></div><h1>' +
         e(titleOf(v)) +
         '</h1><div class="row"><a class="button primary" href="' +
@@ -441,7 +450,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
           ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + '</p>' + (v.summarySource ? profileSource(v.summarySource, 'Story source') : ''))
           : '') +
         (v.premise && !v.summary ? section('Episode premise', '', '<p class="episode-summary">' + e(v.premise) + (v.uploadNotes?' '+profileSource(videoHref(v),'Original upload'):'') + '</p>') : '') +
-        episodeChapters(v) + originalCredits(v) +
+        episodeChapters(v) + episodeResearch(v) + originalCredits(v) +
         (rosterByEpisode.has(v.id) ? section('Roster credits', '',
           '<p class="small muted">The member directory lists these names here. A listing alone doesn’t verify an on-screen appearance. '+directoryLink()+'</p>'+
           '<div class="wiki-list">'+rosterByEpisode.get(v.id).map(wikiRow).join('')+'</div>') : '') +
@@ -825,7 +834,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       const links=(r.relatedIds||[]).map(findWiki).filter(Boolean);
       const eps=[...new Set([r.episodeId,...(r.episodeIds||[])])].map(id=>episodeById.get(id)).filter(Boolean);
       return '<li>'+(showPeriod?'<div class="history-date">'+e(period)+'</div>':'')+
-        '<h3>'+e(r.title||'Story event')+'</h3>'+(r.summary?'<p>'+e(r.summary)+'</p>':'')+
+        '<h3>'+e(r.title||'Story event')+'</h3>'+ (Number.isFinite(r.timestampStart)?profileSource(r.source,new Date(r.timestampStart*1000).toISOString().slice(11,19)):'')+(r.summary?'<p>'+e(r.summary)+'</p>':'')+
         (eps.length?'<ul class="history-links history-episodes" aria-label="Episode perspectives">'+eps.map(v=>'<li>'+episodeLink(v)+'</li>').join('')+'</ul>':'')+
         (links.length?'<ul class="history-links" aria-label="Related entries">'+links.map(w=>'<li><a href="/wiki/'+e(w.slug)+'">'+e(w.name)+'</a></li>').join('')+'</ul>':'')+
         profileSource(r.source)+'</li>';
@@ -840,7 +849,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     else if(profileTab==='Equipment')panel.innerHTML=equipment(w);
     else if(profileTab==='Episodes'){const own=D.channels[w.slug]?.videos?.length||0,others=profileEpisodes(w,D.channels,episodeById).length-own;panel.innerHTML='<div class="profile-episode-heading"><h2>Episodes</h2><p class="small muted">'+(own?own+' indexed uploads'+(others?' · '+others+' documented appearances in other videos':''):e(w.linkedEpisodeLabel|| (w.kind==='Character'?'Documented appearances':'Documented episodes'))+' · coverage may be incomplete')+'</p></div>'+episodeBrowser(false);}
     else if(profileTab==='Gallery')panel.innerHTML='<div class="profile-gallery">'+galleryRows(w).map(m=>'<figure><a href="'+e(m.src)+'" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="'+e(m.src)+'" alt="'+e(m.alt)+'"></a><figcaption>'+e(m.caption||m.alt)+' '+profileSource(m.source,'Credit')+'</figcaption></figure>').join('')+'</div>';
-    else if(profileTab==='Sources')panel.innerHTML='<section class="profile-block"><h2>References</h2>'+profileSource(w.source,w.directoryOnly?'All Members':'Unstable Universe Wiki')+(w.roster?'<p class="small muted">Cast directory checked '+e(date(D.memberDirectory.checkedAt))+' '+(w.directoryOnly?'':directoryLink())+' '+profileSource(w.roster.article,'Further reading')+'</p>':'')+(w.verifiedAt?'<p class="small muted">Last checked '+e(date(w.verifiedAt))+'</p>':'')+'<p class="small muted">Adapted from the community wiki under <a href="'+e(D.encyclopediaAttribution.licenseUrl)+'" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. '+profileSource(w.source.split('#')[0]+'?action=history','Contributor history')+'</p>'+(w.sourceAge?'<p class="small muted">'+e(w.sourceAge)+'</p>':'')+((/^https:\/\/namemc\.com\/(?:profile|skin)\/[\w.-]+$/).test(w.skinReference||'')?'<div><h3>Skin reference</h3>'+profileSource(w.skinReference,'View on NameMC')+'<p class="small muted">External reference; not a verified episode-specific skin or permission to reproduce the artwork.</p></div>':'')+(w.accountPreview?'<div><h3>Minecraft account</h3>'+profileSource(w.accountPreview.source,'Account reference')+' '+profileSource(accountHead(w),'Current account head')+'<p class="small muted">Current account appearance, not necessarily the character’s historical skin. Provided by MCHeads.</p></div>':'')+(w.imageReference?'<div><h3>Character artwork reference</h3>'+profileSource(w.imageReference.source,'Source directory')+' '+profileSource(w.imageReference.url,'View original image')+'<p class="small muted">External reference; reuse permission has not been established.</p></div>':'')+(approvedMedia(w.portrait)?profileSource(w.portrait.source,'Portrait credit'):'')+'</section>';
+    else if(profileTab==='Sources')panel.innerHTML='<section class="profile-block"><h2>References</h2>'+profileSource(w.source,w.directoryOnly?'All Members':w.source?.startsWith('https://www.youtube.com/')?'Original episode':'Unstable Universe Wiki')+(w.evidenceNote?'<p class="small muted">'+e(w.evidenceNote)+'</p>':'')+(w.roster?'<p class="small muted">Cast directory checked '+e(date(D.memberDirectory.checkedAt))+' '+(w.directoryOnly?'':directoryLink())+' '+profileSource(w.roster.article,'Further reading')+'</p>':'')+(w.verifiedAt?'<p class="small muted">Last checked '+e(date(w.verifiedAt))+'</p>':'')+'<p class="small muted">Adapted from the community wiki under <a href="'+e(D.encyclopediaAttribution.licenseUrl)+'" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. '+profileSource(w.source.startsWith('https://www.youtube.com/')?'':w.source.split('#')[0]+'?action=history','Contributor history')+'</p>'+(w.sourceAge?'<p class="small muted">'+e(w.sourceAge)+'</p>':'')+((/^https:\/\/namemc\.com\/(?:profile|skin)\/[\w.-]+$/).test(w.skinReference||'')?'<div><h3>Skin reference</h3>'+profileSource(w.skinReference,'View on NameMC')+'<p class="small muted">External reference; not a verified episode-specific skin or permission to reproduce the artwork.</p></div>':'')+(w.accountPreview?'<div><h3>Minecraft account</h3>'+profileSource(w.accountPreview.source,'Account reference')+' '+profileSource(accountHead(w),'Current account head')+'<p class="small muted">Current account appearance, not necessarily the character’s historical skin. Provided by MCHeads.</p></div>':'')+(w.imageReference?'<div><h3>Character artwork reference</h3>'+profileSource(w.imageReference.source,'Source directory')+' '+profileSource(w.imageReference.url,'View original image')+'<p class="small muted">External reference; reuse permission has not been established.</p></div>':'')+(approvedMedia(w.portrait)?profileSource(w.portrait.source,'Portrait credit'):'')+'</section>';
     else if(profileTab==='Leaks')panel.innerHTML=leakList(D.leaks.filter(l=>l.creator===w.name||l.topic===w.name));
     groupProfileSources(panel);
     updateEpisodes(true);enhanceSelects();if(animate&&!reduced.matches&&panel.animate)panel.animate([{transform:'translateY(6px)'},{transform:'translateY(0)'}],{duration:180,easing:'cubic-bezier(.22,.75,.22,1)'});
