@@ -1,0 +1,63 @@
+name: Import verified research package
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: research-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Retrieve exact approved package from draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          asset=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.draft == true and .tag_name == "research-import") | .assets[] | select(.name | endswith(".zip")) | .id')
+          test "$(printf '%s\n' "$asset" | grep -Ec '^[0-9]+$')" = 1
+          gh api "repos/$GITHUB_REPOSITORY/releases/assets/$asset" -H 'Accept: application/octet-stream' > "$RUNNER_TEMP/research-import.zip"
+          echo "3aaa8e4bb7a5ba5a797653b8fbb25d9265be8df1ff751464221cc146e8ed0f19  $RUNNER_TEMP/research-import.zip" | sha256sum -c -
+      - name: Reconcile and validate contributor research
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, pathlib, zipfile
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          with zipfile.ZipFile(root / 'research-import.zip') as z:
+              for name in ('import-research.py', 'reports.zip'):
+                  (root / name).write_bytes(z.read(name))
+          PY
+          python3 "$RUNNER_TEMP/import-research.py" "$RUNNER_TEMP/reports.zip" --repo . --dry-run
+          python3 "$RUNNER_TEMP/import-research.py" "$RUNNER_TEMP/reports.zip" --repo .
+          python3 - <<'PY'
+          import json, pathlib, re
+          manifest = json.loads(pathlib.Path('research/manifest.json').read_text())
+          assert manifest['episodes'] == 166
+          assert len(list(pathlib.Path('research/episodes').glob('*.json'))) == 166
+          if manifest.get('episodeNumberConflicts'):
+              raise SystemExit('Conflicting episode numbers require review')
+          sw = pathlib.Path('sw.js').read_text()
+          old = re.search(r"const VERSION = '(\d+\.\d+\.\d+)';", sw).group(1)
+          major, minor, patch = old.split('.')
+          new = f'{major}.{minor}.{int(patch)+1}'
+          for name in ('app.js','index.html','sw.js'):
+              p = pathlib.Path(name)
+              p.write_text(p.read_text().replace(old,new))
+          PY
+          npm test
+      - name: Publish reconciled data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.js research/ app.js index.html sw.js
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import 166 contributor episode dossiers and entity references"
+          git push origin HEAD:main

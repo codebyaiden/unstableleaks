@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.27';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.27';
+import { data } from './data.js?v=2.0.28';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.28';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -78,7 +78,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   if (!prefs || !Array.isArray(prefs.topics)) prefs = { ...defaults };
   prefs = { ...defaults, ...prefs };
   let episodeLimit = 12, wikiLimit = 24, predictionFilter = 'All';
-  let viewCounts = Object.create(null);
+  let viewCounts = Object.create(null), discoveredUploads = [];
   let route = '/',
     filter = 'All',
     creator = 'All',
@@ -317,6 +317,9 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(!Number.isFinite(age)||age< -86400000||age>30*86400000||!snapshot.views)return;
       viewCounts=Object.fromEntries(Object.entries(snapshot.views).filter(([id,n])=>episodeById.has(id)&&Number.isSafeInteger(n)&&n>=0));
       for(const node of main.querySelectorAll('[data-view-id]')){const n=viewCounts[node.dataset.viewId];node.hidden=n===undefined;node.textContent=n===undefined?'':viewText(n);if(n!==undefined)node.title=n.toLocaleString('en')+' views';}
+      discoveredUploads=(Array.isArray(snapshot.uploads)?snapshot.uploads:[]).filter(v=>v&&/^[\\w-]{11}$/.test(v.id)&&!episodeById.has(v.id)&&D.channels[v.creator]?.handle&&typeof v.title==='string'&&Number.isFinite(Date.parse(v.publishedAt)));
+      const pending=main.querySelector('[data-discovered-uploads]');
+      if(pending)pending.innerHTML=discoveredUploadRows(pending.dataset.discoveredUploads);
       const order=$('#episode-order');
       if(order){for(const opt of order.options)if(['popular','unpopular'].includes(opt.value))opt.disabled=!popularityAvailable();refreshSelect(order);}
     }catch{/* unavailable statistics must never become zero views */}
@@ -678,6 +681,11 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       (slug?'':'<div class="prediction-progress"><div><strong data-pick-count>'+answered+' of '+D.polls.length+'</strong><span> predictions answered</span></div><progress max="'+D.polls.length+'" value="'+answered+'"></progress></div>'+filterButtons(['All','Unanswered','Your picks'],predictionFilter,'prediction-filter'))+
       '<div class="prediction-grid" id="prediction-results">'+(slug?ps.map(pollCard).join(''):predictionResults())+'</div><p class="prediction-note">Your choices are saved on this device, not counted as community votes.</p></div>');
   }
+  function discoveredUploadRows(slug){
+    const rows=discoveredUploads.filter(v=>!slug||v.creator===slug);
+    if(!rows.length)return '';
+    return section('New channel uploads','', '<p class="muted small">Detected on YouTube. Series membership has not been confirmed.</p>'+rows.map(v=>'<a class="video-row" href="https://www.youtube.com/watch?v='+e(v.id)+'" target="_blank" rel="noopener noreferrer">'+videoThumb(v)+'<div class="grow"><strong>'+e(v.title)+'</strong><span class="meta">'+e(D.channels[v.creator].name)+' · '+e(date(v.publishedAt.slice(0,10)))+(Number.isSafeInteger(v.views)&&v.views>=0?' · '+e(viewText(v.views)):'')+(v.live?' · Live':'')+' · YouTube</span></div>'+icon('up')+'</a>').join(''));
+  }
   function uploads(slug) {
     const cs = slug ? D.creators.filter((c) => c[1] === slug) : D.creators;
     if (!cs.length) return missing();
@@ -692,7 +700,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     return page(
       (slug ? '<a class="backlink" href="/uploads">' + icon('back') + ' Uploads</a>' : '') +
         heading(slug ? cs[0][0] : 'Uploads', slug ? '' : 'See the latest episodes and when each creator might return.') +
-        '<div class="upload-grid upload-directory">' +
+        '<div data-discovered-uploads="'+e(slug||'')+'">'+discoveredUploadRows(slug)+'</div><div class="upload-grid upload-directory">' +
         cs.map(uploadCard).join('') +
         '</div><details class="estimate-method"><summary>How are upload estimates calculated? ' +
         icon('down') +
