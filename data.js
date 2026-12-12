@@ -221,7 +221,23 @@ export const data = {
         "rRcSULCJcAI",
         "wG9dbWNsems"
       ],
-      "condition": "Searching for the Forge"
+      "condition": "Searching for the Forge",
+      "equipment": [
+        {
+          "targetId": "gambit",
+          "name": "Gambit",
+          "type": "Mace",
+          "state": "Signature item",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+        },
+        {
+          "targetId": "crucible",
+          "name": "Crucible",
+          "type": "Mace",
+          "state": "Documented owner",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+        }
+      ]
     },
     {
       "slug": "parrot",
@@ -268,6 +284,9 @@ export const data = {
       "appearanceIds": [
         "-YEo4K3UcRk",
         "soYelcGVPac"
+      ],
+      "relatedIds": [
+        "theobaldthebird"
       ]
     },
     {
@@ -306,6 +325,18 @@ export const data = {
       "appearanceIds": [
         "qvR50Jh7OmU",
         "wG9dbWNsems"
+      ],
+      "equipment": [
+        {
+          "targetId": "jaden-mace",
+          "name": "Jaden_MAN’s Mace",
+          "type": "Mace",
+          "state": "Recovered after Jaden’s death",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+        }
+      ],
+      "relatedIds": [
+        "minutetech"
       ]
     },
     {
@@ -394,7 +425,9 @@ export const data = {
         "status": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN",
         "relationships": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN",
         "debut": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN",
-        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN"
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN",
+        "history": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History",
+        "biography": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN#Personality"
       },
       "debutEpisodeId": "wbTIN42an0o",
       "latestAppearanceId": "y5IdSoHdkgg",
@@ -435,7 +468,99 @@ export const data = {
         "ybh0HAC88MA",
         "VSI12NnAnAY",
         "wbTIN42an0o"
-      ]
+      ],
+      "relatedIds": [
+        "pirate-arc",
+        "great-sea",
+        "cave-kingdom",
+        "nitenly",
+        "jaden-mace",
+        "pirates",
+        "law"
+      ],
+      "history": [
+        {
+          "title": "Before the Pirates",
+          "summary": "Jaden joined two attempts to take down Wemmbu’s colony. Its defenders held both times, although the second attack cost them the front gate. Away from that conflict, Jaden and Spongs ran a quest for Parrot and Wifies.",
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_1"
+        },
+        {
+          "title": "Exile in the Great Sea",
+          "summary": "As leader of the Pirates, Jaden used Eggchan as leverage to disarm Wemmbu, then exiled him to the Pirate Islands. Theobald revealed he was quietly helping Wemmbu and Eggchan. The pursuit ended below ground, with Jaden trapped in an abandoned civilization under LAW guard.",
+          "season": "Season 2",
+          "episodeId": "48fZaSwUdmg",
+          "relatedIds": [
+            "pirate-arc",
+            "great-sea"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2"
+        },
+        {
+          "title": "A rescue that became a feud",
+          "summary": "FlameFrags broke Jaden out, and the two assembled a group to hunt Wemmbu in the Far Lands. The alliance collapsed when members turned on each other. Jaden later helped the LAW find Flame, explicitly seeking payback for the fight.",
+          "season": "Season 2",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2"
+        },
+        {
+          "title": "The Invisible Knight and the new Pirate Empire",
+          "summary": "Jaden recruited the Invisible Knight without realizing he was Wemmbu. They earned each other’s trust during raids and escapes, and seized the Marine Rangers’ base. Jaden learned his ally’s identity after the duel involving TheLobsterMan, but later still sheltered Wemmbu and Eggchan in Pirate City.",
+          "season": "Season 2",
+          "episodeId": null,
+          "relatedIds": [
+            "great-sea"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2"
+        },
+        {
+          "title": "From LAW prisoner to battlefield ally",
+          "summary": "Jaden was captured after joining an attack on the cannon threatening the Great Sea. Spoke’s group freed him. Although Flame fought him again over Lomedy’s mace, Jaden fought alongside the protagonists against LettuceK and the LAW.",
+          "season": "Season 2",
+          "episodeId": "YPWMMa4XxLs",
+          "relatedIds": [
+            "jaden-mace"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2"
+        },
+        {
+          "title": "Staying with Wemmbu underground",
+          "summary": "Jaden came to the auction for Eggchan. After the Cave Kingdom took both Eggchan and Wemmbu, Jaden followed rather than leave Wemmbu alone. He helped during the Purge and protected Eggchan even though he held no senior position in the kingdom.",
+          "season": "Season 2+",
+          "episodeId": "4v_jk0w7wR0",
+          "relatedIds": [
+            "cave-kingdom"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2.2B"
+        },
+        {
+          "title": "The search for the Forge",
+          "summary": "After a failed attack on Spoke in the End, Jaden helped his allies escape and joined the effort to stop NULL. They looked for the Forge after losing the orbital cannons. When NULL attacked the kingdom where they had stopped, Nitenly killed Jaden. This is distinct from Jaden’s later appearance as Echo.",
+          "season": "Season 2+",
+          "relatedIds": [
+            "forge",
+            "nitenly",
+            "null"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2.2B"
+        }
+      ],
+      "equipment": [
+        {
+          "targetId": "jaden-mace",
+          "name": "Jaden_MAN’s Mace",
+          "type": "Mace",
+          "state": "Former possession",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+        },
+        {
+          "targetId": "crucible",
+          "name": "Crucible",
+          "type": "Mace",
+          "state": "Former possession",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+        }
+      ],
+      "biography": "Jaden wanted to build a pirate civilization that could hold its own against the server’s major powers. The wiki describes a calculating fighter who could be fiercely loyal after someone earned his trust. His change from Wemmbu’s enemy to one of his closest allies gives his later actions in the caves and the Far Lands a different meaning."
     },
     {
       "slug": "eggchan",
@@ -473,7 +598,8 @@ export const data = {
         "status": "https://unstable-universe-mc.fandom.com/wiki/Eggchan",
         "relationships": "https://unstable-universe-mc.fandom.com/wiki/Eggchan",
         "debut": "https://unstable-universe-mc.fandom.com/wiki/Eggchan",
-        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Eggchan"
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Eggchan",
+        "history": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History"
       },
       "debutEpisodeId": "wbTIN42an0o",
       "appearanceIds": [
@@ -522,6 +648,92 @@ export const data = {
         "_qc8ZF2KyeQ",
         "VSI12NnAnAY",
         "wbTIN42an0o"
+      ],
+      "relatedIds": [
+        "pirate-arc",
+        "great-sea",
+        "cave-kingdom",
+        "underworld",
+        "crucible",
+        "pirates",
+        "law"
+      ],
+      "history": [
+        {
+          "title": "The colony and PrinceZam’s betrayal",
+          "summary": "Eggchan helped Wemmbu build a colony to guard a vault at PrinceZam’s request. When the colony’s assigned guards damaged its defenses, the pair investigated and found the vault empty. PrinceZam eventually destroyed the colony, admitting that he had intended to keep Wemmbu in one place while FlameFrags dealt with him.",
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_1"
+        },
+        {
+          "title": "Rebuilding and imprisonment",
+          "summary": "Eggchan and Wemmbu took commissions to recover resources and rebuilt their colony. During renewed fighting, Eggchan argued against killing their prisoners. PrinceZam later took Eggchan hostage, and ClownPierce eventually imprisoned him alongside Wemmbu and PrinceZam.",
+          "season": "Season 1",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_1"
+        },
+        {
+          "title": "Running the Eggchan Empire",
+          "summary": "While Wemmbu pursued the pirates, Eggchan kept their settlement growing and recruited new members. Jaden seized him to force Wemmbu to hand over gear; the pair were exiled, pursued Jaden and ended up in an abandoned underground civilization.",
+          "season": "Season 2",
+          "episodeId": "9-LyPLUoX-o",
+          "relatedIds": [
+            "pirate-arc",
+            "great-sea"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_2"
+        },
+        {
+          "title": "The Invisible Knight and the LAW",
+          "summary": "While living in the End, Eggchan suggested that Wemmbu adopt the Invisible Knight identity. He later spotted an impostor by checking a private code word. After the LAW pursued them to the Great Sea, Jaden rescued them and Eggchan briefly led surviving pirates. Eggchan later helped persuade Wemmbu to forgive Parrot before the final confrontation with the LAW.",
+          "season": "Season 2",
+          "episodeId": null,
+          "relatedIds": [
+            "great-sea"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_2"
+        },
+        {
+          "title": "From a fishing spot to a hostage auction",
+          "summary": "Eggchan tried to leave Wemmbu a clue at his fishing spot in Highwater City before seeking shelter in the Wheat Kingdom. He surrendered to protect its residents and refused to reveal where Wemmbu kept his cannons. The Invisible Assassin took him from FlameFrags and auctioned him off to the Cave Kingdom.",
+          "season": "Season 2+",
+          "episodeId": "ZjO0dep5VjU",
+          "relatedIds": [
+            "cave-kingdom",
+            "crucible"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_2.2B"
+        },
+        {
+          "title": "The Purge and the escape",
+          "summary": "Jaden found Eggchan hiding during the Cave Kingdom’s Purge. Their group fought its way toward the surface, but Arachn1d used Eggchan’s stasis setup to pull him away. Eggchan survived the later drop over a fake void and finally returned home with Wemmbu.",
+          "season": "Season 2+",
+          "episodeId": "4v_jk0w7wR0",
+          "relatedIds": [
+            "cave-kingdom"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_2.2B"
+        },
+        {
+          "title": "Into the Underworld",
+          "summary": "Eggchan and Wemmbu escaped the End with Jaden and MinuteTech and went to the Far Lands looking for the Forge. After the fight in which Jaden died, Eggchan continued with Wemmbu and crossed into the Underworld.",
+          "season": "Season 2+",
+          "episodeId": "rRcSULCJcAI",
+          "relatedIds": [
+            "far-lands",
+            "forge",
+            "underworld"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Eggchan/History#Season_2.2B"
+        }
+      ],
+      "equipment": [
+        {
+          "targetId": "crucible",
+          "name": "Crucible",
+          "type": "Mace",
+          "state": "Previously borrowed",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+        }
       ]
     },
     {
@@ -669,6 +881,9 @@ export const data = {
         "93n-NH9mEL8",
         "VSI12NnAnAY",
         "wbTIN42an0o"
+      ],
+      "relatedIds": [
+        "law"
       ]
     },
     {
@@ -934,7 +1149,1231 @@ export const data = {
       "citations": {
         "identity": "https://unstable-universe-mc.fandom.com/wiki/Nether_Kingdom",
         "summary": "https://unstable-universe-mc.fandom.com/wiki/Nether_Kingdom"
+      },
+      "relatedIds": [
+        "law"
+      ]
+    },
+    {
+      "slug": "nitenly",
+      "kind": "Character",
+      "name": "Nitenly",
+      "description": "A First Generation Player from the Far Lands. Nitenly repeatedly opposed Wemmbu, briefly traveled with him toward the Forge and later killed Jaden_MAN during a NULL attack.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "portrayal": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/Nitenly",
+        "history": "https://unstable-universe-mc.fandom.com/wiki/Nitenly#History"
+      },
+      "status": "Alive",
+      "pronouns": "He/him",
+      "portrayedBy": "Twirps",
+      "role": "Supporting character · Antagonist",
+      "aliases": [
+        "First Generation Player",
+        "OG Player"
+      ],
+      "debut": "I Explored to the END of the Minecraft Farlands",
+      "debutEpisodeId": "UC17MxP9b0A",
+      "latestAppearanceId": "y5IdSoHdkgg",
+      "relationships": [
+        {
+          "targetId": "wemmbu",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Temporary ally in the search for the Forge",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly#History"
+        },
+        {
+          "targetId": "wemmbu",
+          "type": "enemy",
+          "state": "current",
+          "detail": "Enemy after the betrayal",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly#History"
+        },
+        {
+          "targetId": "jaden-man",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Previously aligned in the Far Lands",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly"
+        },
+        {
+          "targetId": "jaden-man",
+          "type": "enemy",
+          "state": "current",
+          "detail": "Killed Jaden during the NULL attack",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly#History"
+        },
+        {
+          "targetId": "eggchan",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly"
+        }
+      ],
+      "relatedIds": [
+        "far-lands",
+        "forge",
+        "null",
+        "jaden-man"
+      ],
+      "history": [
+        {
+          "title": "Defending the Far Lands",
+          "summary": "Nitenly warned Wemmbu away, later fought him, and appeared in an Echo alongside several other First Generation Players. When Serpentbound broke up a fight at their base, Nitenly briefly helped Wemmbu and Eggchan restock before confronting them again.",
+          "season": "Season 2+",
+          "episodeId": "UC17MxP9b0A",
+          "relatedIds": [
+            "far-lands"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly#History"
+        },
+        {
+          "title": "The broken alliance",
+          "summary": "During Spoke’s Far Lands invasion, Nitenly joined Wemmbu’s search for the Forge. He left after Wemmbu refused to hand over the compass. The source is uncertain about when he joined the Wraiths, but identifies him as the person who killed Jaden in the later attack.",
+          "season": "Season 2+",
+          "relatedIds": [
+            "forge",
+            "jaden-man"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Nitenly#History"
+        }
+      ],
+      "appearanceIds": [
+        "UC17MxP9b0A",
+        "QhxnImk2GFQ",
+        "4hJr0kmjKlo",
+        "5hG_nAYEC2g",
+        "IOS7FKtiyxE",
+        "y5IdSoHdkgg"
+      ],
+      "latestSpecialAppearance": {
+        "id": "y5IdSoHdkgg",
+        "label": "Invisible"
       }
+    },
+    {
+      "slug": "far-lands",
+      "kind": "Location",
+      "name": "Far Lands",
+      "description": "A region of warped terrain at the outer reaches of the Overworld. Its landscapes repeat and break down into void, and some locations replay fragments of past events.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Far_Lands",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Far_Lands"
+      },
+      "aliases": [
+        "Farlands"
+      ],
+      "relatedIds": [
+        "nitenly",
+        "forge",
+        "minutetech"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ]
+    },
+    {
+      "slug": "underworld",
+      "kind": "Location",
+      "name": "Underworld",
+      "description": "A dim realm beneath the Nether’s bedrock, where chasms divide old structures and Soul Keepers attack intruders.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Underworld"
+      },
+      "debut": "I Escaped Minecraft’s Forgotten Dimension",
+      "debutEpisodeId": "7As1EXxthAA",
+      "appearanceIds": [
+        "7As1EXxthAA",
+        "BWmWZTDxFrk",
+        "rRcSULCJcAI"
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "parrot",
+        "spoke",
+        "eggchan"
+      ]
+    },
+    {
+      "slug": "great-sea",
+      "kind": "Location",
+      "name": "The Great Sea",
+      "description": "An unusual ocean far from Spawn, with scattered settlements and the pirate stronghold Jaden developed at Ranger Point. The LAW moved to control the region during the Kings Saga.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/The_Great_Sea",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/The_Great_Sea"
+      },
+      "aliases": [
+        "Great Sea"
+      ],
+      "debut": "I Explored a Deserted Minecraft Civilization",
+      "debutEpisodeId": "29tLMMQ6YCc",
+      "appearanceIds": [
+        "29tLMMQ6YCc"
+      ],
+      "relatedIds": [
+        "jaden-man",
+        "pirate-arc",
+        "pirates",
+        "law"
+      ],
+      "history": [
+        {
+          "title": "From Ranger Point to Pirate City",
+          "summary": "Jaden developed the pirate stronghold at Ranger Point. It became a center of pirate activity in the sea, later threatened by the LAW’s campaign.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/The_Great_Sea#Pirate_City"
+        }
+      ]
+    },
+    {
+      "slug": "cave-kingdom",
+      "kind": "Faction",
+      "name": "Kingdom of the Caves",
+      "description": "An underground civilization founded by Arachn1d inside a snowy mountain. It used Eggchan’s captivity to pressure Wemmbu, survived a Purge and later passed to Yungyx.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+      },
+      "aliases": [
+        "Cave Kingdom",
+        "Cave Civilization",
+        "Spider Web Faction"
+      ],
+      "role": "Underground civilization",
+      "status": "Active",
+      "debut": "I Joined a 100,000 Player Minecraft Server",
+      "debutEpisodeId": "La1zClF8jdY",
+      "appearanceIds": [
+        "La1zClF8jdY",
+        "ZVrQRAf5dJg",
+        "qkXpSSmDKXw",
+        "ZjO0dep5VjU",
+        "bP86n9nFoJY",
+        "_6ucSC1-7ZI",
+        "_hyFGrcVv5U",
+        "4v_jk0w7wR0",
+        "Ytm8WiQLNZA",
+        "-YEo4K3UcRk"
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "jaden-man",
+        "eggchan",
+        "nether-kingdom",
+        "yungyx",
+        "arachn1d"
+      ],
+      "relationships": [
+        {
+          "targetId": "wemmbu",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "targetId": "wemmbu",
+          "type": "ally",
+          "state": "current",
+          "detail": "Listed as an ally under Yungyx",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "targetId": "jaden-man",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "targetId": "jaden-man",
+          "type": "ally",
+          "state": "unspecified",
+          "detail": "Listed as an ally; later deceased",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "targetId": "eggchan",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former captive and enemy",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "targetId": "nether-kingdom",
+          "type": "enemy",
+          "state": "current",
+          "detail": "Enemy under Yungyx",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        }
+      ],
+      "history": [
+        {
+          "title": "Arachn1d’s underground capital",
+          "summary": "Arachn1d built the kingdom around a mineshaft under a snowy mountain. Its bid for power grew after the Kings Arc; resources in the underground settlement included spider spawners, while a nearby sculk area introduced the threat of wardens.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "title": "Control through Eggchan",
+          "summary": "Arachn1d’s faction became an obstacle in Wemmbu’s Kingdoms Arc after taking Eggchan captive. Eggchan’s history describes how the kingdom acquired him at the auction and held him to influence Wemmbu.",
+          "season": null,
+          "episodeId": "ZjO0dep5VjU",
+          "relatedIds": [
+            "eggchan"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        },
+        {
+          "title": "Yungyx takes the throne",
+          "summary": "The wiki lists Yungyx as Arachn1d’s successor. Under Yungyx the faction’s stated goal shifted to helping the Spawn Kingdom resist the Nether Kingdom, formerly on the other side of the cave faction’s alliances.",
+          "season": null,
+          "episodeId": "-YEo4K3UcRk",
+          "relatedIds": [
+            "nether-kingdom"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves"
+        }
+      ]
+    },
+    {
+      "slug": "pirate-arc",
+      "kind": "Storyline",
+      "name": "Pirate Arc",
+      "description": "The opening arc of Season 2 in Wemmbu’s perspective. An expanding settlement collides with Jaden’s Pirates, sending Wemmbu and Eggchan into exile and eventually underground.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc"
+      },
+      "appearanceIds": [
+        "MXD53PF5nvY",
+        "9-LyPLUoX-o",
+        "29tLMMQ6YCc",
+        "48fZaSwUdmg"
+      ],
+      "linkedEpisodeLabel": "Episodes in this arc",
+      "relatedIds": [
+        "great-sea",
+        "jaden-man",
+        "eggchan",
+        "wemmbu",
+        "mafia",
+        "pirates",
+        "theobaldthebird"
+      ],
+      "history": [
+        {
+          "title": "After the Mafia",
+          "summary": "Wemmbu and Eggchan start over. Theobald repeatedly gets through their defenses, even after Wemmbu brings in Kenadian to help build a more secure base.",
+          "season": "Season 2",
+          "episodeId": "MXD53PF5nvY",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+        },
+        {
+          "title": "The empire expands",
+          "summary": "Eggchan recruits while Wemmbu investigates pirate attacks. When Wemmbu returns, Jaden is holding Eggchan hostage and forces him to hand over equipment.",
+          "season": "Season 2",
+          "episodeId": "9-LyPLUoX-o",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+        },
+        {
+          "title": "Exile and a hidden ally",
+          "summary": "The pair are driven to islands in the Great Sea. A confrontation at Jaden’s castle goes wrong for the Pirates, and Theobald reveals that he had been helping the pair in secret.",
+          "season": "Season 2",
+          "episodeId": "29tLMMQ6YCc",
+          "relatedIds": [
+            "great-sea"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+        },
+        {
+          "title": "The abandoned civilization",
+          "summary": "The pursuit continues underground. With help from Loppezz and Rejoicin, Wemmbu finds a way to defeat Jaden and leaves him trapped rather than killing him. The wiki’s pages disagree on Rejoicin’s cause of death, so it is not stated here.",
+          "season": "Season 2",
+          "episodeId": "48fZaSwUdmg",
+          "relatedIds": [
+            "jaden-man"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot"
+        }
+      ]
+    },
+    {
+      "slug": "gambit",
+      "kind": "Item",
+      "name": "Gambit",
+      "description": "Wemmbu’s signature mace, first given to him by Jaron to defend the Skyblock Civilization.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+      },
+      "role": "Mace",
+      "relatedIds": [
+        "wemmbu",
+        "flamefrags",
+        "clownpierce",
+        "crucible"
+      ],
+      "history": [
+        {
+          "title": "Jaron’s gift",
+          "summary": "Jaron offered the mace as the Invisible Mafia threatened Skyblock. Wemmbu withdrew with it after Straight warned him not to join the defense.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+        },
+        {
+          "title": "Taken and recovered",
+          "summary": "Wemmbu surrendered Gambit to save Eggchan. Flame passed it to ClownPierce, who gave it to FerreMC. Wemmbu eventually recovered it after defeating Ferre in a duel.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+        },
+        {
+          "title": "Against the LAW",
+          "summary": "Wemmbu carried Gambit in major battles against the LAW. The source also records a later Wind Burst II enchantment.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Gambit"
+        }
+      ]
+    },
+    {
+      "slug": "crucible",
+      "kind": "Item",
+      "name": "Crucible",
+      "description": "A mace once carried by the Mafia’s Iqcniq, later used by Wemmbu and lent to Eggchan for protection.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+      },
+      "role": "Mace",
+      "relatedIds": [
+        "wemmbu",
+        "eggchan",
+        "jaden-man",
+        "flamefrags",
+        "mafia",
+        "gambit"
+      ],
+      "history": [
+        {
+          "title": "From the Mafia to Wemmbu",
+          "summary": "Wemmbu, Eggchan, Parrot and Wifies fought Iqcniq to obtain a mace. Jaden took it after Eggchan’s civilization fell and returned it after losing underground.",
+          "season": null,
+          "episodeId": "48fZaSwUdmg",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+        },
+        {
+          "title": "A loan to Eggchan",
+          "summary": "After later changing hands again, the mace returned to Wemmbu, who lent it to Eggchan during the Invisible Assassin conflict. Eggchan eventually gave it back.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+        }
+      ]
+    },
+    {
+      "slug": "jaden-mace",
+      "kind": "Item",
+      "name": "Jaden_MAN’s Mace",
+      "description": "An unnamed mace originally owned by Lomedy, later carried by Jaden_MAN. It is not the same item as Crucible.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+      },
+      "role": "Mace",
+      "relatedIds": [
+        "jaden-man",
+        "spoke",
+        "flamefrags",
+        "great-sea"
+      ],
+      "history": [
+        {
+          "title": "From Lomedy to Jaden",
+          "summary": "Jaden took the mace from Lomedy. The Marine Rangers seized it when they imprisoned Jaden and Wemmbu; Wemmbu retrieved it and gave it back to Jaden.",
+          "season": null,
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+        },
+        {
+          "title": "Taken as a trophy",
+          "summary": "Spoke recovered the mace after Jaden died. The source identifies it in the later Cold War episode and notes that Spoke lent it to Slice.",
+          "season": null,
+          "episodeId": "y5IdSoHdkgg",
+          "relatedIds": [
+            "spoke",
+            "jaden-man"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+        }
+      ]
+    },
+    {
+      "slug": "law",
+      "kind": "Faction",
+      "name": "LAW",
+      "aliases": [
+        "The LAW",
+        "The Law",
+        "The Minecraft LAW",
+        "LAWmen"
+      ],
+      "status": "Active",
+      "role": "Organization",
+      "description": "A coalition founded by LettuceK early in Season 2. It presented itself as a protector of the server, became an authoritarian force during the Kings Arc, and reformed repeatedly after losing power.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/LAW",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/LAW",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/LAW",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/LAW",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+      },
+      "debut": "SOLO Player VS Minecraft Bounty Hunters",
+      "debutEpisodeId": "-WtYNyJlGbI",
+      "appearanceIds": [
+        "-WtYNyJlGbI",
+        "f_aRA-KcTQs",
+        "s0UdN6baK2c",
+        "bP86n9nFoJY",
+        "UnFIrVKA9Zc",
+        "qvR50Jh7OmU"
+      ],
+      "relatedIds": [
+        "lettucek",
+        "jaden-man",
+        "great-sea",
+        "pirates",
+        "nether-kingdom"
+      ],
+      "relationships": [
+        {
+          "targetId": "lettucek",
+          "type": "leader",
+          "state": "former",
+          "detail": "Founder and former leader",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+        },
+        {
+          "targetId": "jaden-man",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former prisoner and enemy",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+        },
+        {
+          "targetId": "flamefrags",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+        },
+        {
+          "targetId": "flamefrags",
+          "type": "ally",
+          "state": "current",
+          "detail": "Listed as an ally after briefly leading the LAW",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+        },
+        {
+          "targetId": "pirates",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Opposed the Pirates in the Great Sea",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+        },
+        {
+          "targetId": "nether-kingdom",
+          "type": "enemy",
+          "state": "current",
+          "detail": "Listed as an enemy by the wiki",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW"
+        }
+      ],
+      "history": [
+        {
+          "title": "LettuceK’s rise",
+          "summary": "The early LAW recruited while Wemmbu and FlameFrags were fighting each other. After capturing Wemmbu, LettuceK used a public appearance at the Northern Council to present himself as a candidate for ruler of the server.",
+          "episodeId": "f_aRA-KcTQs",
+          "relatedIds": [
+            "lettucek"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW#History"
+        },
+        {
+          "title": "The fight for the Great Sea",
+          "summary": "The LAW attacked the Pirates and captured Jaden. It assembled a cannon to threaten the Pirate Civilization, but Wemmbu and Eggchan destroyed it before it could finish the job.",
+          "episodeId": "s0UdN6baK2c",
+          "relatedIds": [
+            "pirates",
+            "great-sea"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW#History"
+        },
+        {
+          "title": "Defeat and reforms",
+          "summary": "District 13 brought down LettuceK’s force. After his capture, the LAW changed leadership and split or reformed more than once; the wiki currently names Morr0w_ as leader. The exact sequence should be cross-checked against the history and membership subpages.",
+          "episodeId": null,
+          "relatedIds": [
+            "lettucek"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/LAW#History"
+        }
+      ]
+    },
+    {
+      "slug": "pirates",
+      "kind": "Faction",
+      "name": "Pirates",
+      "aliases": [
+        "The Pirates"
+      ],
+      "status": "Destroyed",
+      "role": "Faction",
+      "description": "Jaden_MAN led these raiders before using Ranger Point to establish a pirate civilization. The old faction fell to Wemmbu, while the renewed coalition was broken in the war against the LAW.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Pirates",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/Pirates",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/Pirates",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+      },
+      "debut": "Unstable SMP: After The Mafia",
+      "debutEpisodeId": "MXD53PF5nvY",
+      "appearanceIds": [
+        "MXD53PF5nvY",
+        "9-LyPLUoX-o",
+        "29tLMMQ6YCc",
+        "48fZaSwUdmg",
+        "HNnqJmlLR_w",
+        "s0UdN6baK2c"
+      ],
+      "relatedIds": [
+        "pirate-arc",
+        "great-sea",
+        "jaden-man",
+        "law"
+      ],
+      "relationships": [
+        {
+          "targetId": "jaden-man",
+          "type": "leader",
+          "state": "former",
+          "detail": "Leader before the faction was destroyed",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+        },
+        {
+          "targetId": "eggchan",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy during the Eggchan Empire conflict",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+        },
+        {
+          "targetId": "eggchan",
+          "type": "ally",
+          "state": "later",
+          "detail": "Later ally during the Great Sea conflict",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+        },
+        {
+          "targetId": "wemmbu",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+        },
+        {
+          "targetId": "wemmbu",
+          "type": "ally",
+          "state": "later",
+          "detail": "Later ally, as the Invisible Knight",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+        },
+        {
+          "targetId": "law",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Destroyed the renewed Pirate coalition",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates"
+        }
+      ],
+      "history": [
+        {
+          "title": "The raiders and the islands",
+          "summary": "Jaden’s group raided players and settlements. After holding Eggchan hostage, the Pirates forced Wemmbu to surrender gear and drove the pair to the Pirate Islands.",
+          "episodeId": "9-LyPLUoX-o",
+          "relatedIds": [
+            "pirate-arc"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates#History"
+        },
+        {
+          "title": "The Ranger Point revival",
+          "summary": "Wemmbu helped Jaden take Ranger Point while using the Invisible Knight identity. The victory gave the Pirates a base from which to rebuild their civilization.",
+          "episodeId": "HNnqJmlLR_w",
+          "relatedIds": [
+            "great-sea",
+            "jaden-man"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates#History"
+        },
+        {
+          "title": "The LAW destroys the coalition",
+          "summary": "The LAW’s offensive broke the renewed faction and captured Jaden. Its loss is distinct from what happened to individual sea residents or members of other pirate groups. Wemmbu continued the mission against the LAW’s cannon after the battle.",
+          "episodeId": "s0UdN6baK2c",
+          "relatedIds": [
+            "law"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirates#History"
+        }
+      ]
+    },
+    {
+      "slug": "minutetech",
+      "name": "MinuteTech",
+      "kind": "Character",
+      "description": "An End Guardian and former diamond-tier Mafia member. Once close to Spoke, Minute later opposed him after Spoke took control of NULL.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "portrayal": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+        "biography": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech"
+      },
+      "aliases": [
+        "Minute",
+        "End Guardian",
+        "King of the End"
+      ],
+      "pronouns": "He/him",
+      "status": "Alive",
+      "condition": "Captured by NULL, per the character article",
+      "role": "Supporting character",
+      "debut": "I Got Hunted by the Minecraft Mafia",
+      "biography": "Cautious after a long period on the run, Minute prefers preparation to improvisation. He initially considers teammates a risk, yet repeatedly shares resources and puts himself in danger to protect friends. His decision to defend the End puts those instincts on a larger scale.",
+      "affiliations": [
+        {
+          "targetId": "mafia",
+          "state": "former",
+          "detail": "Former diamond-tier member",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech"
+        },
+        {
+          "targetId": "law",
+          "state": "unspecified",
+          "detail": "Listed as affiliated after earlier opposition",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+          "targetId": "spoke",
+          "type": "ally",
+          "state": "former",
+          "detail": "Former close friend"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+          "targetId": "spoke",
+          "type": "enemy",
+          "state": "current",
+          "detail": "Archenemy after Spoke took command of NULL"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+          "targetId": "ashswagg",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Archenemy; former unwilling association"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+          "targetId": "null",
+          "type": "enemy",
+          "state": "current",
+          "detail": "Opposed NULL and was later captured"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+          "targetId": "wemmbu",
+          "type": "ally",
+          "state": "unspecified",
+          "detail": ""
+        }
+      ],
+      "relatedIds": [
+        "spoke",
+        "mafia",
+        "null",
+        "law",
+        "far-lands"
+      ],
+      "history": [
+        {
+          "title": "Forced into the Mafia",
+          "summary": "The Mafia assigned Minute a diamond-tier rank after forcing him to join. His history with the group explains his caution and why he keeps moving his base.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech#Personality",
+          "episodeId": "Ss5ggp8Ij14",
+          "relatedIds": [
+            "mafia"
+          ]
+        },
+        {
+          "title": "Spoke and the End",
+          "summary": "Minute had been close to Spoke. That relationship ruptured as Spoke’s End project and leadership of NULL put them at odds.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/MinuteTech",
+          "episodeId": "ynkhNRpQ9Xc",
+          "relatedIds": [
+            "spoke",
+            "null"
+          ]
+        },
+        {
+          "title": "Joining the effort against NULL",
+          "summary": "Minute helped Jaden, Wemmbu and Eggchan escape the End and took part in the regrouping that preceded their search in the Far Lands.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History#Season_2.2B",
+          "episodeId": "5hG_nAYEC2g",
+          "relatedIds": [
+            "far-lands",
+            "jaden-man"
+          ]
+        }
+      ],
+      "debutEpisodeId": "TcEPha03_WE",
+      "latestAppearanceId": "XbNyc7Azh7A",
+      "appearanceIds": [
+        "Ss5ggp8Ij14",
+        "x9-V64fR9sU",
+        "KgsTBDRttPg",
+        "CLm57ZHTJvQ",
+        "2WusTNLmBpE",
+        "xDypUdR_8d0",
+        "f_aRA-KcTQs",
+        "YPWMMa4XxLs",
+        "ynkhNRpQ9Xc",
+        "5hG_nAYEC2g",
+        "IOS7FKtiyxE",
+        "9-j9GWjyWpY",
+        "TcEPha03_WE",
+        "XbNyc7Azh7A"
+      ]
+    },
+    {
+      "slug": "theobaldthebird",
+      "name": "TheobaldTheBird",
+      "kind": "Character",
+      "description": "Parrot’s closest teammate after Wifies’ death. Theo went from supporting the Invisible Mafia arc to becoming Parrot’s bodyguard and a major part of his Season 2 story.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "portrayal": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+        "biography": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird"
+      },
+      "aliases": [
+        "Theo",
+        "Theobald",
+        "Cart Demon",
+        "Agent 22"
+      ],
+      "pronouns": "He/him",
+      "status": "Alive",
+      "role": "Supporting character · Parrot’s bodyguard",
+      "debut": "Unstable SMP: The First War",
+      "biography": "A minecart-focused fighter, Theo is protective of Parrot and shares his interest in making the server safer for newcomers. His impatience and jokes contrast with his seriousness when friends are in danger. He had trained under ShoeBilly before becoming his rival.",
+      "relationships": [
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "parrot",
+          "type": "ally",
+          "state": "current",
+          "detail": "Best friend and bodyguard"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "wifies",
+          "type": "ally",
+          "state": "unspecified",
+          "detail": "Listed as affiliated"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "jaden-man",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "jaden-man",
+          "type": "ally",
+          "state": "unspecified",
+          "detail": "Listed as an ally in the later pirate period"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "clownpierce",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Opposes ClownPierce and the Nether Kingdom"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "law",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "targetId": "law",
+          "type": "ally",
+          "state": "unspecified",
+          "detail": "Listed as affiliated after earlier conflict"
+        }
+      ],
+      "relatedIds": [
+        "parrot",
+        "wifies",
+        "pirates",
+        "pirate-arc",
+        "law",
+        "nether-kingdom"
+      ],
+      "history": [
+        {
+          "title": "The first war and the Mafia",
+          "summary": "Theo’s documented debut is The First War. The wiki identifies him as a significant supporting character in the Invisible Mafia arc rather than an uploader of the episodes.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird",
+          "episodeId": "AUcJWUH4d1E",
+          "relatedIds": [
+            "mafia"
+          ]
+        },
+        {
+          "title": "An unexpected ally",
+          "summary": "Theo initially fought Wemmbu and threatened Kenadian. During the Pirate Arc he revealed that he had been helping Wemmbu and Eggchan behind the scenes, then joined them against Jaden.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc#Plot",
+          "episodeId": "29tLMMQ6YCc",
+          "relatedIds": [
+            "pirate-arc"
+          ]
+        },
+        {
+          "title": "Parrot’s bodyguard",
+          "summary": "After Wifies’ death Theo became Parrot’s closest teammate. His role as a bodyguard is tied to their shared goal of protecting new players, not merely to the battles they fought.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird#Personality",
+          "episodeId": "2WusTNLmBpE",
+          "relatedIds": [
+            "parrot",
+            "wifies"
+          ]
+        }
+      ],
+      "debutEpisodeId": "AUcJWUH4d1E",
+      "latestAppearanceId": "-YEo4K3UcRk",
+      "appearanceIds": [
+        "ZBxGfg91HEY",
+        "x9-V64fR9sU",
+        "MXD53PF5nvY",
+        "29tLMMQ6YCc",
+        "irwCY0qNEHg",
+        "FW095YeIhmU",
+        "2WusTNLmBpE",
+        "f_aRA-KcTQs",
+        "_6ucSC1-7ZI",
+        "NT2Is90lFoI",
+        "qvR50Jh7OmU",
+        "AUcJWUH4d1E",
+        "-YEo4K3UcRk"
+      ]
+    },
+    {
+      "slug": "arachn1d",
+      "name": "Arachn1d",
+      "kind": "Character",
+      "description": "The founder and first king of the Kingdom of the Caves. After losing the election, he built a kingdom of his own and pursued power until Yungyx overthrew and killed him.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "portrayal": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+        "biography": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d"
+      },
+      "ign": "arachn1d_",
+      "aliases": [
+        "Arachnid",
+        "Lord Arachnid"
+      ],
+      "pronouns": "He/him",
+      "portrayedBy": "Twirps",
+      "status": "Deceased",
+      "role": "Antagonist",
+      "debut": "Unstable SMP: The First King",
+      "affiliations": [
+        {
+          "targetId": "cave-kingdom",
+          "state": "former",
+          "detail": "Founder and first king",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+          "targetId": "yungyx",
+          "type": "ally",
+          "state": "former",
+          "detail": "Former subordinate and ally"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+          "targetId": "yungyx",
+          "type": "enemy",
+          "state": "later",
+          "detail": "Dethroned and killed by Yungyx"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+          "targetId": "wemmbu",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Coerced Wemmbu through Eggchan’s captivity"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+          "targetId": "eggchan",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Used Eggchan as leverage"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d",
+          "targetId": "law",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": ""
+        }
+      ],
+      "relatedIds": [
+        "cave-kingdom",
+        "yungyx",
+        "eggchan",
+        "wemmbu"
+      ],
+      "history": [
+        {
+          "title": "From election candidate to opposition",
+          "summary": "Arachn1d competed for the throne during the election and hunted candidates for votes during the election Purge. Purpled turned on him, and Arachn1d left Spawn after losing.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d#History",
+          "episodeId": "FW095YeIhmU"
+        },
+        {
+          "title": "The underground kingdom",
+          "summary": "With his supporters he founded the Cave Kingdom. Rather than earn Wemmbu’s loyalty directly, the kingdom pressured him by holding Eggchan captive.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d#History",
+          "episodeId": "ZjO0dep5VjU",
+          "relatedIds": [
+            "cave-kingdom",
+            "eggchan"
+          ]
+        },
+        {
+          "title": "The fall of the first king",
+          "summary": "The kingdom’s own Purge fractured Arachn1d’s rule. Wemmbu and Yungyx helped dethrone him, and Yungyx dealt the killing blow. The later Echo is not a return to life.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Arachn1d#Death",
+          "episodeId": "Ytm8WiQLNZA",
+          "relatedIds": [
+            "yungyx",
+            "cave-kingdom"
+          ]
+        }
+      ],
+      "debutEpisodeId": "Oa0tqKHb4VA",
+      "latestAppearanceId": "Ytm8WiQLNZA",
+      "latestSpecialAppearance": {
+        "id": "rRcSULCJcAI",
+        "label": "As Echo"
+      },
+      "appearanceIds": [
+        "CaTr9k9nb5E",
+        "FW095YeIhmU",
+        "ZVrQRAf5dJg",
+        "ZjO0dep5VjU",
+        "bP86n9nFoJY",
+        "_hyFGrcVv5U",
+        "4v_jk0w7wR0",
+        "Oa0tqKHb4VA",
+        "Ytm8WiQLNZA",
+        "rRcSULCJcAI"
+      ]
+    },
+    {
+      "slug": "yungyx",
+      "name": "Yungyx",
+      "kind": "Character",
+      "description": "A former guard of PrinceZam who became the second king of the Kingdom of the Caves. He first helped Arachn1d control Wemmbu, then turned on him during the Purge.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "portrayal": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+        "biography": "https://unstable-universe-mc.fandom.com/wiki/Yungyx"
+      },
+      "ign": "yungyx",
+      "aliases": [
+        "Yungy",
+        "Yungwillx",
+        "King of the Caves"
+      ],
+      "pronouns": "He/him",
+      "status": "Alive",
+      "role": "Supporting character · King of the Caves",
+      "debut": "It's Impossible to Catch this Player",
+      "affiliations": [
+        {
+          "targetId": "cave-kingdom",
+          "state": "current",
+          "detail": "Second king",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx"
+        },
+        {
+          "targetId": "princezam",
+          "state": "former",
+          "detail": "Former guard",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx"
+        }
+      ],
+      "relationships": [
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+          "targetId": "arachn1d",
+          "type": "ally",
+          "state": "former",
+          "detail": "Former leader and ally"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+          "targetId": "arachn1d",
+          "type": "enemy",
+          "state": "later",
+          "detail": "Turned against Arachn1d and killed him"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+          "targetId": "wemmbu",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Former enemy"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+          "targetId": "wemmbu",
+          "type": "ally",
+          "state": "later",
+          "detail": "Allied with Wemmbu during the Purge"
+        },
+        {
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx",
+          "targetId": "nether-kingdom",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Defended the caves from Nether forces"
+        }
+      ],
+      "relatedIds": [
+        "cave-kingdom",
+        "arachn1d",
+        "nether-kingdom",
+        "great-sea",
+        "princezam"
+      ],
+      "history": [
+        {
+          "title": "In PrinceZam’s service",
+          "summary": "Under his earlier name, Yungyx guarded PrinceZam and his chunk-ban prisons. Wemmbu’s group took him hostage, but the Zam Empire got him back while his captors were distracted.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx#History",
+          "episodeId": "o8ocybrrdfw",
+          "relatedIds": [
+            "princezam"
+          ]
+        },
+        {
+          "title": "Eggchan’s capture and the Purge",
+          "summary": "Yungyx and Arachn1d arranged to hold Eggchan, then used him to pressure Wemmbu to join the kingdom. When Arachn1d dropped his own citizens into the Purge, Yungyx sided with Wemmbu.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx#History",
+          "episodeId": "4v_jk0w7wR0",
+          "relatedIds": [
+            "cave-kingdom",
+            "eggchan"
+          ]
+        },
+        {
+          "title": "The second King of the Caves",
+          "summary": "Yungyx killed Arachn1d and became king. During the Nether invasion he confronted approaching soldiers, then allowed the Spawn Kingdom to use the cave highway toward the Great Sea without committing fully to the war.",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Yungyx#History",
+          "episodeId": "-YEo4K3UcRk",
+          "relatedIds": [
+            "arachn1d",
+            "cave-kingdom",
+            "great-sea"
+          ]
+        }
+      ],
+      "debutEpisodeId": "o8ocybrrdfw",
+      "latestAppearanceId": "-YEo4K3UcRk",
+      "appearanceIds": [
+        "3N712OoF_FY",
+        "Oa0tqKHb4VA",
+        "CaTr9k9nb5E",
+        "2WusTNLmBpE",
+        "ZjO0dep5VjU",
+        "_6ucSC1-7ZI",
+        "bP86n9nFoJY",
+        "4v_jk0w7wR0",
+        "Ytm8WiQLNZA",
+        "o8ocybrrdfw",
+        "-YEo4K3UcRk"
+      ]
     }
   ],
   "events": [],
@@ -961,14 +2400,19 @@ export const data = {
             "wemmbu",
             "jaden-man",
             "eggchan",
-            "wifies"
+            "wifies",
+            "arachn1d"
           ],
           "summary": "Wemmbu and Eggchan enter the Underworld and meet TheOathBinder as the search for the Forge continues.",
           "featuredCreators": [
             "Mapicc",
             "AZALI"
           ],
-          "articleVerifiedAt": "2026-12-11"
+          "articleVerifiedAt": "2026-12-11",
+          "relatedIds": [
+            "underworld",
+            "forge"
+          ]
         },
         {
           "episodeKey": "5hG_nAYEC2g",
@@ -982,7 +2426,12 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "eggchan"
+            "eggchan",
+            "nitenly",
+            "minutetech"
+          ],
+          "relatedIds": [
+            "far-lands"
           ]
         },
         {
@@ -997,7 +2446,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "eggchan"
+            "eggchan",
+            "arachn1d",
+            "yungyx"
           ]
         },
         {
@@ -1012,7 +2463,12 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "eggchan"
+            "eggchan",
+            "arachn1d",
+            "yungyx"
+          ],
+          "relatedIds": [
+            "cave-kingdom"
           ]
         },
         {
@@ -1028,7 +2484,8 @@ export const data = {
           "characters": [
             "jaden-man",
             "eggchan",
-            "lettucek"
+            "lettucek",
+            "arachn1d"
           ]
         },
         {
@@ -1043,7 +2500,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "eggchan"
+            "eggchan",
+            "theobaldthebird",
+            "yungyx"
           ]
         },
         {
@@ -1058,7 +2517,12 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "eggchan"
+            "eggchan",
+            "arachn1d",
+            "yungyx"
+          ],
+          "relatedIds": [
+            "cave-kingdom"
           ]
         },
         {
@@ -1115,7 +2579,12 @@ export const data = {
             "jaden-man",
             "eggchan",
             "lettucek",
-            "princezam"
+            "princezam",
+            "minutetech",
+            "theobaldthebird"
+          ],
+          "relatedIds": [
+            "law"
           ]
         },
         {
@@ -1129,7 +2598,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "eggchan"
+            "eggchan",
+            "minutetech"
           ]
         },
         {
@@ -1143,7 +2613,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "eggchan"
+            "eggchan",
+            "nitenly"
           ]
         },
         {
@@ -1174,6 +2645,11 @@ export const data = {
             "jaden-man",
             "eggchan",
             "lettucek"
+          ],
+          "relatedIds": [
+            "great-sea",
+            "pirates",
+            "law"
           ]
         },
         {
@@ -1189,6 +2665,10 @@ export const data = {
           "characters": [
             "jaden-man",
             "lettucek"
+          ],
+          "relatedIds": [
+            "great-sea",
+            "pirates"
           ]
         },
         {
@@ -1204,7 +2684,8 @@ export const data = {
           "characters": [
             "jaden-man",
             "eggchan",
-            "princezam"
+            "princezam",
+            "minutetech"
           ]
         },
         {
@@ -1357,7 +2838,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "eggchan"
+            "eggchan",
+            "nitenly"
           ]
         },
         {
@@ -1371,7 +2853,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "eggchan"
+            "eggchan",
+            "nitenly"
           ]
         },
         {
@@ -1476,6 +2959,9 @@ export const data = {
           "characters": [
             "jaden-man",
             "eggchan"
+          ],
+          "relatedIds": [
+            "pirate-arc"
           ]
         },
         {
@@ -1491,7 +2977,11 @@ export const data = {
           "characters": [
             "jaden-man",
             "eggchan",
-            "lettucek"
+            "lettucek",
+            "theobaldthebird"
+          ],
+          "relatedIds": [
+            "pirate-arc"
           ]
         },
         {
@@ -1507,6 +2997,9 @@ export const data = {
           "characters": [
             "jaden-man",
             "eggchan"
+          ],
+          "relatedIds": [
+            "pirate-arc"
           ]
         },
         {
@@ -1520,7 +3013,11 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "eggchan"
+            "eggchan",
+            "theobaldthebird"
+          ],
+          "relatedIds": [
+            "pirate-arc"
           ]
         },
         {
@@ -1616,7 +3113,8 @@ export const data = {
             "eggchan",
             "wifies",
             "clownpierce",
-            "princezam"
+            "princezam",
+            "yungyx"
           ]
         },
         {
@@ -1666,7 +3164,8 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "wifies",
-            "princezam"
+            "princezam",
+            "yungyx"
           ]
         },
         {
@@ -1705,7 +3204,9 @@ export const data = {
           "characters": [
             "parrot",
             "lettucek",
-            "clownpierce"
+            "clownpierce",
+            "theobaldthebird",
+            "yungyx"
           ],
           "summary": "Parrot and his allies infiltrate a Nether gathering and learn that ClownPierce’s kingdom intends to search the Great Sea for Ten.",
           "featuredCreators": [
@@ -1747,7 +3248,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [
+            "minutetech"
+          ]
         },
         {
           "episodeKey": "BWmWZTDxFrk",
@@ -1802,7 +3305,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "lettucek"
+            "lettucek",
+            "theobaldthebird"
           ]
         },
         {
@@ -1816,7 +3320,9 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "lettucek"
+            "lettucek",
+            "arachn1d",
+            "yungyx"
           ]
         },
         {
@@ -1886,7 +3392,10 @@ export const data = {
             "eggchan",
             "wifies",
             "lettucek",
-            "princezam"
+            "princezam",
+            "minutetech",
+            "theobaldthebird",
+            "yungyx"
           ]
         },
         {
@@ -1915,7 +3424,9 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "lettucek"
+            "lettucek",
+            "theobaldthebird",
+            "arachn1d"
           ]
         },
         {
@@ -1930,7 +3441,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "lettucek"
+            "lettucek",
+            "arachn1d",
+            "yungyx"
           ]
         },
         {
@@ -1945,7 +3458,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "jaden-man",
-            "lettucek"
+            "lettucek",
+            "arachn1d",
+            "yungyx"
           ]
         },
         {
@@ -1958,7 +3473,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [
+            "theobaldthebird"
+          ]
         },
         {
           "episodeKey": "K8W0J7SzuZ8",
@@ -2122,7 +3639,8 @@ export const data = {
             "eggchan",
             "wifies",
             "ashswagg",
-            "clownpierce"
+            "clownpierce",
+            "theobaldthebird"
           ]
         },
         {
@@ -2137,7 +3655,8 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "wifies",
-            "ashswagg"
+            "ashswagg",
+            "theobaldthebird"
           ]
         },
         {
@@ -2292,6 +3811,25 @@ export const data = {
       "avatar": "https://yt3.ggpht.com/Xls_oFpSqL_YCMu6tgcewrKN008u2FFLJ1eBdH5hv9W9jlRzpTquMlXa-wJWbP7In7vBNIpC8k0=s800-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "episodeKey": "FZcTjE_PdBU",
+          "id": "FZcTjE_PdBU",
+          "uploader": "spoke",
+          "title": "10,000 Minecraft Player War: END vs NETHER",
+          "date": "2026-12-11",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER",
+          "listingSource": "https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER",
+          "verifiedAt": "2026-12-12",
+          "articleVerifiedAt": "2026-12-12",
+          "thumbnailRights": "unverified",
+          "characters": [],
+          "relatedIds": [
+            "far-lands"
+          ],
+          "wikiEpisodeNumber": 166,
+          "previousStorySourceId": "qvR50Jh7OmU",
+          "premise": "Spoke’s description frames the episode around the End losing its technological advantage when the Nether reveals a new weapon. The wiki entry has not yet documented the battle’s full plot."
+        },
+        {
           "episodeKey": "qvR50Jh7OmU",
           "id": "qvR50Jh7OmU",
           "uploader": "spoke",
@@ -2303,7 +3841,8 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "spoke",
-            "clownpierce"
+            "clownpierce",
+            "theobaldthebird"
           ],
           "summary": "After the Nether Kingdom gets into the End, Spoke locks down the dimension and retreats to a bunker.",
           "featuredCreators": [
@@ -2324,7 +3863,11 @@ export const data = {
           "characters": [
             "jaden-man",
             "eggchan",
-            "clownpierce"
+            "clownpierce",
+            "nitenly"
+          ],
+          "relatedIds": [
+            "jaden-mace"
           ]
         },
         {
@@ -2339,7 +3882,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "eggchan",
-            "ashswagg"
+            "ashswagg",
+            "nitenly",
+            "minutetech"
           ]
         },
         {
@@ -2376,7 +3921,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [
+            "minutetech"
+          ]
         },
         {
           "episodeKey": "8_Au10osdEo",
@@ -2476,7 +4023,8 @@ export const data = {
             "jaden-man",
             "eggchan",
             "lettucek",
-            "princezam"
+            "princezam",
+            "minutetech"
           ]
         },
         {
@@ -2672,7 +4220,9 @@ export const data = {
           "characters": [
             "eggchan",
             "wifies",
-            "ashswagg"
+            "ashswagg",
+            "minutetech",
+            "theobaldthebird"
           ]
         },
         {
@@ -2689,7 +4239,8 @@ export const data = {
             "eggchan",
             "wifies",
             "ashswagg",
-            "clownpierce"
+            "clownpierce",
+            "minutetech"
           ]
         },
         {
@@ -2703,7 +4254,8 @@ export const data = {
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
           "characters": [
-            "ashswagg"
+            "ashswagg",
+            "minutetech"
           ]
         },
         {
@@ -2773,7 +4325,8 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "flamefrags",
-            "lettucek"
+            "lettucek",
+            "minutetech"
           ],
           "summary": "FlameFrags and NotSkrilley find a book that leads back to the tomb of the Invisible Mafia.",
           "featuredCreators": [
@@ -2960,7 +4513,9 @@ export const data = {
           "listingSource": "https://unstable-universe-mc.fandom.com/wiki/Episode_Order",
           "verifiedAt": "2026-12-11",
           "thumbnailRights": "unverified",
-          "characters": []
+          "characters": [
+            "arachn1d"
+          ]
         },
         {
           "episodeKey": "YPWMMa4XxLs",
@@ -2976,7 +4531,8 @@ export const data = {
             "jaden-man",
             "eggchan",
             "lettucek",
-            "princezam"
+            "princezam",
+            "minutetech"
           ]
         },
         {

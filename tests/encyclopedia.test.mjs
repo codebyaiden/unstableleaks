@@ -43,7 +43,10 @@ test('character references resolve in both directions, including partial profile
       assert(w.appearanceIds.includes(id),id);
     }
     if(w.appearanceIds)assert.equal(new Set(w.appearanceIds).size,w.appearanceIds.length);
-    for(const id of w.appearanceIds??[])assert(byId.get(id).characters.includes(w.slug));
+    for(const id of w.appearanceIds??[]){
+      assert(byId.has(id),w.slug+': '+id);
+      if(w.kind==='Character')assert(byId.get(id).characters.includes(w.slug));
+    }
   }
   for(const ep of episodes){
     assert.equal(new Set(ep.characters).size,ep.characters.length);
@@ -57,4 +60,36 @@ test('character death remains distinct from echoes and other conditions',()=>{
   assert.equal(bySlug.get('jaden-man').latestSpecialAppearance.label,'As Echo');
   assert.equal(bySlug.get('princezam').status,'Unknown');
   assert.equal(bySlug.get('eggchan').status,'Alive');
+});
+
+test('batch links share real entity and episode identifiers',()=>{
+  for(const w of data.wiki){
+    for(const id of w.relatedIds||[])assert(bySlug.has(id),w.slug+': '+id);
+    for(const row of w.history||[]){
+      assert(sourceOk(row.source),w.slug);
+      if(row.episodeId)assert(byId.has(row.episodeId),w.slug+': '+row.episodeId);
+      for(const id of row.relatedIds||[])assert(bySlug.has(id),id);
+    }
+    for(const row of w.equipment||[])if(row.targetId)assert(bySlug.has(row.targetId),row.targetId);
+    for(const row of w.relationships||[])if(row.targetId)assert(bySlug.has(row.targetId),row.targetId);
+  }
+  for(const episode of episodes)for(const id of episode.relatedIds||[])assert(bySlug.has(id),id);
+});
+
+test('the newest Spoke episode is a documented stub, not invented plot or cast',()=>{
+  const ep=byId.get('FZcTjE_PdBU');
+  assert.equal(ep.wikiEpisodeNumber,166);
+  assert.equal(ep.date,'2026-12-11');
+  assert.equal(ep.uploader,'spoke');
+  assert.deepEqual(ep.characters,[]);
+  assert(!ep.summary);
+  assert(ep.premise&&ep.articleVerifiedAt);
+});
+
+test('named maces have distinct canonical records and retain owner distinction',()=>{
+  const names=['gambit','crucible','jaden-mace'];
+  assert.equal(names.filter(id=>bySlug.get(id).kind==='Item').length,names.length);
+  const equip=bySlug.get('jaden-man').equipment;
+  assert.equal(equip.filter(e=>e.targetId==='jaden-mace').length,1);
+  assert(equip.some(e=>e.targetId==='crucible'&&e.state==='Former possession'));
 });

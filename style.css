@@ -1597,8 +1597,8 @@ body:has(dialog[open]) {
 .relation-history[open] summary svg{transform:rotate(180deg)}
 .relation-history>div{padding:0 8px 12px 0;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
 .lore-history{padding:0 0 0 18px;list-style:none;margin:20px 0;border-left:1px solid var(--line)}
-.lore-history li{position:relative;padding:0 0 22px 14px}
-.lore-history li:before{content:'';position:absolute;left:-22px;top:8px;width:7px;height:7px;background:var(--wiki-tone);transform:rotate(45deg)}
+.lore-history > li{position:relative;padding:0 0 22px 14px}
+.lore-history > li:before{content:'';position:absolute;left:-22px;top:8px;width:7px;height:7px;background:var(--wiki-tone);transform:rotate(45deg)}
 .history-date{color:var(--wiki-tone);font-size:13px;font-weight:600;margin-bottom:5px}
 .lore-history p{margin:6px 0;white-space:pre-line}
 .equipment-card{display:flex;align-items:start;gap:14px;padding:14px 0}
@@ -1629,3 +1629,7 @@ body:has(dialog[open]) {
 .profile-top .button[aria-pressed=true]:hover{background:var(--surface);color:var(--text)}
 .profile-page .section{margin-top:26px}
 .profile-page .section-head{margin-bottom:8px}
+
+.history-links{margin:5px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:0 16px;list-style:none}
+.history-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--wiki-tone);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.lore-history > li{max-width:72ch;overflow-wrap:anywhere}

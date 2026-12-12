@@ -1,0 +1,75 @@
+# Unstable Universe encyclopedia coverage
+
+Status: **import in progress, not exhaustive**. Discovery and reading are counted separately. Dates in this report are UTC.
+
+## Discovery snapshot · 2026-12-12
+
+| Surface | Observed | How to resume |
+|---|---:|---|
+| [Special:AllPages (main namespace)](https://unstable-universe-mc.fandom.com/wiki/Special:AllPages) | 845 distinct linked titles over three pages (345 / 345 / 155); 220 tagged as redirects, leaving 625 non-redirect titles of mixed relevance | First page, [second page](https://unstable-universe-mc.fandom.com/wiki/Special:AllPages?from=I+Went+to+WAR+on+a+Hardcore+Minecraft+SMP), then [third page](https://unstable-universe-mc.fandom.com/wiki/Special:AllPages?from=The+Kingdoms+Arc). Classify individual links; resolve redirects before merging. No next page was shown on the third page. |
+| [Characters category](https://unstable-universe-mc.fandom.com/wiki/Category:Characters) | 221 category items, not 221 verified characters; includes index pages and subcategories | Roles, content creators, deceased, pets. Separate actors from characters and main cast from guests. |
+| [All Members](https://unstable-universe-mc.fandom.com/wiki/All_Members) | Lists main and supporting groups across the seasons; explicitly not an exhaustive minor-character index | Follow the minor-character and role-category links; verify everyone on their own pages. |
+| [Episode Order](https://unstable-universe-mc.fandom.com/wiki/Episode_Order) | Baseline of 165 indexed rows; one additional numbered episode verified on its own article in this batch | Compare current episode listings and every individual episode, including supporting creators. |
+
+The first pass did not persist a per-title catalogue or classify all 845 items. The 625 non-redirect titles are **not** the denominator for confirmed canon. Subpages, catalogues, credits, administrative entries, and any non-canonical coverage must still be separated. Redirect destinations are only recorded when checked. The site's own headline page count uses a different definition; it is not a canon count.
+
+## Published coverage after this batch
+
+| Dimension | Total in site data | New this batch |
+|---|---:|---:|
+| Character profiles | 16 | 5 new (Nitenly, MinuteTech, TheobaldTheBird, Arachn1d, Yungyx); 2 expanded with seven timeline chapters each (Jaden_MAN and Eggchan) |
+| Factions | 6 | 3 (Kingdom of the Caves, LAW, Pirates) |
+| Locations | 4 | 3 (Far Lands, Great Sea, Underworld) |
+| Storylines | 2 | 1 (Pirate Arc) |
+| Named item profiles | 3 | 3 (Gambit, Crucible, Jaden_MAN’s Mace) |
+| Episodes indexed | 166 | 1 (Spoke, wiki episode 166) |
+| Individually reviewed episode articles, cumulative | 5 | 1, a stub whose premise and release are usable; plot and cast unverified |
+| Episodes with existing plot summaries, cumulative | 4 | 0; new premise not counted as a plot summary |
+| Individually reviewed episode article backlog | At least 161 of the indexed 166 | Supporting POVs outside the archive remain to be inventoried |
+| New documented character–episode links | 54 | Five character articles; invisible and Echo appearances labeled separately |
+| New approved third-party artwork | 0 | 0; use existing item art and fallbacks |
+
+Twenty-four live wiki pages were reported in the initial import, which included index and supporting pages. That historical number is not a count of fully imported articles. The current batch directly reviewed the sources listed below and did not reclassify the earlier work as exhaustive. Some faction and location appearance tables are only partially cross-linked; only IDs already in the archive and sufficiently matched were used.
+
+## Article-level checkpoint
+
+| Article | Disposition | Next step |
+|---|---|---|
+| [Jaden_MAN/History](https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN/History) | Partially imported into the existing Jaden profile | Reconcile specific episode breaks and the conflicting account of Rejoicin’s death. |
+| [Eggchan/History](https://unstable-universe-mc.fandom.com/wiki/Eggchan/History) | Partially imported into the existing Eggchan profile | Audit omitted middle-season events, links and affiliations; review Quotes without copying protected dialogue. |
+| [Jaden_MAN](https://unstable-universe-mc.fandom.com/wiki/Jaden_MAN) | Rechecked original profile and personality | Keep the two latest-appearance labels distinct. |
+| [MinuteTech](https://unstable-universe-mc.fandom.com/wiki/MinuteTech) | Partial profile, 14 linked episodes, affiliations and relationship history | Read the separate History subpage and verify capture and full appearance list. |
+| [TheobaldTheBird](https://unstable-universe-mc.fandom.com/wiki/TheobaldTheBird) | Partial profile, 13 linked episodes, early arc and Parrot relationship | Read the dedicated History subpage and audit the rest of the long appearances table. |
+| [Arachn1d](https://unstable-universe-mc.fandom.com/wiki/Arachn1d) | Partial profile, 10 linked episodes, documented death and Echo | Recheck intermediate milestones, appearances vs mentions, equipment. |
+| [Yungyx](https://unstable-universe-mc.fandom.com/wiki/Yungyx) | Partial profile, 11 linked episodes and succession | Cross-check the remaining appearances and exact membership dates. |
+| [Nitenly](https://unstable-universe-mc.fandom.com/wiki/Nitenly) | Partial profile, directed relationships, two chronology chapters and six episode links | Verify invisible and Echo context, items and exact timing of affiliation changes. |
+| [Far Lands](https://unstable-universe-mc.fandom.com/wiki/Far_Lands) | Partial location profile | Review Locations subpage and chronology; link Null Hunters only after resolving the group identity, not automatically to NULL. |
+| [Underworld](https://unstable-universe-mc.fandom.com/wiki/Underworld) | Partial location profile; The Underworld resolves here | Verify Soul Keepers, locations and full appearance list. |
+| [The Great Sea](https://unstable-universe-mc.fandom.com/wiki/The_Great_Sea) | Partial location profile | Source is marked unfinished/outdated. Verify territories and check Pirate City and Ranger Point separately. |
+| [Kingdom of the Caves](https://unstable-universe-mc.fandom.com/wiki/Kingdom_of_the_Caves) | Partial faction profile, leadership context and initial episode links | Read History and Members; clarify roster duplicates and affiliation dates. |
+| [LAW](https://unstable-universe-mc.fandom.com/wiki/LAW) | Partial faction profile and leadership context | Check Members, separately indexed history, former bases, commanders and election; do not flatten successors. |
+| [Pirates](https://unstable-universe-mc.fandom.com/wiki/Pirates) | Partial profile spanning old faction and Ranger Point revival | Separate Jaden’s coalition from other groups in the Great Sea and resolve DaFraDo’s affiliation. |
+| [Pirate Arc](https://unstable-universe-mc.fandom.com/wiki/Pirate_Arc) | Four arc chapters and four local episode links | Confirm Rejoicin’s death across source accounts; add connected contemporary arcs as they are verified. |
+| [Maces](https://unstable-universe-mc.fandom.com/wiki/Maces) | Partial: three distinct canonical item records; remaining inventory still open | Review remaining named items and individually cited transfers. Mace table and narrative need reconciliation for Vengeance. |
+| [10,000 Minecraft Player War: END vs NETHER](https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER) | Indexed using release date and linked official video; only premise, not a synopsis or cast | Revisit the unfinished Plot section. Far Lands link comes from the location entry, not from the empty cast section. |
+| Soul Keepers | Inaccessible in the authorized browser (HTTP 429) | Retry only on a later, permitted visit. No standalone canon entry yet. |
+| Skin Gallery | Previously verified empty on the live site despite stale indexed copy | Recheck when there is a new accessibility/availability signal. |
+| AllPages, All Members, Characters category, wiki home | Discovery sources, not canon articles to import | Traverse subcategories and cross-check alternate names. |
+
+Known unresolved conflicts: Jaden’s History and Pirate Arc describe different causes of Rejoicin’s death; no cause selected. The Pirates infobox includes DaFraDo while its own reference distinguishes him as belonging to another pirate group; no membership asserted. Nitenly’s exact entry into the Wraiths is uncertain. The new Spoke episode article is a stub. All current inventory counts must be read as minimum documented coverage, not as a claim of completion.
+
+## Artwork permissions
+
+No assets were copied from the wiki. Fandom’s [text and media guidance](https://support.fandom.com/hc/en-us/articles/360035075654-I-want-to-reuse-text-or-images-from-a-Fandom-wiki) says text licensing does not automatically extend to images. The [official media-kit license](https://www.unstablesmp.net/media-kit/license/) excludes the creators’ skins, faces, and video/channel artwork. Treat each image as a separate clearance. Existing original artwork and the existing YouTube thumbnail behavior were not expanded into a local artwork import.
+
+| Assets | Status |
+|---|---|
+| Wemmbu, ParrotX2, SpokeIsHere and FlameFrags | Fandom artwork credits @pizzafryer on the character pages; no reuse permission verified. |
+| Jaden_MAN and Eggchan | Fandom images observed; independent author or reuse grant not verified. |
+| Wifies, LettuceK, Ashswagg, ClownPierce, PrinceZam, Nitenly, MinuteTech, TheobaldTheBird, Arachn1d, Yungyx | No independently cleared portrait; retain fallback. |
+| New location, faction, arc and item entries | No matching cleared third-party images in this batch. Existing original Gambit glyph is reused; no claim it is official art. |
+| Episode 166 thumbnail | Official video ID verified; no additional reuse rights recorded. Existing external preview and fallback are unchanged. |
+
+## Continuation order
+
+Use the live category index to classify and queue remaining articles; persist links and classified dispositions in the next batch rather than revisiting reviewed pages blindly. Priorities: missing repeat appearances tied to the first group (FerreMC, Lomedy, and the backlogs on the five new profiles), District 13/LAW/NULL membership and history, Far Lands locations, the next weapon table entries, and episode-by-episode review across all indexed POVs. Then proceed through all remaining relevant titles, not only this shortlist. Keep Wikipedia-style revision links and field-level context, separate upload date from narrative order, and resume from the last confirmed cursor if rate-limited. Ordinary non-browser access to AllPages returned HTTP 403; the cloud browser exposed the normal public three-page index. Do not bypass either access restriction.
