@@ -13,20 +13,20 @@ Status: **import in progress, not exhaustive**. Discovery and reading are counte
 
 The first pass did not persist a per-title catalogue or classify all 845 items. The 625 non-redirect titles are **not** the denominator for confirmed canon. Subpages, catalogues, credits, administrative entries, and any non-canonical coverage must still be separated. Redirect destinations are only recorded when checked. The site's own headline page count uses a different definition; it is not a canon count.
 
-## Published coverage after this batch
+## Published coverage after batches 1–2
 
 | Dimension | Total in site data | New this batch |
 |---|---:|---:|
-| Character profiles | 16 | 5 new (Nitenly, MinuteTech, TheobaldTheBird, Arachn1d, Yungyx); 2 expanded with seven timeline chapters each (Jaden_MAN and Eggchan) |
+| Character profiles | 17 | 6 new (Nitenly, MinuteTech, TheobaldTheBird, Arachn1d, Yungyx, Ten); 2 expanded with seven timeline chapters each (Jaden_MAN and Eggchan) |
 | Factions | 6 | 3 (Kingdom of the Caves, LAW, Pirates) |
 | Locations | 4 | 3 (Far Lands, Great Sea, Underworld) |
-| Storylines | 2 | 1 (Pirate Arc) |
+| Storylines | 5 | 4 (Pirate, Invisible Mafia, Parrot’s Dimensional War, Underworld) |
 | Named item profiles | 3 | 3 (Gambit, Crucible, Jaden_MAN’s Mace) |
 | Episodes indexed | 166 | 1 (Spoke, wiki episode 166) |
 | Individually reviewed episode articles, cumulative | 5 | 1, a stub whose premise and release are usable; plot and cast unverified |
-| Episodes with existing plot summaries, cumulative | 4 | 0; new premise not counted as a plot summary |
+| Episodes with plot summaries, cumulative | 6 | 2 derived from cited arc articles; not counted as individual episode-article reviews |
 | Individually reviewed episode article backlog | At least 161 of the indexed 166 | Supporting POVs outside the archive remain to be inventoried |
-| New documented character–episode links | 54 | Five character articles; invisible and Echo appearances labeled separately |
+| New documented character–episode links | 55 | Six character articles; invisible and Echo appearances labeled separately |
 | New approved third-party artwork | 0 | 0; use existing item art and fallbacks |
 
 Twenty-four live wiki pages were reported in the initial import, which included index and supporting pages. That historical number is not a count of fully imported articles. The current batch directly reviewed the sources listed below and did not reclassify the earlier work as exhaustive. Some faction and location appearance tables are only partially cross-linked; only IDs already in the archive and sufficiently matched were used.
@@ -54,6 +54,12 @@ Twenty-four live wiki pages were reported in the initial import, which included 
 | [10,000 Minecraft Player War: END vs NETHER](https://unstable-universe-mc.fandom.com/wiki/10,000_Minecraft_Player_War:_END_vs_NETHER) | Indexed using release date and linked official video; only premise, not a synopsis or cast | Revisit the unfinished Plot section. Far Lands link comes from the location entry, not from the empty cast section. |
 | Soul Keepers | Inaccessible in the authorized browser (HTTP 429) | Retry only on a later, permitted visit. No standalone canon entry yet. |
 | Skin Gallery | Previously verified empty on the live site despite stale indexed copy | Recheck when there is a new accessibility/availability signal. |
+| [Arcs](https://unstable-universe-mc.fandom.com/wiki/Arcs) | Discovery index with 27 numbered positions, not a verified count of distinct arcs | Verify individual paths and separate concurrent perspectives. |
+| [Invisible Mafia Arc](https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc) | Partial storyline, 11 arc episodes and cross-POV chapters | Read the remaining plot and research each episode page individually. |
+| [Dimensional War Arc](https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc) | Partial storyline for Parrot, two episodes; source still marked unfinished | Connect Spoke’s separate arc after reading its own page and verify individual episode articles. |
+| [Underworld Arc](https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc) | Partial storyline and two episodes; source disagreement retained | Verify the detailed second-episode plot and chronology of Jaden’s fate and Minute’s capture. |
+| [Ten](https://unstable-universe-mc.fandom.com/wiki/Ten) | Partial character profile, one linked episode and ties to World Destroyer | Distinguish historical membership, disputed associates and direct evidence for abilities. |
+| [The Kingdoms Arc](https://unstable-universe-mc.fandom.com/wiki/The_Kingdoms_Arc) | Verified redirect, not a separate canon entry | Follow its link to Kingdoms Arc and verify perspective-specific targets. |
 | AllPages, All Members, Characters category, wiki home | Discovery sources, not canon articles to import | Traverse subcategories and cross-check alternate names. |
 
 Known unresolved conflicts: Jaden’s History and Pirate Arc describe different causes of Rejoicin’s death; no cause selected. The Pirates infobox includes DaFraDo while its own reference distinguishes him as belonging to another pirate group; no membership asserted. Nitenly’s exact entry into the Wraiths is uncertain. The new Spoke episode article is a stub. All current inventory counts must be read as minimum documented coverage, not as a claim of completion.
@@ -66,7 +72,7 @@ No assets were copied from the wiki. Fandom’s [text and media guidance](https:
 |---|---|
 | Wemmbu, ParrotX2, SpokeIsHere and FlameFrags | Fandom artwork credits @pizzafryer on the character pages; no reuse permission verified. |
 | Jaden_MAN and Eggchan | Fandom images observed; independent author or reuse grant not verified. |
-| Wifies, LettuceK, Ashswagg, ClownPierce, PrinceZam, Nitenly, MinuteTech, TheobaldTheBird, Arachn1d, Yungyx | No independently cleared portrait; retain fallback. |
+| Wifies, LettuceK, Ashswagg, ClownPierce, PrinceZam, Nitenly, MinuteTech, TheobaldTheBird, Arachn1d, Yungyx, Ten | No independently cleared portrait; retain fallback. |
 | New location, faction, arc and item entries | No matching cleared third-party images in this batch. Existing original Gambit glyph is reused; no claim it is official art. |
 | Episode 166 thumbnail | Official video ID verified; no additional reuse rights recorded. Existing external preview and fallback are unchanged. |
 

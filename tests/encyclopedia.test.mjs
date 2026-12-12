@@ -93,3 +93,16 @@ test('named maces have distinct canonical records and retain owner distinction',
   assert.equal(equip.filter(e=>e.targetId==='jaden-mace').length,1);
   assert(equip.some(e=>e.targetId==='crucible'&&e.state==='Former possession'));
 });
+
+test('cross-perspective arcs and arc-sourced synopsis provenance stay distinct',()=>{
+  const mafia=bySlug.get('invisible-mafia-arc');
+  assert.equal(mafia.appearanceIds.length,11);
+  assert.deepEqual(new Set(mafia.appearanceIds.map(id=>byId.get(id).uploader)),new Set(['wemmbu','parrot','spoke']));
+  assert.deepEqual(bySlug.get('dimensional-war-parrot').appearanceIds,['bHxLy6Qza3M','-YEo4K3UcRk']);
+  for(const v of episodes.filter(e=>e.summarySource)){
+    assert(v.summary);
+    assert(sourceOk(v.summarySource));
+  }
+  assert(byId.get('-YEo4K3UcRk').characters.includes('ten'));
+  assert.equal(bySlug.get('ten').ign,'Ten');
+});

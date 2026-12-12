@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.10';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.10';
+import { data } from './data.js?v=2.0.11';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords } from './model.js?v=2.0.11';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -418,7 +418,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         ' Wiki source</a></div></div>' +
         reveal() +
         (!guard() && v.summary
-          ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + '</p>')
+          ? section('What happened', '', '<p class="episode-summary">' + e(v.summary) + '</p>' + (v.summarySource ? profileSource(v.summarySource, 'Story source') : ''))
           : '') +
         (!guard() && v.premise && !v.summary ? section('Episode premise', '', '<p class="episode-summary">' + e(v.premise) + '</p>') : '') +
         (!guard() && related.length ? section('Related lore', '', '<div class="wiki-list">'+related.map(wikiRow).join('')+'</div>') : '') +

@@ -237,6 +237,10 @@ export const data = {
           "state": "Documented owner",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
         }
+      ],
+      "relatedIds": [
+        "invisible-mafia-arc",
+        "underworld-arc"
       ]
     },
     {
@@ -286,7 +290,9 @@ export const data = {
         "soYelcGVPac"
       ],
       "relatedIds": [
-        "theobaldthebird"
+        "theobaldthebird",
+        "dimensional-war-parrot",
+        "invisible-mafia-arc"
       ]
     },
     {
@@ -336,7 +342,9 @@ export const data = {
         }
       ],
       "relatedIds": [
-        "minutetech"
+        "minutetech",
+        "invisible-mafia-arc",
+        "underworld-arc"
       ]
     },
     {
@@ -656,7 +664,8 @@ export const data = {
         "underworld",
         "crucible",
         "pirates",
-        "law"
+        "law",
+        "underworld-arc"
       ],
       "history": [
         {
@@ -1069,13 +1078,20 @@ export const data = {
       "citations": {
         "identity": "https://unstable-universe-mc.fandom.com/wiki/The_Forge",
         "summary": "https://unstable-universe-mc.fandom.com/wiki/The_Forge"
-      }
+      },
+      "relatedIds": [
+        "underworld-arc"
+      ]
     },
     {
       "slug": "world-destroyer",
       "name": "World Destroyer",
       "kind": "Storyline",
-      "description": "Explore related discoveries and discussions about World Destroyer."
+      "description": "Explore related discoveries and discussions about World Destroyer.",
+      "relatedIds": [
+        "ten",
+        "dimensional-war-parrot"
+      ]
     },
     {
       "slug": "mafia",
@@ -1104,7 +1120,10 @@ export const data = {
       "citations": {
         "identity": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia",
         "status": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia"
-      }
+      },
+      "relatedIds": [
+        "invisible-mafia-arc"
+      ]
     },
     {
       "slug": "null",
@@ -1151,7 +1170,9 @@ export const data = {
         "summary": "https://unstable-universe-mc.fandom.com/wiki/Nether_Kingdom"
       },
       "relatedIds": [
-        "law"
+        "law",
+        "ten",
+        "dimensional-war-parrot"
       ]
     },
     {
@@ -1303,7 +1324,8 @@ export const data = {
         "wemmbu",
         "parrot",
         "spoke",
-        "eggchan"
+        "eggchan",
+        "underworld-arc"
       ]
     },
     {
@@ -1475,7 +1497,8 @@ export const data = {
         "wemmbu",
         "mafia",
         "pirates",
-        "theobaldthebird"
+        "theobaldthebird",
+        "invisible-mafia-arc"
       ],
       "history": [
         {
@@ -2374,6 +2397,287 @@ export const data = {
         "o8ocybrrdfw",
         "-YEo4K3UcRk"
       ]
+    },
+    {
+      "slug": "invisible-mafia-arc",
+      "kind": "Storyline",
+      "name": "Invisible Mafia Arc",
+      "role": "Season 1",
+      "description": "A cross-perspective arc in which Spoke, Parrot and Wemmbu encounter the same hidden faction from different sides. It precedes the Pirate, Director and Secret Base arcs in the wiki’s chronology.",
+      "relatedIds": [
+        "mafia",
+        "pirate-arc",
+        "spoke",
+        "parrot",
+        "wemmbu",
+        "wifies",
+        "minutetech"
+      ],
+      "linkedEpisodeLabel": "Episodes in this arc",
+      "appearanceIds": [
+        "93n-NH9mEL8",
+        "ZeTQAuvjFLQ",
+        "TcEPha03_WE",
+        "haxHwlvEN5g",
+        "r_zCM4ueMAY",
+        "Ss5ggp8Ij14",
+        "YPExvQkv_iI",
+        "AUcJWUH4d1E",
+        "ZBxGfg91HEY",
+        "CpNP39w2hEk",
+        "x9-V64fR9sU"
+      ],
+      "history": [
+        {
+          "title": "Spoke: the farm attacks",
+          "summary": "Repeated attacks on hidden farms force Spoke to reconsider whom he trusts. Ashswagg wants his exploits, and the attacks expose Ashswagg’s role after Spoke and Mapicc initially suspect Roshambo.",
+          "season": "Season 1",
+          "episodeId": null,
+          "relatedIds": [
+            "spoke",
+            "ashswagg"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+        },
+        {
+          "title": "Parrot: the End settlement and Capital City",
+          "summary": "Parrot, Wifies and Dean try to shelter players in the End, but the Mafia finds the settlement. They later struggle against Reddoons in Capital City’s mines before refusing Ashswagg’s offer to join.",
+          "season": "Season 1",
+          "episodeId": null,
+          "relatedIds": [
+            "parrot",
+            "wifies"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+        },
+        {
+          "title": "Wemmbu: a mace and an escape",
+          "summary": "In the Skyblock Civilization, Wemmbu and Wato investigate resources that should not be obtainable there. Jaron gives Wemmbu a mace while Mafia raids threaten the settlement; after Straight reveals his role, Wemmbu chooses to leave.",
+          "season": "Season 1",
+          "episodeId": "haxHwlvEN5g",
+          "relatedIds": [
+            "wemmbu",
+            "gambit"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+        },
+        {
+          "title": "Spoke: following a lead to headquarters",
+          "summary": "With Mapicc captured and Minute left behind, Spoke and Planet look for Jamato’s trail. A set of hidden coordinates brings them to a compass that directs them toward the Mafia’s headquarters.",
+          "season": "Season 1",
+          "episodeId": null,
+          "relatedIds": [
+            "minutetech",
+            "mafia"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+        }
+      ],
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc",
+        "history": "https://unstable-universe-mc.fandom.com/wiki/Invisible_Mafia_Arc#Plot"
+      }
+    },
+    {
+      "slug": "dimensional-war-parrot",
+      "kind": "Storyline",
+      "name": "Dimensional War Arc",
+      "role": "Season 2+",
+      "description": "Parrot’s perspective on the Nether Kingdom’s invasion of the Overworld, distinct from Spoke’s concurrent account of the interdimensional conflict.",
+      "relatedIds": [
+        "parrot",
+        "nether-kingdom",
+        "clownpierce",
+        "great-sea",
+        "theobaldthebird",
+        "yungyx",
+        "ten"
+      ],
+      "linkedEpisodeLabel": "Episodes in this arc",
+      "appearanceIds": [
+        "bHxLy6Qza3M",
+        "-YEo4K3UcRk"
+      ],
+      "history": [
+        {
+          "title": "The invasion arrives early",
+          "summary": "Parrot tries to secure enough villagers for the Overworld’s defense, but ClownPierce attacks before expected. Highwater and Capitol City fall; reinforcements led by Reina reach Newtopia in time to turn the fight and make a coalition possible.",
+          "season": "Season 2+",
+          "episodeId": "bHxLy6Qza3M",
+          "relatedIds": [
+            "parrot",
+            "nether-kingdom"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot"
+        },
+        {
+          "title": "The race to reach Ten",
+          "summary": "Parrot and Saparata learn from ClownPierce’s speech that the Nether wants Ten. They return to the Overworld and the coalition sends Parrot toward the Great Sea without leaving Newtopia entirely unguarded.",
+          "season": "Season 2+",
+          "episodeId": "-YEo4K3UcRk",
+          "relatedIds": [
+            "ten",
+            "great-sea",
+            "world-destroyer"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot"
+        }
+      ],
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc",
+        "history": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot"
+      }
+    },
+    {
+      "slug": "underworld-arc",
+      "kind": "Storyline",
+      "name": "Underworld Arc",
+      "role": "Season 2+",
+      "description": "Wemmbu and Eggchan search for the Forge to stop Spoke and NULL. After losing their orbital cannons, their route takes them through the Far Lands and below Nether bedrock.",
+      "relatedIds": [
+        "wemmbu",
+        "eggchan",
+        "jaden-man",
+        "minutetech",
+        "forge",
+        "underworld",
+        "far-lands",
+        "null"
+      ],
+      "linkedEpisodeLabel": "Episodes in this arc",
+      "appearanceIds": [
+        "5hG_nAYEC2g",
+        "rRcSULCJcAI"
+      ],
+      "history": [
+        {
+          "title": "When the old defenses fail",
+          "summary": "Wemmbu refuses Spoke’s offer to join NULL. His group escapes the End, only for NULL to destroy the cannons in the Far Lands. Serpentbound directs the survivors toward the Forge and gives them a compass.",
+          "season": "Season 2+",
+          "episodeId": "5hG_nAYEC2g",
+          "relatedIds": [
+            "null",
+            "forge",
+            "far-lands"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot"
+        },
+        {
+          "title": "A divided search party",
+          "summary": "Arguments over the compass and attacks by NULL break up the group. The arc account calls what happens to Jaden a ban, while Jaden’s own entry records a death and separates his later Echo appearance. Spoke’s claim about Minute’s death also differs from Minute’s profile, which records capture.",
+          "season": "Season 2+",
+          "episodeId": null,
+          "relatedIds": [
+            "jaden-man",
+            "minutetech"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot"
+        },
+        {
+          "title": "Below the Nether",
+          "summary": "Wemmbu and Eggchan enter the Underworld and encounter TheOathBinder as they continue looking for the Forge.",
+          "season": "Season 2+",
+          "episodeId": "rRcSULCJcAI",
+          "relatedIds": [
+            "underworld",
+            "forge"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/I_Explored_Beyond_the_Minecraft_Nether"
+        }
+      ],
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc",
+        "history": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot"
+      }
+    },
+    {
+      "slug": "ten",
+      "kind": "Character",
+      "name": "Ten",
+      "ign": "Ten",
+      "aliases": [
+        "10"
+      ],
+      "pronouns": "He/him",
+      "role": "Supporting character",
+      "status": "Alive",
+      "description": "A redstone specialist pursued by both sides of the Dimensional War because he can build the World Destroyer.",
+      "source": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+      "verifiedAt": "2026-12-12",
+      "citations": {
+        "summary": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+        "identity": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+        "status": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+        "debut": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+        "latestAppearance": "https://unstable-universe-mc.fandom.com/wiki/Ten",
+        "relationships": "https://unstable-universe-mc.fandom.com/wiki/Ten"
+      },
+      "debut": "50,000 Player Minecraft War: Nether VS Overworld",
+      "debutEpisodeId": "-YEo4K3UcRk",
+      "latestAppearanceId": "-YEo4K3UcRk",
+      "appearanceIds": [
+        "-YEo4K3UcRk"
+      ],
+      "relatedIds": [
+        "world-destroyer",
+        "dimensional-war-parrot",
+        "nether-kingdom",
+        "parrot",
+        "clownpierce",
+        "flamefrags"
+      ],
+      "relationships": [
+        {
+          "targetId": "clownpierce",
+          "type": "ally",
+          "state": "later",
+          "detail": "Reluctantly sided with ClownPierce",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        },
+        {
+          "targetId": "parrot",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Parrot tried to recruit him before the confrontation",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        },
+        {
+          "targetId": "flamefrags",
+          "type": "enemy",
+          "state": "unspecified",
+          "detail": "Flame opposed his decision to side with the Nether",
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        }
+      ],
+      "history": [
+        {
+          "title": "A life beyond the Mist",
+          "summary": "Ten left PatchThePrince’s civilization and settled beyond the Mist in hopes of living on his own terms. ClownPierce publicly identified him as the person the Nether needed.",
+          "season": "Season 2+",
+          "episodeId": "-YEo4K3UcRk",
+          "relatedIds": [
+            "world-destroyer"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        },
+        {
+          "title": "Choosing a side",
+          "summary": "Parrot and Flame ask Ten to help save the Overworld; ClownPierce asks him to help destroy it. Ten reluctantly leaves with Clown and escapes through a Nether portal when the confrontation turns violent.",
+          "season": "Season 2+",
+          "episodeId": "-YEo4K3UcRk",
+          "relatedIds": [
+            "clownpierce",
+            "dimensional-war-parrot"
+          ],
+          "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        }
+      ]
     }
   ],
   "events": [],
@@ -2411,7 +2715,8 @@ export const data = {
           "articleVerifiedAt": "2026-12-11",
           "relatedIds": [
             "underworld",
-            "forge"
+            "forge",
+            "underworld-arc"
           ]
         },
         {
@@ -2431,8 +2736,11 @@ export const data = {
             "minutetech"
           ],
           "relatedIds": [
-            "far-lands"
-          ]
+            "far-lands",
+            "underworld-arc"
+          ],
+          "summary": "When Spoke takes control of the End, Wemmbu rejects NULL’s offer. NULL destroys his orbital cannons in the Far Lands, and the First Generation Players point him toward the Forge. The survivors follow the compass and eventually find a portal into the Underworld.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/Underworld_Arc#Plot"
         },
         {
           "episodeKey": "Ytm8WiQLNZA",
@@ -3034,6 +3342,9 @@ export const data = {
             "eggchan",
             "wifies",
             "clownpierce"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3052,6 +3363,9 @@ export const data = {
             "ashswagg",
             "clownpierce",
             "princezam"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3066,6 +3380,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "lettucek"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3206,7 +3523,8 @@ export const data = {
             "lettucek",
             "clownpierce",
             "theobaldthebird",
-            "yungyx"
+            "yungyx",
+            "ten"
           ],
           "summary": "Parrot and his allies infiltrate a Nether gathering and learn that ClownPierce’s kingdom intends to search the Great Sea for Ten.",
           "featuredCreators": [
@@ -3221,7 +3539,12 @@ export const data = {
             "TheobaldTheBird",
             "Fymada"
           ],
-          "articleVerifiedAt": "2026-12-11"
+          "articleVerifiedAt": "2026-12-11",
+          "relatedIds": [
+            "dimensional-war-parrot",
+            "ten",
+            "world-destroyer"
+          ]
         },
         {
           "episodeKey": "bHxLy6Qza3M",
@@ -3236,7 +3559,12 @@ export const data = {
           "characters": [
             "lettucek",
             "clownpierce"
-          ]
+          ],
+          "relatedIds": [
+            "dimensional-war-parrot"
+          ],
+          "summary": "Parrot tries to prepare the Overworld for ClownPierce’s invasion. The Nether arrives early, and the defenders regroup at Newtopia after losing major cities. Reina’s reinforcements help drive back the assault and open the way for an alliance.",
+          "summarySource": "https://unstable-universe-mc.fandom.com/wiki/Dimensional_War_Arc#Plot"
         },
         {
           "episodeKey": "9-j9GWjyWpY",
@@ -3641,6 +3969,9 @@ export const data = {
             "ashswagg",
             "clownpierce",
             "theobaldthebird"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3657,6 +3988,9 @@ export const data = {
             "wifies",
             "ashswagg",
             "theobaldthebird"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3671,6 +4005,9 @@ export const data = {
           "thumbnailRights": "unverified",
           "characters": [
             "wifies"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3687,6 +4024,9 @@ export const data = {
             "wifies",
             "lettucek",
             "ashswagg"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -3702,6 +4042,9 @@ export const data = {
           "characters": [
             "wifies",
             "lettucek"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -4223,6 +4566,9 @@ export const data = {
             "ashswagg",
             "minutetech",
             "theobaldthebird"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -4241,6 +4587,9 @@ export const data = {
             "ashswagg",
             "clownpierce",
             "minutetech"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
@@ -4256,6 +4605,9 @@ export const data = {
           "characters": [
             "ashswagg",
             "minutetech"
+          ],
+          "relatedIds": [
+            "invisible-mafia-arc"
           ]
         },
         {
