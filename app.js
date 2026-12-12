@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.33';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.33';
+import { data } from './data.js?v=2.0.34';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody } from './model.js?v=2.0.34';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -1795,15 +1795,9 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         menuTrigger,
         ...[...menu.querySelectorAll('a')].filter((a) => a.getClientRects().length),
       ];
-      const first = elements[0],
-        last = elements.at(-1);
-      if (ev.shiftKey && document.activeElement === first) {
-        ev.preventDefault();
-        last.focus();
-      } else if (!ev.shiftKey && document.activeElement === last) {
-        ev.preventDefault();
-        first.focus();
-      }
+      const i=elements.indexOf(document.activeElement);
+      ev.preventDefault();
+      elements[i<0?(ev.shiftKey?elements.length-1:0):(i+(ev.shiftKey?-1:1)+elements.length)%elements.length]?.focus({preventScroll:true});
     }
   });
   let resizeFrame;

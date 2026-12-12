@@ -1,0 +1,44 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+const server=spawn(process.execPath,['server.mjs'],{stdio:'inherit',env:{...process.env,PORT:'4173'}});
+let browser;
+try{
+ for(let i=0;i<50;i++){try{if((await fetch('http://127.0.0.1:4173')).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
+ browser=await chromium.launch({headless:true});
+ for(const [width,height] of [[320,568],[393,852],[844,390],[1440,900]]){
+  const context=await browser.newContext({viewport:{width,height},isMobile:width<=900,hasTouch:width<=900,serviceWorkers:'block',reducedMotion:'reduce'});
+  const page=await context.newPage(),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.route('**/*',r=>r.request().url().startsWith('http://127.0.0.1:4173')?r.continue():r.abort());
+  await page.goto('http://127.0.0.1:4173/episodes');
+  await page.locator('#episode-results .episode-card').first().waitFor();
+  const mobile=width<=900,nav=page.locator('#mobile-nav'),menu=page.locator('#menu'),trigger=page.locator(mobile?'#mobile-more':'#menu-button');
+  assert.equal(await nav.isVisible(),mobile);
+  if(mobile){
+   assert.deepEqual(await nav.locator('a').allTextContents(),['Home','Leaks','Episodes','Wiki']);
+   assert.equal(await nav.locator('[aria-current=page]').textContent(),'Episodes');
+   await page.evaluate(()=>window.scrollTo(0,800));
+   assert((await page.locator('#header').boundingBox()).y<0,'header should scroll away');
+   const b=await nav.boundingBox();assert(b.y+b.height<=height+1&&b.y>=0,'bottom nav fits viewport');
+  }
+  await trigger.click();
+  await page.waitForFunction(()=>document.body.classList.contains('menu-open'));
+  assert.equal(await trigger.getAttribute('aria-expanded'),'true');
+  const m=await menu.boundingBox();assert(m.x>=0&&m.y>=0&&m.x+m.width<=width+1&&m.y+m.height<=height+1,'menu must fit viewport');
+  if(mobile){assert.equal(await menu.getByRole('link',{name:'Episodes',exact:true}).isVisible(),false);assert(await menu.getByRole('link',{name:'Uploads',exact:true}).isVisible());}
+  await page.keyboard.press('Tab');
+  assert(await page.evaluate(()=>document.activeElement.closest('#menu')||document.activeElement.id==='mobile-more'||document.activeElement.id==='menu-button').then(Boolean));
+  await page.keyboard.press('Escape');
+  assert.equal(await trigger.getAttribute('aria-expanded'),'false');
+  assert(await trigger.evaluate(el=>el===document.activeElement));
+  await trigger.click();
+  await menu.getByRole('link',{name:'Settings',exact:true}).click();
+  await page.waitForURL('**/settings');
+  assert.equal(await trigger.getAttribute('aria-expanded'),'false');
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
+  assert.deepEqual(errors,[]);
+  console.log('Navigation passed '+width+'x'+height);
+  await context.close();
+ }
+}finally{await browser?.close();server.kill();}
