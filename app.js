@@ -1,5 +1,5 @@
-import { data } from './data.js';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate } from './model.js';
+import { data } from './data.js?v=2.0.6';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate } from './model.js?v=2.0.6';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -71,7 +71,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     votes = read('votes', {}),
     prefs = read('prefs', defaults);
   if (!Array.isArray(saved)) saved = [];
-  if (!votes || typeof votes !== 'object') votes = {};
+  if (!votes || typeof votes !== 'object' || Array.isArray(votes)) votes = {};
   if (!prefs || !Array.isArray(prefs.topics)) prefs = { ...defaults };
   prefs = { ...defaults, ...prefs };
   let episodeLimit = 12;
@@ -131,7 +131,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     year: 'numeric',
     timeZone: 'UTC',
   });
-  const date = (s) => calendar.format(new Date(s + 'T00:00:00Z'));
+  const date = (s) => { const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) ? calendar.format(t) : 'Undated'; };
   const channel = (n) => Object.values(D.channels).find((c) => c.name === n);
   const theme = (c) =>
     c
@@ -313,7 +313,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
   function episodeBrowser(filters = false) {
     return (
       '<div class="episode-browser"><div class="browse-controls">' +
-      searchbox('episode-search', '', 'Search episodes…') +
+      searchbox('episode-search', route === '/episodes' ? new URLSearchParams(location.search).get('q') || '' : '', 'Search episodes…') +
       (filters
         ? '<label class="browse-field">Creator <select id="episode-creator"><option value="All">All creators</option>' +
           D.creators.map((c) => '<option value="' + e(c[1]) + '">' + e(c[0]) + '</option>').join('') +
@@ -562,7 +562,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/search', 'Search', 'search', 'secondary')}</div></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section('Latest leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="warning">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${guard() ? date(first.date) : e(first.summary)}</p><span class="feature-link inline">Read leak ${icon('arrow')}</span></div></a><div>${leakList(D.leaks.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know what happens next"><span>Know</span><span class="hero-line" aria-hidden="true"><span id="hero-prefix">what happens next</span><span class="hero-topic" id="hero-topic"></span></span></h1><p>The latest leaks, predictions and lore from Unstable Universe</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'arrow', 'primary')}${button('/search', 'Search', 'search', 'secondary')}</div><span class="prototype-note">Prototype preview · Some content is illustrative</span></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section('Latest leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-art" aria-hidden="true">${sprite(identity(first.creator))}</div><div class="feature-copy"><div class="meta"><span class="warning">${e(verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${guard() ? date(first.date) : e(first.summary)}</p><span class="feature-link inline">Read leak ${icon('arrow')}</span></div></a><div>${leakList(D.leaks.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -584,7 +584,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     clearTimeout(heroTimer);
     const prefix = $('#hero-prefix'),
       topic = $('#hero-topic');
-    if (!prefix || !topic || reduced.matches) return;
+    if (!prefix || !topic || reduced.matches || document.hidden) return;
     const phrases = [
       ['what happens next', '', '', ''],
       ['about ', 'the Forge', '#edbc87', '#f3d6af'],
@@ -596,10 +596,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       erasing = true;
     const tick = () => {
       if (!prefix.isConnected || reduced.matches) return;
-      if (document.hidden) {
-        heroTimer = setTimeout(tick, 600);
-        return;
-      }
+      if (document.hidden) return;
       const [a, b, c, d] = phrases[i];
       prefix.textContent = a.slice(0, pos);
       prefix.parentElement.classList.toggle('long-phrase', a.length + b.length > 19);
@@ -1185,7 +1182,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
           (vs.length
             ? section(
                 'Episodes',
-                '/episodes',
+                '/episodes?q=' + encodeURIComponent(q),
                 '<div class="episode-grid">' + vs.slice(0, 12).map(videoCard).join('') + '</div>',
               )
             : '') +
@@ -1401,12 +1398,20 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       )?.focus({ preventScroll: true });
     } else if (restore) menuButton.focus({ preventScroll: true });
   }
+  let chromeReady = false;
   function chrome() {
     const current = (path) =>
       path === '/' ? route === '/' : route === path || route.startsWith(path + '/');
     const attr = (path) => (current(path) ? ' aria-current="page"' : '');
+    if (chromeReady) {
+      for (const a of document.querySelectorAll('#desktop-nav a, #mobile-nav a, #menu a')) {
+        if (current(a.getAttribute('href'))) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
+      }
+      return;
+    }
     $('#desktop-nav').innerHTML = nav
-      .slice(1, 7)
+      .slice(1, 6)
       .map(([p, n]) => '<a href="' + p + '"' + attr(p) + '>' + n + '</a>')
       .join('');
     const mobile = [
@@ -1441,13 +1446,14 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     footer.innerHTML =
       '<div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="/">unstable<span>leaks</span></a><p>An independent Unstable Universe fan site.</p></div><div class="footer-column"><strong>Explore</strong>' +
       nav
-        .slice(1, 7)
+        .slice(1, 6)
         .map(([p, n]) => '<a href="' + p + '">' + n + '</a>')
         .join('') +
       '</div><div class="footer-column"><strong>Community</strong>' +
       (D.config.discordUrl ? '<a href="/discord">Discord</a>' : '') +
       '<a href="/settings">Settings</a><a href="/saved">Saved</a></div><div class="footer-column"><strong>Information</strong><a href="/legal">Legal</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></div></div>';
     $('#search-icon').innerHTML = icon('search');
+    chromeReady = true;
   }
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
@@ -1455,10 +1461,9 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function render({ animate = false, focus = false } = {}) {
     clearTimeout(heroTimer);
     main.innerHTML = content();
-    main.classList.remove('page-enter');
-    if (animate && !reduced.matches) {
-      void main.offsetWidth;
-      main.classList.add('page-enter');
+    if (animate && !reduced.matches && main.firstElementChild?.animate) {
+      const heading = main.querySelector('.page-heading, .profile-top, .article-head, .episode-hero, .hero-inner') || main.firstElementChild;
+      heading.animate([{ transform: 'translateX(' + (document.documentElement.classList.contains('back') ? '-8' : '8') + 'px)' }, { transform: 'translateX(0)' }], {duration: 180, easing: 'cubic-bezier(.22,.75,.22,1)'});
     }
     chrome();
     onScroll();
@@ -1474,9 +1479,8 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if (focus) main.focus({ preventScroll: true });
   }
 
-  let sequence = history.state?.seq || 0,
-    active,
-    undo;
+  let sequence = history.state?.seq || 0, undo, navigationStarted = false;
+  const viewStates = new Map();
   function snapshot() {
     return {
       filter,
@@ -1506,74 +1510,49 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     link?.focus({ preventScroll: true });
     window.scrollTo({ top: s.y, behavior: 'instant' });
   }
-  function shared(path) {
-    const a = [...main.querySelectorAll('a')].find((n) => n.getAttribute('href') === path);
-    const el =
-      a?.querySelector('.mark,.episode-thumb') || $('.portrait .mark,.episode-hero .episode-thumb');
-    if (el && el.getBoundingClientRect().bottom > 0 && el.getBoundingClientRect().top < innerHeight)
-      el.style.viewTransitionName = 'subject';
-  }
-
   function navigate(url, { historyMode = 'push', fromHistory = false } = {}) {
     const target = new URL(url, location.origin),
       next = target.pathname.replace(/\/+$/, '') || '/';
     const l = getLeak(D, next),
       path = next === '/timeline' || next === '/play' ? '/' : l ? leakPath(l) : next;
-    const prev = route,
-      s = fromHistory ? history.state?.saved : null,
-      back = fromHistory && history.state?.seq < sequence;
+    if (navigationStarted) {
+      viewStates.delete(sequence);
+      viewStates.set(sequence, snapshot());
+      if (viewStates.size > 40) viewStates.delete(viewStates.keys().next().value);
+    }
+    const s = fromHistory ? viewStates.get(history.state?.seq) || history.state?.saved : null;
+    const back = fromHistory && (history.state?.seq || 0) < sequence;
     if (dialog.open) dialog.close();
     if (historyMode === 'push') {
       history.replaceState({ seq: sequence, saved: snapshot() }, '');
+      for (const key of viewStates.keys()) if (key > sequence) viewStates.delete(key);
       history.pushState({ seq: ++sequence }, '', path + target.search + target.hash);
     } else {
       sequence = history.state?.seq || 0;
       if (historyMode === 'replace' || path !== next)
-        history.replaceState({ seq: sequence }, '', path + target.search + target.hash);
+        history.replaceState({ ...history.state, seq: sequence }, '', path + target.search + target.hash);
     }
     setMenu(false, false);
-    // Chromium can swallow taps during a whole-document snapshot. Only take
-    // one when an episode or character can actually move between views.
-    const detail = /^\/(wiki|episodes)\/[^/]+$/;
-    const morph = !reduced.matches && document.startViewTransition &&
-      historyMode !== 'replace' && (detail.test(prev) || detail.test(path));
     document.documentElement.classList.toggle('back', back);
-    const commit = () => {
-      route = path;
-      filter = s?.filter || 'All';
-      creator = s?.creator || target.searchParams.get('creator') || 'All';
-      wikiFilter = s?.wikiFilter || 'All';
-      revealed = s?.revealed || false;
-      profileTab = s?.profileTab || 'Overview';
-      episodeLimit = 12;
-      preview = false;
-      render({ focus: true, animate: !morph && historyMode !== "replace" });
-      if (s) restore(s);
-      else if (target.hash) document.getElementById(target.hash.slice(1))?.scrollIntoView();
-      else window.scrollTo({ top: 0, behavior: 'instant' });
-      if (route === '/search' && !s) $('#global-search').focus({ preventScroll: true });
-    };
-    active?.skipTransition();
-    active = null;
-    if (!morph) {
-      commit();
-      return;
-    }
-    shared(path);
-    const t = (active = document.startViewTransition(() => {
-      if (t === active) {
-        commit();
-        shared(prev);
-      }
-    }));
-    t.finished.finally(() => {
-      if (active === t) {
-        active = null;
-        main
-          .querySelectorAll('[style*="view-transition-name"]')
-          .forEach((n) => (n.style.viewTransitionName = ''));
-      }
-    });
+    route = path;
+    filter = s?.filter || 'All';
+    creator = s?.creator || target.searchParams.get('creator') || 'All';
+    if (!D.creators.some(c => c[0] === creator)) creator = 'All';
+    wikiFilter = s?.wikiFilter || 'All';
+    revealed = s?.revealed || false;
+    profileTab = s?.profileTab || 'Overview';
+    episodeLimit = 12;
+    preview = false;
+    render({ focus: historyMode !== 'replace', animate: historyMode !== 'replace' });
+    navigationStarted = true;
+    if (s) restore(s);
+    else if (target.hash) {
+      let id = target.hash.slice(1);
+      try { id = decodeURIComponent(id); } catch {}
+      document.getElementById(id)?.scrollIntoView();
+    } else window.scrollTo({ top: 0, behavior: 'instant' });
+    if (route === '/search' && !s && historyMode !== 'replace' && matchMedia('(pointer: fine)').matches)
+      $('#global-search')?.focus({ preventScroll: true });
   }
 
   function rerender() {
@@ -1798,7 +1777,14 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const id = ev.target.id;
     if (id === 'leak-search') updateArchive();
     if (id === 'wiki-search') updateWiki();
-    if (id === 'episode-search') updateEpisodes(true);
+    if (id === 'episode-search') {
+      updateEpisodes(true);
+      if (route === '/episodes') {
+        const q = ev.target.value.trim(), u = new URL(location.href);
+        if (q) u.searchParams.set('q', q); else u.searchParams.delete('q');
+        history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+      }
+    }
     if (id === 'global-search') {
       cancelAnimationFrame(searchFrame);
       searchFrame = requestAnimationFrame(updateSearch);
@@ -1855,7 +1841,23 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       }
     }
   });
-  window.addEventListener('resize', () => syncSegments(false), { passive: true });
+  let resizeFrame;
+  window.addEventListener('resize', () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(() => syncSegments(false));
+  }, { passive: true });
+  document.addEventListener('visibilitychange', () => {
+    clearTimeout(heroTimer);
+    if (!document.hidden && route === '/') {
+      const prefix = $('#hero-prefix'), topic = $('#hero-topic');
+      if (prefix && topic) {
+        prefix.textContent = 'what happens next';
+        topic.textContent = '';
+        prefix.parentElement.classList.remove('long-phrase');
+        startHero();
+      }
+    }
+  });
   history.scrollRestoration = 'manual';
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('popstate', () =>

@@ -19,8 +19,8 @@
   --muted: #afb1ba;
   --line: #ffffff21;
   --accent: #ffc29b;
-  --radius: 6px;
-  --gap: 24px;
+  --radius: 8px;
+  --gap: clamp(16px, 2.5vw, 28px);
   --max: 1200px;
   --edge: clamp(16px, 5vw, 80px);
   --safe: env(safe-area-inset-top, 0px);
@@ -477,19 +477,19 @@ main {
   }
 }
 .hero {
-  min-height: calc(100svh - var(--bottom));
+  min-height: clamp(460px, 72svh, 760px);
   position: relative;
   display: grid;
   place-items: center;
   text-align: center;
-  padding: calc(var(--head) + 24px) 12px 88px;
+  padding: calc(var(--head) + 36px) 16px 72px;
   background:
     linear-gradient(#07081266, transparent 25%, #100c1d66 52%, #0c0d0f 100%),
     radial-gradient(ellipse at 50% 46%, #150e2277, transparent 68%),
     var(--hero-image, url(/assets/valley.svg)) center/cover;
 }
 .hero h1 {
-  font-size: clamp(30px, 7.4vw, 114px);
+  font-size: clamp(38px, 7vw, 98px);
   letter-spacing: -0.065em;
   font-weight: 650;
   line-height: 1.04;
@@ -498,15 +498,15 @@ main {
 }
 .hero-line {
   display: block;
-  width: 94vw;
-  height: 1.25em;
-  font-size: min(7.2vw, 106px);
+  width: min(90vw, 1100px);
+  height: 1.3em;
+  font-size: min(6.5vw, 90px);
   white-space: nowrap;
   text-wrap: nowrap;
 }
-.hero-topic {
-  color: var(--topic-from);
-}
+.hero-line.long-phrase { font-size: min(5.4vw, 74px); }
+.hero-topic { color: var(--topic-from); }
+.prototype-note { display: block; margin-top: 20px; color: #e2dce5; font-size: 12px; }
 .hero-inner p {
   font-size: clamp(16px, 1.45vw, 21px);
   max-width: 38ch;
@@ -542,9 +542,10 @@ main {
   position: relative;
   isolation: isolate;
   align-content: end;
-  min-height: 340px;
+  min-height: 320px;
   padding: clamp(20px, 3vw, 40px);
   border-radius: var(--radius);
+  border: 1px solid var(--line);
   overflow: hidden;
   background:
     linear-gradient(transparent, #100e18 95%),
@@ -1033,14 +1034,6 @@ select {
 .evidence p {
   color: var(--muted);
 }
-.evidence:before {
-  content: '';
-  width: min(360px, 100%);
-  height: 40px;
-  background:
-    linear-gradient(var(--raised), var(--raised)) 0 0/100% 16px no-repeat,
-    linear-gradient(var(--raised), var(--raised)) 0 100%/68% 16px no-repeat;
-}
 .poll h2 {
   font-size: clamp(22px, 2vw, 32px);
   line-height: 1.2;
@@ -1218,16 +1211,6 @@ body:has(dialog[open]) {
     stroke-dashoffset: 32;
   }
 }
-@keyframes enter {
-  from {
-    transform: translateX(var(--dir, 24px));
-    clip-path: inset(0 0 8%);
-  }
-  to {
-    transform: none;
-    clip-path: inset(0);
-  }
-}
 @keyframes reveal {
   from {
     clip-path: inset(0 0 100%);
@@ -1248,20 +1231,6 @@ body:has(dialog[open]) {
   66% {
     transform: translateX(-2px);
   }
-}
-.back {
-  --dir: -24px;
-}
-::view-transition-group(subject) {
-  animation-duration: 0.36s;
-  animation-timing-function: var(--ease);
-}
-::view-transition-new(root),
-.page-enter {
-  animation: enter var(--move);
-}
-::view-transition-old(root) {
-  animation-duration: 0.16s;
 }
 .article p,
 .profile-summary,
@@ -1314,7 +1283,7 @@ body:has(dialog[open]) {
     bottom: 0;
     inset-inline: 0;
     height: var(--bottom);
-    padding-bottom: env(safe-area-inset-bottom);
+    padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom) env(safe-area-inset-left, 0px);
     background: var(--bg);
     z-index: 9;
     border-top: 1px solid var(--line);
@@ -1326,6 +1295,7 @@ body:has(dialog[open]) {
     gap: 4px;
     font-size: 11px;
     flex: 1;
+    min-width: 0;
     color: var(--muted);
   }
   #menu {
@@ -1367,16 +1337,17 @@ body:has(dialog[open]) {
     gap: 0;
     margin-right: -8px;
   }
+  .hero { min-height: clamp(400px, 62svh, 620px); }
   .hero h1 {
-    font-size: 11vw;
+    font-size: clamp(34px, 11vw, 64px);
   }
   .hero-line {
-    font-size: 9vw;
+    font-size: 8.5vw;
     height: 12vw;
     line-height: 12vw;
   }
   .hero-line.long-phrase {
-    font-size: 7.1vw;
+    font-size: 7vw;
   }
   .hero-inner p {
     max-width: 30ch;
@@ -1480,7 +1451,8 @@ body:has(dialog[open]) {
 }
 @media (max-height: 540px) {
   .hero {
-    padding: calc(var(--head) + 12px) 12px 24px;
+    min-height: auto;
+    padding: calc(var(--head) + 20px) 16px 36px;
   }
   .hero h1,
   .hero-line,
@@ -1505,3 +1477,41 @@ body:has(dialog[open]) {
     transition: none !important;
   }
 }
+
+/* Prototype polish: stable touch targets, loading and card rhythm. */
+#desktop-nav { gap: clamp(14px, 2vw, 26px); }
+#desktop-nav a { white-space: nowrap; }
+.header-inner { gap: 12px; }
+#mobile-nav a[aria-current] { font-weight: 650; }
+#mobile-nav a[aria-current] svg { stroke-width: 2.15; }
+.cast .wiki-entry { border: 1px solid var(--line); min-width: 0; }
+.episode-card { min-width: 0; }
+.episode-copy p { margin-top: 8px; }
+.feature-copy, .feature-layout > *, .upload-grid > *, .home-polls > * { min-width: 0; }
+.searchbox { min-width: 0; }
+.searchbox input { width: 0; min-width: 0; }
+.profile-tab-sticky { padding-top: 4px; }
+.filterbar, .profile-tabs { overscroll-behavior-x: contain; }
+.boot-loading { padding-top: calc(var(--head) + 64px); }
+.boot-line, .boot-grid > div { background: var(--surface); border-radius: var(--radius); animation: loading 1.2s alternate infinite; }
+.boot-line { width: min(70%, 420px); height: 32px; margin-bottom: 16px; }
+.boot-line.short { width: min(48%, 240px); height: 16px; }
+.boot-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--gap); margin-top: 40px; }
+.boot-grid > div { aspect-ratio: 16/9; }
+@media (hover:hover) {
+  .button.primary:hover, .button[aria-pressed="true"]:hover { background: #ddd8d3; color: var(--bg); }
+  .cast .wiki-entry:hover, .feature-main:hover { border-color: #ffc29b66; }
+  .archive-row:hover .row-title, .episode-card:hover .episode-copy strong { color: var(--accent); }
+}
+@media (max-width:650px) {
+  .boot-grid { grid-template-columns: 1fr; }
+  .boot-grid > div:nth-child(n+2) { display: none; }
+  .hero-down { bottom: 8px; }
+  .feature-main { min-height: 270px; }
+  .section-head { gap: 4px 12px; }
+  .section-head a { font-size: 14px; white-space: nowrap; }
+  .profile-meta { gap: 8px 12px; }
+  .poll-options { gap: 8px; }
+  .vote { min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) { .boot-line, .boot-grid > div { animation: none; } }
