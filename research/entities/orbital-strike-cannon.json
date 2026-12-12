@@ -1,0 +1,53 @@
+{
+  "references": [
+    {
+      "episodeId": "QbDvvN2cBbA",
+      "sourceVideoId": "QbDvvN2cBbA",
+      "episodeNumber": 40,
+      "label": "Orbital Strike Cannon",
+      "text": "BAT's redstone superweapon capable of ring, square, or concentrated \"stab\" blasts. Used twice: once to destroy the abandoned village (`00:01:47`), and once via the Mirror Receiver to kill TruOriginal (`00:47:56`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F06GCUbg1EA",
+      "sourceVideoId": "F06GCUbg1EA",
+      "episodeNumber": 69,
+      "label": "Orbital Strike Cannon (\"Nuclear Codes\")",
+      "text": "Wemmbu's sky-TNT weapon used against FlameFrags.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CLm57ZHTJvQ",
+      "sourceVideoId": "CLm57ZHTJvQ",
+      "episodeNumber": 111,
+      "label": "Orbital Strike Cannon (Dimension Limitation)",
+      "text": "Confirmed to only function in the Overworld, failing when pulled in the End (`00:02:11`).\n- **Elder Guardian Mining Fatigue:** Used by LAW to prevent tunneling in the End base.\n- **TNT-Trapped Chorus Stash:** Hidden 13 blocks down and 2 blocks north beneath a 9-branch chorus flower (`00:18:00`–`00:21:20`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "qkXpSSmDKXw",
+      "sourceVideoId": "qkXpSSmDKXw",
+      "episodeNumber": 121,
+      "label": "Orbital Strike Cannon (00:00:45)",
+      "text": "Nuke weapon largely mitigated by Turtle Master potions (`00:03:20`).\n- **Turtle Master Potions (`00:03:20`):** Grants Resistance IV, letting the army survive an orbital strike with only 5 casualties.\n- **Sculk Soup (`00:18:00`):** Renamed beetroot soup served in the Deep Dark tavern.\n- **Eggchan's 100-Page Lore Journal (`00:22:35`):** Stolen by interrogators seeking info on an abandoned civilization 20 million blocks away.\n- **Lord Ren's Gear Stash (`00:34:30`):** Full god-tier armor set recovered by Eggchan.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZjO0dep5VjU",
+      "sourceVideoId": "ZjO0dep5VjU",
+      "episodeNumber": 131,
+      "label": "Orbital Strike Cannon",
+      "text": "Wemmbu's signature weapon, used to obliterate Flame's entrance guards and base (`[00:16:30]`, `[00:18:10]`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3Uhv1tJo7gc",
+      "sourceVideoId": "3Uhv1tJo7gc",
+      "episodeNumber": 132,
+      "label": "Orbital Strike Cannon",
+      "text": "Wemmbu's devastating superweapon capable of one-shotting fully stacked players.\n- **Anti-Air Arrow Defense System:** Parrot's rapid-fire skyward arrow trap at Merchant City.\n- **Stasis Chambers:** Ender pearl teleportation chambers used by the assassin for rapid movement and remote hostage-holding (`[00:11:36]`, `[00:27:30]`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,349 @@
+{
+  "references": [
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` | eggchan | `00:02:35` | `03:21:05` | Alive; Wemmbu's co-founder & loyal friend |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_qc8ZF2KyeQ",
+      "sourceVideoId": "_qc8ZF2KyeQ",
+      "episodeNumber": 10,
+      "label": "Eggchan (egg)",
+      "text": "Wemmbu's loyal partner; acts as bait against FerreMC (`01:11:35`), leaves temporarily at `02:05:55`, and returns to blow up Zam's statue (`03:03:45`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3N712OoF_FY",
+      "sourceVideoId": "3N712OoF_FY",
+      "episodeNumber": 13,
+      "label": "Eggchan (egg)",
+      "text": "Wemmbu's partner; advocates peace/leverage over execution, gets imprisoned for life by Zam (`02:57:22`), and escapes with Wemmbu (`03:13:45`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "Eggchan (egg)",
+      "text": "Wemmbu's loyal partner; locates a slime chunk (`00:49:10`), builds failed creeper farms, and sacrifices himself holding off Zam's guards (`03:10:45`–`03:12:55`), getting captured inside Proton (`03:14:00+`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "Eggchan (egg)",
+      "text": "Heard crying for help in solitary (`01:07:20`, `02:13:40`) before mysteriously vanishing from solitary (`02:37:41`, `02:47:01`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "EAzylenTscQ",
+      "sourceVideoId": "EAzylenTscQ",
+      "episodeNumber": 17,
+      "label": "eggchan",
+      "text": "| **eggchan** | Wemmbu's Missing Ally | `00:46:23` – `00:49:10` (Proton Flashback); mentioned throughout | **Missing / Unknown** (Sacrificed himself in Proton; Wato confirms he survived an earlier escape room) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ss5ggp8Ij14",
+      "sourceVideoId": "Ss5ggp8Ij14",
+      "episodeNumber": 22,
+      "label": "eggchan",
+      "text": "Discovered to have been indoctrinated into the Mafia as a low-tier invisible operative.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPExvQkv_iI",
+      "sourceVideoId": "YPExvQkv_iI",
+      "episodeNumber": 23,
+      "label": "Eggchan",
+      "text": "Wemmbu's best friend. Initially found forced into the Invisible Mafia as a Copper-trim guard, he is rescued by Wemmbu, becomes the comic-relief \"untrainable\" test dummy for mace training, pushes Wemmbu to care about saving other players, and is later taken hostage by FlameFrags.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CpNP39w2hEk",
+      "sourceVideoId": "CpNP39w2hEk",
+      "episodeNumber": 26,
+      "label": "eggchan",
+      "text": "Wemmbu's loyal partner; orchestrates \"Execute Order 36\" to save himself from FerreMC, convinces Wemmbu to rejoin Parrot and duel Clown fairly, scores four kills in the Battle of District 13, and keeps random guards out of Wemmbu's 1v1.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MXD53PF5nvY",
+      "sourceVideoId": "MXD53PF5nvY",
+      "episodeNumber": 28,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` | Egg | eggchan | Throughout (`00:00:35`–`00:54:05`) | **Deuteragonist.** Wemmbu's best friend and base partner; advocates killing Theo early (`00:18:20`), helps farm creakings and build the fortress. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` | Egg | eggchan | `00:00:10`–`00:27:25`, `00:35:45`–`00:39:00`, `00:51:44`–`00:53:05`, `00:56:41`–`01:01:20`, `01:02:13`–`01:07:25` | **Deuteragonist.** Co-founder and leader of the Eggchan Empire; becomes power-hungry, isolates in his tower, taxes citizens, and is taken hostage by Jaden_MAN. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "29tLMMQ6YCc",
+      "sourceVideoId": "29tLMMQ6YCc",
+      "episodeNumber": 33,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` | Egg, Eggy | `egg` | `00:02:27`–`00:47:54` | Freed from cage; finds OP loot & Prot IV armor; survives castle battle; allies with Theo. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "48fZaSwUdmg",
+      "sourceVideoId": "48fZaSwUdmg",
+      "episodeNumber": 36,
+      "label": "Eggchan",
+      "text": "Wemmbu's loyal companion. Brings 7,000 XP levels (from an AFK gold farm), reads the civilization's lore books and census reports, triggers the spire Warden trap, and locates the hidden Palace Elytra vault.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VKAJNHx40xQ",
+      "sourceVideoId": "VKAJNHx40xQ",
+      "episodeNumber": 38,
+      "label": "Eggchan",
+      "text": "Wemmbu's partner. Engineers the cow-stealing strategy, gives Wemmbu his gear and a pep talk about returning to his Mafia-era ruthlessness, and logs off for school (exams/papers).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "C2LjQWaKZek",
+      "sourceVideoId": "C2LjQWaKZek",
+      "episodeNumber": 53,
+      "label": "Eggchan",
+      "text": "— *Deuteragonist*\n- **Actions:** Accompanies Wemmbu through the Farlands, tethers himself with a fishing rod near void chunks, assists in the Ancient City regear, and supplies Wemmbu with diamond pants, gapples, and a shield.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "kpUHhYpHolg",
+      "sourceVideoId": "kpUHhYpHolg",
+      "episodeNumber": 54,
+      "label": "Eggchan",
+      "text": "— *Deuteragonist*\n- **Actions:** Farms wheat, kills Mxsterwu's axolotl, takes Fantst's shield, and loots The Avengers' shulkers during the Ice Spikes battle.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UC17MxP9b0A",
+      "sourceVideoId": "UC17MxP9b0A",
+      "episodeNumber": 58,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg | Deuteragonist (`00:00:25`–`00:46:35`) | **Affiliation:** Wemmbu's partner / researcher. **Actions:** Screenshoots Firestar2008's lodestone compass to track their base; documents Memory 7; loses a shulker; builds cobble generator; blows up the Trial Chamber farm; coins \"Progenitor of Aura Farming\" for Lakerek. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QhxnImk2GFQ",
+      "sourceVideoId": "QhxnImk2GFQ",
+      "episodeNumber": 60,
+      "label": "Eggchan",
+      "text": "- **Aliases:** Egg\n- **Appearances:** `00:00:00` – `01:14:35`\n- **Actions & Motivations:** Wemmbu's companion. Mines solid gold blocks from the Void City roof (replacing them with yellow carpet), solves the secret puzzle under the rug in Lakerek's room to find the lodestone compass, and operates the stasis chamber for the orbital cannon test.\n- **Affiliations:** Allied with Wemmbu.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "j1cyBXZhqTs",
+      "sourceVideoId": "j1cyBXZhqTs",
+      "episodeNumber": 70,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` | Egg | `eggchan` | `00:00:45`–`00:04:20`, `00:49:40` | Trapped in End; invents fake-identity plan; spreads death rumor. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ex9FC7A-A1I",
+      "sourceVideoId": "ex9FC7A-A1I",
+      "episodeNumber": 73,
+      "label": "Eggchan (eggchan)",
+      "text": "- **Aliases:** \"The Legendary Warrior\" (called by Salvationism)\n- **Appearances:** `00:08:15` – `00:11:55`\n- **Actions:** Hiding in the End after FlameFrags beat up MinuteTech a week prior; secretly tips off Wemmbu that Boosfer teamed up with FlameFrags.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8cUugaivbew",
+      "sourceVideoId": "8cUugaivbew",
+      "episodeNumber": 79,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | — | `Eggchan` | Supporting Ally | Trapped in the End; establishes codeword **\"hostage\"** with Wemmbu, trolls noobs as a ghost, warns Wemmbu about the impersonator and courtroom trial. | Loyal confidant to Wemmbu. | Trapped in the End. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "K8W0J7SzuZ8",
+      "sourceVideoId": "K8W0J7SzuZ8",
+      "episodeNumber": 81,
+      "label": "eggchan",
+      "text": "Wemmbu's best friend hiding in the End; spreads conflicting stories to cover Wemmbu's fake death.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "BjNNkG4YlZY",
+      "sourceVideoId": "BjNNkG4YlZY",
+      "episodeNumber": 82,
+      "label": "eggchan",
+      "text": "Wemmbu's ally in the End holding his spare gear.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KgsTBDRttPg",
+      "sourceVideoId": "KgsTBDRttPg",
+      "episodeNumber": 95,
+      "label": "Eggchan",
+      "text": "— *Deuteragonist*\n- **Actions:** Stranded in the End (writing an academic-style paper); escapes to `0, 0` via pearl, repeatedly gets lost during Capital City stealth, survives the Great Sea tunnel chase, and escapes with Wemmbu and Jaden.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "HNnqJmlLR_w",
+      "sourceVideoId": "HNnqJmlLR_w",
+      "episodeNumber": 97,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg | Deuteragonist (`00:01:00`–`01:12:05`) | **Affiliation:** Wemmbu's partner. **Actions:** Scams potion merchant (31 gapples); buys custom ship; screenshots Ouroboroid's lodestone compass; calculates trajectory during LAW's ambush; finds sculk-sensor door; rescues Wemmbu. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "s0UdN6baK2c",
+      "sourceVideoId": "s0UdN6baK2c",
+      "episodeNumber": 101,
+      "label": "Eggchan",
+      "text": "- **Appearances:** `00:03:10` – `00:05:10`, `00:37:08` – `01:08:53`\n- **Actions:** Gives Wemmbu XP mid-battle; leads the 7 surviving Pirates in Jaden's absence; sneaks into LAW's compound with Wemmbu; delivers Linnwyrm's Spear materials while maintaining his pacifist vow; drops iron for rails to blow up the cannon.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Udk48Sm60yE",
+      "sourceVideoId": "Udk48Sm60yE",
+      "episodeNumber": 106,
+      "label": "eggchan",
+      "text": "- **Key Actions:** Disguises himself as a LAWman at Smuggler's Pass, warns Parrot via a renamed arrow, delivers boots and LAW shields, and talks Wemmbu out of killing Parrot (`[00:54:27]`).\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CU2HOhS9yOo",
+      "sourceVideoId": "CU2HOhS9yOo",
+      "episodeNumber": 107,
+      "label": "eggchan",
+      "text": "- **Motivations:** Loyal to Wemmbu despite feeling strained by Wemmbu's obsession (mentioning neglected finals, family, and sleep).\n- **Key Actions:** Trails Wemmbu and Parrot with a Riptide trident; trades Wemmbu an enchanted LAW shield; delivers boots/shields at Smuggler's Pass; talks Wemmbu out of killing Parrot; meets Wemmbu and 4CVIT at the ender pearl cannon.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4hJr0kmjKlo",
+      "sourceVideoId": "4hJr0kmjKlo",
+      "episodeNumber": 108,
+      "label": "eggchan",
+      "text": "Wemmbu's loyal companion. Triggers the sculk Wither trap by touching a flower, clutches against Nitenly using Slow Falling to neutralize his mace, and builds the stasis chamber wired to the orbital cannon.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CLm57ZHTJvQ",
+      "sourceVideoId": "CLm57ZHTJvQ",
+      "episodeNumber": 111,
+      "label": "eggchan",
+      "text": "Wemmbu's companion; provides the `10k, 10k` stash coordinates from his research books, survives TheG0DofWar's pursuit in the End, and hides in a stone wall during the Overworld orbital bombardment.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "f_aRA-KcTQs",
+      "sourceVideoId": "f_aRA-KcTQs",
+      "episodeNumber": 114,
+      "label": "Eggchan",
+      "text": "Wemmbu's loyal partner; gets separated early, rigs traps at Flame's second base (`00:58:50`), rejoins at District 13, and leaves with Wemmbu at the end (`01:57:13`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "La1zClF8jdY",
+      "sourceVideoId": "La1zClF8jdY",
+      "episodeNumber": 116,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg | `Eggchan` | Bribed with stab-shot rod; recruits Jaden_MAN; fights Prot IV zombies; lands crucial stab-shot on the Wraith. | Studying/reclusive; loyal to Wemmbu when bribed or needed. | Netherite gear (upgrades from tomb zombies), Stab-shot fishing rod, fast gold horse. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "qkXpSSmDKXw",
+      "sourceVideoId": "qkXpSSmDKXw",
+      "episodeNumber": 121,
+      "label": "Eggchan",
+      "text": "- **Username / Aliases:** `Eggchan` (captions: *Egg chain* / *Egg chip*)\n- **Appearances:** `00:00:15` – `00:02:10`, `00:21:50` – `00:44:35`\n- **Actions & Motivations:** Surrenders as a hostage to let Wemmbu escape (`00:01:40`); interrogated over a civilization 20 million blocks away and robbed of his 100-page lore journal (`00:22:05`–`00:23:00`); retrieves Lord Ren's gear stash (`00:34:30`); reveals he had spare gear all along (`00:43:03`).\n- **Status Changes:** Captured → imprisoned in bell cage → rescued by Wemmbu.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Zw_HE1mQ7rA",
+      "sourceVideoId": "Zw_HE1mQ7rA",
+      "episodeNumber": 128,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg | `Eggchan` | Deuteragonist | Targeted by assassin, enters \"thinking mode\" to identify Dizzyu's banner, drops gear for Wemmbu, escapes ambush, recruits ParrotX2 to rescue Wemmbu. | Loyal best friend to Wemmbu. | Totems, spare armor, Riptide trident. Separates from Wemmbu at `[00:34:40]` (sets up Ep #131). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZjO0dep5VjU",
+      "sourceVideoId": "ZjO0dep5VjU",
+      "episodeNumber": 131,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg | `Eggchan` | Deuteragonist (Captive) | Missing from Ep #128; captured by FlameFrags, stolen by the assassin, held in a remote stasis chamber, and sold to Arach1nd's faction. | Loyal friend to Wemmbu. | Held via remote stasis pearl. **Captive**. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3Uhv1tJo7gc",
+      "sourceVideoId": "3Uhv1tJo7gc",
+      "episodeNumber": 132,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg / Egg Chan | Captive (`00:13:20`–`00:39:30`) | Wemmbu's best friend. Taken from Wheat Civilization, interrogated in an obsidian box, and later sold by the assassin to Arachn1d. Status: Alive (imprisoned by Arachn1d). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_6ucSC1-7ZI",
+      "sourceVideoId": "_6ucSC1-7ZI",
+      "episodeNumber": 134,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | Egg | Captive (`01:49:10`–`01:52:00`) | Held in a royal cell reading Plato's *Parmenides*; bound by 16 isolated stasis pearls. Status: Alive (imprisoned). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_hyFGrcVv5U",
+      "sourceVideoId": "_hyFGrcVv5U",
+      "episodeNumber": 136,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `Eggchan` | — | Wemmbu's ally / Prisoner | Held in Cave Kingdom fishing pond complex/prison cell; mentions planning an escape tunnel before being teleported back (`00:10:05`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4v_jk0w7wR0",
+      "sourceVideoId": "4v_jk0w7wR0",
+      "episodeNumber": 139,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `Eggchan` | — | Wemmbu's ally | Released from his prison cell directly into the Purge; reunites with Wemmbu's group (`00:54:10`–`00:55:01`); fishes up enchanted gear including a Power IV bow (`01:02:50`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ytm8WiQLNZA",
+      "sourceVideoId": "Ytm8WiQLNZA",
+      "episodeNumber": 150,
+      "label": "Eggchan",
+      "text": "Wemmbu's best friend held hostage by Arachn1d; survives by flipping ender pearls during the final battle (`01:04:30`) and escapes unharmed.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "5hG_nAYEC2g",
+      "sourceVideoId": "5hG_nAYEC2g",
+      "episodeNumber": 154,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` (\"Egg\") | Wemmbu's loyal partner; diplomatic & comic relief | Recruits Wraiths, duels Emma for throne, destroys Theseus's Cranium | Entered **The Underworld** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IOS7FKtiyxE",
+      "sourceVideoId": "IOS7FKtiyxE",
+      "episodeNumber": 155,
+      "label": "Eggchan",
+      "text": "| **Eggchan** | `eggchan` | Wemmbu's partner | Accepts Spoke's gear/god apples; delivers The Wraiths to End Deep | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rRcSULCJcAI",
+      "sourceVideoId": "rRcSULCJcAI",
+      "episodeNumber": 164,
+      "label": "Eggchan",
+      "text": "- **Username / Aliases:** `Eggchan` / `Egg`\n- **Appearances:** `00:01:40` – `03:59:30` (briefly separated and rescued by the Frog Mage around `03:47:50`)\n- **Actions & Motivations:** Devoted member of the **UU Scholarly Association** (`00:53:30`); documents Underworld landmarks and gets \"knowledge-mogged\" by Athenaeum724.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

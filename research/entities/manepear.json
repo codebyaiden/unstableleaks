@@ -1,0 +1,61 @@
+{
+  "references": [
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "ManePear",
+      "text": "| **ManePear** | `ManePear` | ManePear | `~01:59:50` | `~02:08:00` | Zam guard (Sky Prison) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "ManePear",
+      "text": "| **ManePear** | `ManePear` | ManePear | `01:30:35` | `02:06:50` | Alive; Zam guard who sabotages railgun |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KyLqZkfv3BU",
+      "sourceVideoId": "KyLqZkfv3BU",
+      "episodeNumber": 11,
+      "label": "ManePear (ManePear)",
+      "text": "PrinceZam Empire guard; fought at the Enderman XP farm (`00:29:50`), trapped in a 1x1 obsidian box in an Ocean Monument (`01:11:10`), punches out to ambush Spoke and Mapicc at the Piglin Bartering Farm (`02:17:10`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3N712OoF_FY",
+      "sourceVideoId": "3N712OoF_FY",
+      "episodeNumber": 13,
+      "label": "ManePear (ManePear)",
+      "text": "Defects from Zam after Wemmbu rescues him (`00:46:10`–`00:49:25`), helps kidnap yungwillx, Peentar, and Sorhin, and loses a duel to FlameFrags (`02:46:21`–`02:55:50`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TcEPha03_WE",
+      "sourceVideoId": "TcEPha03_WE",
+      "episodeNumber": 19,
+      "label": "ManePear",
+      "text": "| **ManePear** | Neutral / Hostile | Refuses to believe invisible Mafia players exist and attacks Spoke and Mapicc (`01:32:30`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPExvQkv_iI",
+      "sourceVideoId": "YPExvQkv_iI",
+      "episodeNumber": 23,
+      "label": "ManePear (Deuteragonist)",
+      "text": "Reclusive PvP master living in a hidden jungle treehouse. Trains Wemmbu in ruthlessness, inventory management, playstyle theory, and mace mechanics, though he has a secret personal stake against FlameFrags and leaves at the end of the episode.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Wcgk8gEV334",
+      "sourceVideoId": "Wcgk8gEV334",
+      "episodeNumber": 102,
+      "label": "ManePear",
+      "text": "- **Aliases:** Mane, Movement Master, \"Big Bro\"\n- **Actor/Creator:** `@ManePear`\n- **Appearances:** `00:00:51` – `01:00:00`, `01:10:43` – `01:33:35`\n- **Actions:** Trains Flame in Spear mechanics and cooldown-skipping; leads the stacked-base raid; blows up the village to summon LAW; escapes SargeLAW's ambush; breaks Flame out of LAW prison; wipes LAW's compound via Elytra Spearing; reconciles with Flame as brothers.\n- **Motivations:** Fun, wealth/loot, and avoiding server politics—until lured by LAW's massive supply vault.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

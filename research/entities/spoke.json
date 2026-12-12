@@ -1,0 +1,421 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `00:00:00` | `00:59:39` | Alive; fleeing/isolated with illegal vault |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "s4Qm81fKfyk",
+      "sourceVideoId": "s4Qm81fKfyk",
+      "episodeNumber": 3,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `00:00:25` | `00:51:17` | Alive; escapes via stasis chamber |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "E5jfdzB6RnY",
+      "sourceVideoId": "E5jfdzB6RnY",
+      "episodeNumber": 4,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `00:00:00` | `01:39:16` | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "J0Jj6A72OoE",
+      "sourceVideoId": "J0Jj6A72OoE",
+      "episodeNumber": 5,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `00:00:10` *(voice)* / `02:32:00` *(physical)* | `03:05:35` | **Chunk Banned** (steps into chunk ban to evade Zam Empire) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `00:40:38` | `02:59:10` | **Chunk Banned** at finale |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `03:20:45` *(chat)* | `03:20:55` | **Escaped** unintentionally during final raid |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KyLqZkfv3BU",
+      "sourceVideoId": "KyLqZkfv3BU",
+      "episodeNumber": 11,
+      "label": "Spoke (SpokeIsHere)",
+      "text": "Protagonist; steals the farm coordinate book from Squiddo, sabotages farms to stop server lag/war prep, traps ManePear and JumperWho, gets manipulated by Ash into copying the book, and refuses to surrender his exploits at the End-of-Light farm.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TcEPha03_WE",
+      "sourceVideoId": "TcEPha03_WE",
+      "episodeNumber": 19,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Protagonist (POV) | Hunted by ashswagg for his server exploits; forms a resistance with MinuteTech and PlanetLord; loses Mapicc and is betrayed by MinuteTech; discovers JamatoP's Farewell book. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ss5ggp8Ij14",
+      "sourceVideoId": "Ss5ggp8Ij14",
+      "episodeNumber": 22,
+      "label": "SpokeIsHere (Spoke / \"Fish Bucket\", POV)",
+      "text": "Undercover infiltrator who climbs to Gold-candidate status, compromises his morals by killing iMajesticRose, and ultimately exposes Ashswagg's stasis bluff.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPExvQkv_iI",
+      "sourceVideoId": "YPExvQkv_iI",
+      "episodeNumber": 23,
+      "label": "SpokeIsHere",
+      "text": "Undercover inside the Invisible Mafia (rising from Copper to Iron trim) while Ashswag believes he is in Exile. Trades Wemmbu a Wind Burst I book and Mafia intel in exchange for help recovering elytras from the Zam Empire ruins.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "x9-V64fR9sU",
+      "sourceVideoId": "x9-V64fR9sU",
+      "episodeNumber": 27,
+      "label": "SpokeIsHere",
+      "text": "Protagonist; infiltrator-turned-rebel who uncovers the Spawn Prison, Catacombs, and Pearl Cannon, mines out the Mafia's Stasis Chambers, and chooses to spare ashswagg at the end.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "U7TCIEmotdI",
+      "sourceVideoId": "U7TCIEmotdI",
+      "episodeNumber": 32,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | Spoke (`@Spokeishere`) | Throughout (`00:00:00`–`01:07:27`) | Infiltrates Point Nemo; loses villager & burns main haul; trades remaining loot for Reddoons' base coords. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "U7TCIEmotdI",
+      "sourceVideoId": "U7TCIEmotdI",
+      "episodeNumber": 32,
+      "label": "Spoke (SpokeIsHere)",
+      "text": "- *Motivations:* Revenge against ashswagg for Season 1 (Invisible Mafia) and obsession with becoming the richest player on the Unstable SMP.\n- *Actions & Tactics:* Uses invisibility potions, stays muted on proximity VC, builds a self-contained wall bunker with a map room and escape tunnels, steals incrementally, rigs hoppers under carpets, and burns evidence when cornered.\n- *Equipment:* Invisibility & Fire Resistance potions, diamond/iron armor (kept off while invisible), Ender Chest, Shulker Boxes, Flint & Steel, Riptide Trident (borrowed/used in Armory), Golden Apples.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3BrIBpcl6ps",
+      "sourceVideoId": "3BrIBpcl6ps",
+      "episodeNumber": 35,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `@Spokeishere` | Throughout (`00:00:00`–`01:06:12`) | Raids & blows up Reddoons/Jaron's base; fails to secure Dragon Egg (goes into Reddoons' Ender Chest); vows to keep stalking Reddoons. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3BrIBpcl6ps",
+      "sourceVideoId": "3BrIBpcl6ps",
+      "episodeNumber": 35,
+      "label": "Spoke (SpokeIsHere)",
+      "text": "- *Motivations:* Acquiring the **Dragon Egg** from Reddoons; getting revenge on Yeah_Jaron (from prior/bought-coords history). Tells Mapicc & PlanetLord that Reddoons killed his pet cat \"George\" (`00:19:00`)—which Reddoons later denies (`01:05:05`), noting they've never interacted before.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "aR9APHl0-DY",
+      "sourceVideoId": "aR9APHl0-DY",
+      "episodeNumber": 37,
+      "label": "SpokeIsHere",
+      "text": "POV protagonist. Master infiltrator and base raider. Lives undetected in the Chunk Base for 100 days, builds a hidden bunker behind the cactus farm, siphons farms, sabotages trades, and accidentally blows up the base on Day 99 before escaping on Day 100.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Vhnn_sG7xUk",
+      "sourceVideoId": "Vhnn_sG7xUk",
+      "episodeNumber": 39,
+      "label": "SpokeIsHere",
+      "text": "Antagonist to FlameFrags in this episode. Leads a 10-player army against Flame's base, flees, and later ambushes Flame with a void trap.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IKaPHKQvG7M",
+      "sourceVideoId": "IKaPHKQvG7M",
+      "episodeNumber": 44,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke, \"The Director\" (self-claimed prank persona) | `@Spoke` (`SpokeIsHere`) | Protagonist (POV). Infiltrates BAT's Void Base for ~100 days, sabotages electrical/brewers, steals supplies, kills a spy, impersonates the Director, survives interrogation, and escapes. | Former BAT / District 13 member; antagonist to BAT in this episode. | Alive (escaped) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "faY0qDzcKxg",
+      "sourceVideoId": "faY0qDzcKxg",
+      "episodeNumber": 45,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | `@Spokeishere` | Void Base infiltrator. Caught eating bread, interrogated (`00:28:45`–`00:31:50`), escapes; briefly framed as the Director via a matching chestplate. | Unaffiliated / solo infiltrator. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "09kYLH4QQ24",
+      "sourceVideoId": "09kYLH4QQ24",
+      "episodeNumber": 56,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | Protagonist / POV (`00:00:01`–`00:46:50`) | **Affiliation:** Founder/Leader of Spoke Galactic Kingdom/Empire; allies with Mapicc. **Actions:** Recruits 1,017 players, enforces arbitrary rules, executes dissidents, raids Yeah_Jaron, Horace_Altman, Hannahxxrose/im_a_squid_kid, and MinuteTech's End fortress; flees rebellion. **Motivation:** Revenge, entertainment, proving he isn't \"broke\" or \"useless,\" and later disillusionment with players (\"extinction\"). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MaoQ9nXXIxg",
+      "sourceVideoId": "MaoQ9nXXIxg",
+      "episodeNumber": 63,
+      "label": "SpokeIsHere",
+      "text": "- **Aliases:** Spoke (captions: `Smoke`)\n- **Appearances:** `00:00:00` – `00:37:34` (Protagonist / POV)\n- **Actions & Motivations:** Fleeing his mutinous 1,000-player army while looking for a way to turn the crisis into new power. Uses Leo's emotional attachment to his mountain base to win an alliance.\n- **Equipment:** Riptide Trident (1 durability early on, Trident used in rain later), wind charges, TNT, Blast/Projectile Prot IV chestplate, Happy Ghast, totems.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6skFEOjUros",
+      "sourceVideoId": "6skFEOjUros",
+      "episodeNumber": 65,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | `SpokeIsHere` | Spoke, Mysterious Invisible Player | `@Spokeishere` | `00:00:25`–`00:01:35`, `00:05:00`–`00:06:10`, `00:09:45`–`00:13:10`, `00:27:53`–`00:34:45` | **Deuteragonist / Manipulator.** Hires Flame while invisible to steal potions, fetch a Happy Ghast, and kill the Skull Hounds, then sends him to a mostly-looted Mafia stash. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F06GCUbg1EA",
+      "sourceVideoId": "F06GCUbg1EA",
+      "episodeNumber": 69,
+      "label": "Spoke",
+      "text": "| **Spoke** | `SpokeIsHere` | Spoke | `@Spokeishere` | Throughout (`00:00:00`–`00:47:12`) | Completes BAT trials via manipulation; accepted into BAT; retrieves George Junior. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "941po3HH0fs",
+      "sourceVideoId": "941po3HH0fs",
+      "episodeNumber": 78,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | `Spoke` (`SpokeIsHere`) | POV Protagonist | Discovers/uses invisibility exploit, trolls Jack, raids mountain bunker, haunts Squiddo, saves Jepexx's horse Roxy, fakes truce to kill ApexPoint, destroys exploit machine. | Pranks, raiding griefers, protecting allies, keeping exploit out of others' hands. Teamed with Mapicc (BAT/Leow0ok). | Full armor, trident, Elytra, chunk-overload Shulkers. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wgjRZCbGDjM",
+      "sourceVideoId": "wgjRZCbGDjM",
+      "episodeNumber": 84,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | `@Spoke` (`SpokeIsHere`) | Protagonist (POV). Burns Snowy Village, traps & kills all 12 witnesses across 2 bases + 2 BAT spies, frames The Executive, pays debt to Quackenstein123. | BAT (covertly rogue); ally of Mapicc; indebted to Quackenstein123. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "tIWVas6rjZI",
+      "sourceVideoId": "tIWVas6rjZI",
+      "episodeNumber": 88,
+      "label": "SpokeIsHere",
+      "text": "- **Aliases:** Spoke, Tim Chandler (disguise)\n- **Appearances:** `00:00:00` – `00:58:21` (Protagonist / POV)\n- **Actions & Motivations:** Hunts down B.A.T. spies, infiltrates B.A.T. HQ as Tim Chandler, frames Macaroni Baloney to manipulate JumperWho, and hides the dead spies' Netherite armor at Quackenstein's house.\n- **Equipment:** Trident, wind charges, invisibility potions, Happy Ghast, 100-boat trap supplies, TNT minecarts.\n- **Status:** Alive; directly threatened by Leo.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FET2iLvAeQQ",
+      "sourceVideoId": "FET2iLvAeQQ",
+      "episodeNumber": 90,
+      "label": "SpokeIsHere",
+      "text": "- **Appearances:** `00:27:50` – `00:28:15` (invisible), `00:41:37` – `00:47:45`\n- **Actions:** Breaks Wemmbu out during the escort, then visits solitary confinement to recruit Wemmbu's Orbital Strike Cannon power against LettuceK.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "JzOZVD8z7YM",
+      "sourceVideoId": "JzOZVD8z7YM",
+      "episodeNumber": 93,
+      "label": "SpokeIsHere",
+      "text": "— *Supporting / Jailbreaker*\n- **Actions:** Offers Wemmbu a loyalty deal in solitary, infiltrates the prison, kills two guards, breaks Wemmbu/Zam/Fantst/Baablu out, and ensures no witnesses survive to leak his involvement.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rmaDqwFVD0I",
+      "sourceVideoId": "rmaDqwFVD0I",
+      "episodeNumber": 94,
+      "label": "SpokeIsHere",
+      "text": "— *POV / Protagonist*\n- **Actions:** Surrenders to protect his Family, survives Leo's cake check, infiltrates LAW Prison with Mapicc, stalks Leo, breaks Wemmbu and Zam out of prison, and attempts to assassinate Leo at the Infinity Base.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KgsTBDRttPg",
+      "sourceVideoId": "KgsTBDRttPg",
+      "episodeNumber": 95,
+      "label": "SpokeIsHere",
+      "text": "— *Supporting*\n- **Actions:** Forces Wemmbu to attempt killing Leo in exchange for the End Portal pearl trick; says Wemmbu still owes him a favor.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3WzeGqQIqWA",
+      "sourceVideoId": "3WzeGqQIqWA",
+      "episodeNumber": 98,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | Protagonist / POV (`00:00:00`–`01:03:00`) | **Affiliation:** Duo with Mapicc; allied with PrinceZam. **Actions:** Pulls Mapicc's stasis; fights BAT/Leo; threatens to nuke Capital City; talks down with ParrotX2; tracks Mapicc to Farlands; secretly confronts JamatoP and lets Mapicc/Zam believe Leo killed him. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CaTr9k9nb5E",
+      "sourceVideoId": "CaTr9k9nb5E",
+      "episodeNumber": 99,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | Supporting (`00:54:05`–`01:00:30`) | Threatens to nuke Capital City over Mapicc's disappearance; persuaded by Parrot to stand down. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "65jnkBVYfqA",
+      "sourceVideoId": "65jnkBVYfqA",
+      "episodeNumber": 105,
+      "label": "SpokeIsHere",
+      "text": "- **Motivations:** Revenge on Leow0ok for destroying his home, stalking him, and faking Mapicc's death.\n- **Key Actions:** Rigs and detonates an innocent village; exploits wireless pickaxe TNT and arrow-triangulation glitches; repels LAW stragglers; destroys his own sky base to wipe out Leo's army; triangulates Leo's stasis chamber.\n- **Equipment:** Pickaxe (for wireless glitch), TNT minecarts, cobblestone generator materials, invisibility potions, ender pearls, screenshots/triangulation setup.\n- **Status:** Alive; holds Leo's stasis coordinates.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "spXJwMbHZSw",
+      "sourceVideoId": "spXJwMbHZSw",
+      "episodeNumber": 110,
+      "label": "SpokeIsHere",
+      "text": "Protagonist / POV. Master trapper who baits 1,000 LAW players to his bunker, conceals JumperWho's involvement until forced to confess, builds an emergency counter-railgun, and agrees to ally with JumperWho.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "xDypUdR_8d0",
+      "sourceVideoId": "xDypUdR_8d0",
+      "episodeNumber": 113,
+      "label": "SpokeIsHere",
+      "text": "Protagonist / POV. Master trapper; rescues Jumper's spies, reconciles with MinuteTech, frees Jaden_MAN, pearl-cannons to save Parrot, fights at Northern Council, and voids Leow0ok's stasis.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "m0K2HV50fIM",
+      "sourceVideoId": "m0K2HV50fIM",
+      "episodeNumber": 119,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke, Minecraft Trapper | `@Spokeishere` | Survives multiple NULL ambushes; investigates Mapicc's shield connection; interrogates SirPig_; lures and kills `_1_88_____x` with the Arrow Railgun. | Find missing best friend Mapicc and stop NULL. | Blast-Prot Red Chestplate (gift), Elytra (91 dur.), Arrow Railgun, Mapicc's Shield. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "cVm98BBkQRY",
+      "sourceVideoId": "cVm98BBkQRY",
+      "episodeNumber": 123,
+      "label": "SpokeIsHere",
+      "text": "- **Username / Aliases:** `SpokeIsHere` / `Spoke`\n- **Appearances:** Entire episode (`00:00:00` – `01:17:51`)\n- **Actions & Motivations:** Investigating Mapicc's disappearance 4 weeks prior; retrieves NULL's 100-page book; rescues 5 players below the void; petitions ParrotX2; survives the pearl cannon explosion.\n- **Affiliations:** Allied with JumperWho and B.A.T. spies.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "u21St-Q58GI",
+      "sourceVideoId": "u21St-Q58GI",
+      "episodeNumber": 126,
+      "label": "Spoke (SpokeIsHere)",
+      "text": "- **Username / Aliases:** `SpokeIsHere` (Spoke)\n- **Actor:** Spoke\n- **Appearances:** POV protagonist (`[00:00:00–01:11:29]`)\n- **Actions:** Investigates Mapicc's return and Revenant's book; blasted 12.5 million blocks to the Farlands; negotiates with DevMCchamp; reunites with PlanetLord; ambushes NULL in the darkness biome; interrogates a NULL recruit; descends past bedrock to meet Revenant.\n- **Equipment:** NULL shield, sword named `\"Raina\"` (by JumperWho at `[00:41:15]`), shulkers, ender chest gear, torches, flint-and-steel.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "j7JddsoUH8A",
+      "sourceVideoId": "j7JddsoUH8A",
+      "episodeNumber": 130,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | `Spoke` | POV Protagonist | Leads team north to thwart Jamato, secures Dylan's compass, kills Jamato at anvil (`[01:01:22]`), duels Mapicc, loses all items & enters portal. | Rescuing the 1,000 missing players while hiding his past attempt on Jamato's life. | Armor shredded, Ender chest & items surrendered (`[01:29:06]`). Sent through portal. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FEropZ_Tq7Y",
+      "sourceVideoId": "FEropZ_Tq7Y",
+      "episodeNumber": 135,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke | POV Protagonist (`00:00:02`–`02:48:35`) | Imprisoned in Purgatory; survives Dev's execution, fights in the Gladiator Arena, escapes Solitude, steals a Density V Wind Burst III Mace, exposes JamatoP, and sparks a 1,000-player riot before surrendering to save inmates. Status: Alive (re-imprisoned). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "NT2Is90lFoI",
+      "sourceVideoId": "NT2Is90lFoI",
+      "episodeNumber": 138,
+      "label": "Spoke",
+      "text": "| **Spoke** | `Spokeishere` (`@Spokeishere`) | — | Credited | Credited in video description. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ipEi6kkTIlI",
+      "sourceVideoId": "ipEi6kkTIlI",
+      "episodeNumber": 141,
+      "label": "Spoke",
+      "text": "| **Spoke** | SpokeIsHere | Protagonist (`00:00:00`–`02:06:23`) | Survives the Hunger Games; crafts Sharpness V iron sword *\"Hello World\"*; receives JumperWho's smuggled mace; fakes exile at the pearl cannon to sneak back into Purgatory. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8_Au10osdEo",
+      "sourceVideoId": "8_Au10osdEo",
+      "episodeNumber": 143,
+      "label": "Spoke",
+      "text": "| **Spoke** | SpokeIsHere | Protagonist (`00:00:00`–`02:28:45`) | Operates covertly via lava/dripstone/firework kills; frees Mapicc & JumperWho; survives Orbital Wither Cannon; kills `____Y____` with a mace; imprisons JamatoP and claims leadership of NULL. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ynkhNRpQ9Xc",
+      "sourceVideoId": "ynkhNRpQ9Xc",
+      "episodeNumber": 146,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | Spoke, Commander | `@Spokeishere` | Leads 1,000 NULL soldiers into the End; defeats MinuteTech; builds End Civilization; collects 4 End Crystals; reopens End portal for Overworld invasion. | Conquer the End and Overworld; never be powerless again after Purgatory. | Totem of NULL, Netherite gear, Mace, Ender Pearl Stasis. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "V9HzAdwgf-I",
+      "sourceVideoId": "V9HzAdwgf-I",
+      "episodeNumber": 148,
+      "label": "SpokeIsHere",
+      "text": "Protagonist / POV. Emperor of NULL; conquers the End, invades the Overworld, builds NULL Capital, defeats Jumper's resistance at Veil Company, and sets off for the Underworld.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "lA1ohDqw8XA",
+      "sourceVideoId": "lA1ohDqw8XA",
+      "episodeNumber": 152,
+      "label": "SpokeIsHere",
+      "text": "Protagonist / POV. Descends into the Underworld for *The Tomb*, survives the Citadel trials with Mapicc, learns of Wemmbu's Orbital Strike Cannon from Athenaeum724, and traps Mapicc behind him on exit.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "5hG_nAYEC2g",
+      "sourceVideoId": "5hG_nAYEC2g",
+      "episodeNumber": 154,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | `SpokeIsHere` (\"Spoke\") | Main antagonist; ruler of NULL & End Empire | Wields Enchanted Totem of NULL, Wither cannons, Theseus's Cranium; leaks Wemmbu's coords | Alive; hunting Wemmbu |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IOS7FKtiyxE",
+      "sourceVideoId": "IOS7FKtiyxE",
+      "episodeNumber": 155,
+      "label": "SpokeIsHere",
+      "text": "| **SpokeIsHere** | `SpokeIsHere` (\"Fishbucket\") | Protagonist (anti-hero/villain POV); seeks total server preservation via conquest | Wields Enchanted Totem of NULL, Wither Cannons, Shulker Tracker; captures MinuteTech | Alive; heading to Spawn |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-j9GWjyWpY",
+      "sourceVideoId": "9-j9GWjyWpY",
+      "episodeNumber": 158,
+      "label": "SpokeIsHere",
+      "text": "- *Appearances*: Exit (`[01:26:54]`–`[01:31:12]`)\n- *Actions*: Confronts Parrot at the prison exit, defends the prison, proposes an alliance against Cindercrest.\n- *Motivations*: Consolidate End power and neutralize Cindercrest.\n- *Affiliations*: NULL (leader)",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "y5IdSoHdkgg",
+      "sourceVideoId": "y5IdSoHdkgg",
+      "episodeNumber": 159,
+      "label": "SpokeIsHere",
+      "text": "- *Aliases*: King of the End\n- *Appearances*: Full episode (`[00:00:00]`–`[03:59:22]`)\n- *Actions*: Conquers Farlands, traps Wemmbu, loses and retakes End/Overworld capital, trades with Turtle Civ, builds superweapons, arms Neverworm to overthrow the Monarchs, drives out `4Blaze`.\n- *Motivations*: Win the Cold War arms race against ClownPierce and expand the End Empire.\n- *Affiliations*: NULL (leader), End Empire, Neverworm (ally).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "qvR50Jh7OmU",
+      "sourceVideoId": "qvR50Jh7OmU",
+      "episodeNumber": 162,
+      "label": "SpokeIsHere",
+      "text": "- *Aliases*: King of the End\n- *Appearances*: Full episode (`[00:00:00]`–`[03:57:30]`)\n- *Actions*: Captured by ClownPierce, escapes Overworld prison, joins Galsin's crew, rescues Commander, kills `4Blaze`, prepares Nether invasion.\n- *Affiliations*: NULL / End Empire (leader).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FZcTjE_PdBU",
+      "sourceVideoId": "FZcTjE_PdBU",
+      "episodeNumber": 166,
+      "label": "SpokeIsHere",
+      "text": "- **Username / Aliases:** `SpokeIsHere` / `Spoke`\n- **Appearances:** Entire episode (`00:00:00` – `03:59:40`)\n- **Actions & Motivations:** King of the End; commands NULL and pearl orbitals; rejects TorrinTheTitan's alliance; infiltrates the Nether to destroy its defense machine; breaks Clown's Resistance beacons; prepares to launch NULL's pearl cannons at Nootopia.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

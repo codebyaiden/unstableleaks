@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "JzOZVD8z7YM",
+      "sourceVideoId": "JzOZVD8z7YM",
+      "episodeNumber": 93,
+      "label": "Th3Blurpinstein",
+      "text": "— *Minor / Prisoner*\n- **Actions:** Argues loudly with Lomedy (`[00:30:15]`–`[00:32:00]`), wearing a carved pumpkin.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "2WusTNLmBpE",
+      "sourceVideoId": "2WusTNLmBpE",
+      "episodeNumber": 112,
+      "label": "Th3Blurpinstein",
+      "text": "LAW Prison cellmate wearing an unremovable Jack-o'-Lantern (`00:08:30`–`00:12:27`); informs Parrot of Wemmbu's earlier escape.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPWMMa4XxLs",
+      "sourceVideoId": "YPWMMa4XxLs",
+      "episodeNumber": 115,
+      "label": "Th3Blurpinstein",
+      "text": "Prisoner freed by Flame inside LAW Prison (`00:15:45`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_6ucSC1-7ZI",
+      "sourceVideoId": "_6ucSC1-7ZI",
+      "episodeNumber": 134,
+      "label": "Th3Blurpinstein",
+      "text": "| **Th3Blurpinstein** | — | Minor (Wiki) | Listed on the Wiki as a returning member in this episode (minor/background). |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

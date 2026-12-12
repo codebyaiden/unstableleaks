@@ -1,0 +1,53 @@
+{
+  "references": [
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Willsion",
+      "text": "| **Willsion** | `Willsion` | Willsion | `~00:50:00` | `~01:02:00` | Zam guard (Jungle Prison) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Willsion",
+      "text": "| **Willsion** | `Willsion` | Willsion | `00:51:45` | `01:14:50` | Alive; secretly lived on 4th floor of Leo's HQ |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MTTAHCfE8KY",
+      "sourceVideoId": "MTTAHCfE8KY",
+      "episodeNumber": 59,
+      "label": "Willsion",
+      "text": "| **Willsion** | \"Willie\" / \"Willy\" (auto-caption, `@Willsion`) | Supporting (`00:15:30`–`00:18:50`) | **Affiliation:** Teammate of Spongs. Wears leather armor and a diamond hoe; admits he doesn't like farming and only built the house. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "xxbwmsi4n-U",
+      "sourceVideoId": "xxbwmsi4n-U",
+      "episodeNumber": 61,
+      "label": "Willsion",
+      "text": "- **Aliases:** Willsion (captions: `Willie`, `Billy`)\n- **Appearances:** `00:02:15` – `00:05:30`, `00:09:05` – `00:13:00`, `00:18:20` – `00:25:50`, `00:33:55` – `00:39:35`, `00:46:45` – `00:51:40`\n- **Actions & Motivations:** Spongs's co-leader in the farm war; participates in raids, the cobweb ambush, and loses their farm to TNT dupers.\n- **Status:** Alive (spared).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZVrQRAf5dJg",
+      "sourceVideoId": "ZVrQRAf5dJg",
+      "episodeNumber": 117,
+      "label": "Willsion",
+      "text": "| **Willsion** | Willy | `@Willsion` | Stalks Flame/Lomedy; teaches Lomedy how to build 8 dripstone traps with sorting funnels; leaves after base defense. | Trapping enthusiast; former Great Farm War rival. | Invisibility potions, Netherite gear, trap supplies. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F1awawd96H8",
+      "sourceVideoId": "F1awawd96H8",
+      "episodeNumber": 120,
+      "label": "Willsion",
+      "text": "Mentioned at `00:06:00` as having his loot traded away by Spongs.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

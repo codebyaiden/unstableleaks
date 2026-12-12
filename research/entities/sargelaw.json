@@ -1,0 +1,69 @@
+{
+  "references": [
+    {
+      "episodeId": "s0UdN6baK2c",
+      "sourceVideoId": "s0UdN6baK2c",
+      "episodeNumber": 101,
+      "label": "SargeLAW",
+      "text": "LAW commander (`00:02:10`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Wcgk8gEV334",
+      "sourceVideoId": "Wcgk8gEV334",
+      "episodeNumber": 102,
+      "label": "SargeLAW",
+      "text": "- **Appearances:** `00:51:25` – `01:09:05`\n- **Actions:** Confronts Flame and ManePear to avenge his brother **SargeRaxby**; summons LAW reinforcements; captures Flame and locks him in Curse of Binding copper armor at the temporary LAW compound.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Udk48Sm60yE",
+      "sourceVideoId": "Udk48Sm60yE",
+      "episodeNumber": 106,
+      "label": "SargeLAW",
+      "text": "- **Affiliations:** One of LettuceK's top commanders.\n- **Motivations:** Revenge on Wemmbu for the death of his brother (`SargeRaxby`).\n- **Key Actions:** Ambushes Parrot and Wemmbu at Smuggler's Pass and accepts a 1v1 duel with Wemmbu before invisible shield-swap chaos lets them escape.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "xDypUdR_8d0",
+      "sourceVideoId": "xDypUdR_8d0",
+      "episodeNumber": 113,
+      "label": "SargeLAW",
+      "text": "LAW commander blocked off in the mines by Spoke using obsidian (`00:52:00`–`00:53:40`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "f_aRA-KcTQs",
+      "sourceVideoId": "f_aRA-KcTQs",
+      "episodeNumber": 114,
+      "label": "SargeLAW",
+      "text": "LAW commander fighting to avenge his brother **SargeRaxby** (`00:13:00`–`00:18:50`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TphfLyzVbqQ",
+      "sourceVideoId": "TphfLyzVbqQ",
+      "episodeNumber": 118,
+      "label": "SargeLAW",
+      "text": "| **SargeLAW** | Sarge Law | `SargeLAW` | Leads Law remnants to intercept Parrot's convoy and force his resignation; duped by empty minecarts. | Prevent Parrot from remaining king. | Netherite gear, Law squadron. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UnFIrVKA9Zc",
+      "sourceVideoId": "UnFIrVKA9Zc",
+      "episodeNumber": 137,
+      "label": "SargeLAW",
+      "text": "| **SargeLAW** | `SargeLAW` | — | Leader/survivor of LAW City | Found in the nuked ruins of LAW City (`00:12:53`–`00:14:55`); reveals Parrot destroyed the city after SargeLAW declined to join him. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ljppGDO4HlU",
+      "sourceVideoId": "ljppGDO4HlU",
+      "episodeNumber": 142,
+      "label": "SargeLAW",
+      "text": "| **SargeLAW** | Sarge | Ally (`00:03:20`–`00:09:55`, `00:26:36`) | Provides a signed certificate to access LettuceK's stash; accidentally friendly-fires and triggers an old Parrot trap with TNT minecarts; rebuilds Flame's base. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

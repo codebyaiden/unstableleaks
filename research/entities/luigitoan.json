@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "J0Jj6A72OoE",
+      "sourceVideoId": "J0Jj6A72OoE",
+      "episodeNumber": 5,
+      "label": "LuigiToan",
+      "text": "| **LuigiToan** | `LuigiToan` | LuigiToan | `03:03:40` | `03:05:55` | Alive; Zam Empire member (arrives at finale) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZeTQAuvjFLQ",
+      "sourceVideoId": "ZeTQAuvjFLQ",
+      "episodeNumber": 18,
+      "label": "LuigiToan",
+      "text": "| **LuigiToan** | Ally († Deceased) | Veteran miner and former PrinceZam Empire member; teaches Parrot strip-mining; refuses free diamonds so others can leave first; dreams of the Far Lands; executed by Reddoons on a rigged \"green\" roulette spin (`02:54:30`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "r_zCM4ueMAY",
+      "sourceVideoId": "r_zCM4ueMAY",
+      "episodeNumber": 21,
+      "label": "LuigiToan (deceased)",
+      "text": "Appears through his 34-page journal, detailing his forced recruitment into PrinceZam's Empire, his desire for peace, his connection to CoinMonkey, and his eventual death.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

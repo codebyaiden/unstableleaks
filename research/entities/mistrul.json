@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "pS1bWc29g0Q",
+      "sourceVideoId": "pS1bWc29g0Q",
+      "episodeNumber": 124,
+      "label": "Mistrul",
+      "text": "- **Username / Aliases:** `Mistrul`\n- **Actor:** Mistrul (crediting UU Event Server + Voices)\n- **Appearances:** `[00:34:50–00:45:10]` (referenced throughout from `[00:00:00]`)\n- **Actions:** Lives outside the Mist walls in a massive ice cave; accepts FlameFrags' duel, fights with a Mace (including underwater and attribute-swap stun slams), pressures Lomedy when FlameFrags uses Slow Falling, and lets them escape.\n- **Motivations:** Guards The Mist's secrecy and enforces its no-escape rule; values combat prowess.\n- **Relationships:** Feared leader/enforcer of The Mist; rival/duelist to FlameFrags.\n- **Affiliations:** The Mist Civilization.\n- **Equipment:** Netherite armor, **Mace**, totems (loses 2 pops).\n- **Status Changes:** Survives the duel intact; remains in his ice cave territory.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CM3oAbFG48k",
+      "sourceVideoId": "CM3oAbFG48k",
+      "episodeNumber": 127,
+      "label": "Mistrul †",
+      "text": "- **Username / Aliases:** `Mistrul`\n- **Actor:** Mistrul\n- **Appearances:** `[00:00:55–00:04:45]`, `[00:33:45–00:35:45]`, `[00:54:47–00:55:10]` (includes enemy POV at `[00:04:05]`)\n- **Actions:** Kills FlameFrags' Happy Ghast; commands the Mist swarm; hunts Lomedy; stands over Lomedy's fake grave with his trainer Flowtives; killed in a 1v1 by FlameFrags at `[00:55:10]`.\n- **Status Changes:** **Deceased** (`[00:55:10]`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,61 @@
+{
+  "references": [
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "FerreMC",
+      "text": "| **FerreMC** | `FerreMC` | FerreMC | `00:50:35` | `03:07:20` | Alive; ClownPierce's right-hand man |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_qc8ZF2KyeQ",
+      "sourceVideoId": "_qc8ZF2KyeQ",
+      "episodeNumber": 10,
+      "label": "FerreMC (Ferre)",
+      "text": "ClownPierce's PVP trainer; catches Wemmbu scouting (`00:48:50`) and duels Wemmbu/Eggchan while his tower is bombed (`01:13:30`–`01:22:30`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "FerreMC (FerreMC)",
+      "text": "ClownPierce's Juggernaut/right-hand man; fights prisoners twice (`01:07:22`, `02:09:25`), gets his totem popped both times (`01:12:45`, `02:29:43`), and confiscates TNT minecarts (`02:28:00`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CpNP39w2hEk",
+      "sourceVideoId": "CpNP39w2hEk",
+      "episodeNumber": 26,
+      "label": "FerreMC",
+      "text": "Mafia captain alongside ClownPierce; kidnaps eggchan at a jungle temple, loses his two Gold guards to \"Execute Order 36\", is ransomed for his Density Mace, and leaves to guard the Stasis Chambers.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8UQ6nkR-tXk",
+      "sourceVideoId": "8UQ6nkR-tXk",
+      "episodeNumber": 50,
+      "label": "FerreMC",
+      "text": "Former leader of the Invisible Mafia's Diamond Players; FlameFrags's Round 2 opponent.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "O8ouRPbdDH4",
+      "sourceVideoId": "O8ouRPbdDH4",
+      "episodeNumber": 76,
+      "label": "FerreMC",
+      "text": "| **FerreMC** | Ferre | `FerreMC` | Secondary Antagonist | Clown's right-hand fighter; splits off for fireworks, gets trapped in castle, triggers alarm & Mining Fatigue, kidnapped, interrogated, and released with tracker maps. | Loyal to ClownPierce; second-in-command of Nether guards. | Armor broken by Flame; Elytra taken by Theo/Parrot (replaced later). Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "WgJtDIyF0dA",
+      "sourceVideoId": "WgJtDIyF0dA",
+      "episodeNumber": 77,
+      "label": "FerreMC",
+      "text": "| **FerreMC** | Ferre | `FerreMC` | Secondary Antagonist | Clown's right-hand man; kidnapped from castle, interrogated, secretly tagged with duplicate maps, and released. | Loyal to ClownPierce. | Armor broken, Elytra taken; unknowingly carries tracker maps. Alive. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

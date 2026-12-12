@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "Proton",
+      "text": "Miniature ~15-biome Overworld cell enclosed by `21`-chunk (`~320–350` block) chunk-ban walls, inner obsidian walls, and obsidian spikes; zero natural lava.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "Proton (Redesigned)",
+      "text": "Three color-coded circular cells (**Red**, **Green**, **Blue**) arranged in a ring around an **Obsidian Control Tower** with triple beacons (`00:10:00`, `00:20:30`), curved transfer tunnels, **Skulk-Sensor Solitary Confinement** cells beneath ancient-debris gates (`00:28:10`), and a `200`-block-thick outer wall layered with Baby-Piglin chunk bans (`03:09:10`, `03:25:50`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "FEropZ_Tq7Y",
+      "sourceVideoId": "FEropZ_Tq7Y",
+      "episodeNumber": 135,
+      "label": "Found2",
+      "text": "| **Found2** | Found (`@found2fast`) | Supporting (`01:21:44`–`02:07:40`) | Black Market merchant with invisibility/milk and TNT access; gives Spoke the coded cell book (`food 0000 1 0 0 entrance`) and invisibility potion after Solitude. Status: Alive (imprisoned). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ipEi6kkTIlI",
+      "sourceVideoId": "ipEi6kkTIlI",
+      "episodeNumber": 141,
+      "label": "Found2",
+      "text": "| **Found2** | Found (`@found2fast`) | Ally / Rival (`00:35:52`–`01:14:00`) | Leads a sky-base network; teams up to siege Snow Castle; killed in her sculk maze stash by a JamatoP bounty assassin (`01:13:25`–`01:14:00`). |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

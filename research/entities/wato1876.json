@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "EAzylenTscQ",
+      "sourceVideoId": "EAzylenTscQ",
+      "episodeNumber": 17,
+      "label": "Wato1876",
+      "text": "| **Wato1876** | Escape Room Designer & Proctor (Commissioned by ClownPierce) | `00:15:45` (Diary), `00:34:33` – `00:37:50`, `01:15:31` – `02:02:05` | **Alive** (Suspected by Wemmbu of betraying ClownPierce at `03:06:34`) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "haxHwlvEN5g",
+      "sourceVideoId": "haxHwlvEN5g",
+      "episodeNumber": 20,
+      "label": "Wato1876",
+      "text": "Pragmatic citizen hiding from ClownPierce; teams up with Wemmbu to smuggle ender chests and spy on Jaron.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "Wato1876",
+      "text": "| **Wato1876** | `Wato1876` | Wato | `@Wato1876` | `00:11:35`–`00:14:35`, `00:20:05`–`00:21:10`, `00:25:05`–`00:27:25`, `00:53:15`–`00:54:25` | **Supporting Character.** First citizen recruited; tasked with brewing and hauling XP from Pangi, gets robbed by Pirates, and later resents Wemmbu for failing to recover his gear. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QbDvvN2cBbA",
+      "sourceVideoId": "QbDvvN2cBbA",
+      "episodeNumber": 40,
+      "label": "Wato1876",
+      "text": "is credited in the YouTube description and wiki for technical/redstone builds.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

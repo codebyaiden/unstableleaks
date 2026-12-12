@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Wemmbu's Civilization (\"Wemmbu's Empire\")",
+      "text": "Founded by `Wemmbu` and `eggchan` as a Zam colony (`00:00:50`); expands with `Horace_Altman`, `dylan`, `TheRealSquiddo`, `Dione4K`, `BlockFacts`, `Fantst`, `Spepticle`, `expchan`, and temporarily `ParrotX2`. Destroyed by Zam at `03:27:20`.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Wemmbu's Civilization (~40k blocks from spawn)",
+      "text": "Features the Town Hall, Pumpkin/Villager Farm, Empty Obsidian Vault under the red tulip, Horace's medieval village, and the massive *Attack on Titan* outer wall (`01:57:50`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Wemmbu's Civilization",
+      "text": "Briefly harbors Parrot in exchange for Flycatcher defenses.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Wemmbu's Civilization",
+      "text": "and **Wifies's Remote Jungle Shack** (`02:41:10`–`02:55:10`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

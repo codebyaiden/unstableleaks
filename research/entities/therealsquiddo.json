@@ -1,0 +1,85 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "Squiddo",
+      "text": "| **Squiddo** | `TheRealSquiddo` | Squiddo | `00:08:49` | `00:15:12` *(later mentioned `00:56:52`)* | Alive; Master Builders leader |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "E5jfdzB6RnY",
+      "sourceVideoId": "E5jfdzB6RnY",
+      "episodeNumber": 4,
+      "label": "Squiddo",
+      "text": "| **Squiddo** | `TheRealSquiddo` | Squiddo | `00:25:55` | `00:29:55` | Alive; wooden castle burned down |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "TheRealSquiddo",
+      "text": "| **TheRealSquiddo** | `TheRealSquiddo` | Squiddo | `00:16:00` / `00:20:05` | `00:25:00` | **Chunk Banned** (`00:24:50`) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Squiddo",
+      "text": "| **Squiddo** | `TheRealSquiddo` | Squiddo | `01:07:50` | `~01:10:20` | Alive; freed from prison, joins as citizen |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KyLqZkfv3BU",
+      "sourceVideoId": "KyLqZkfv3BU",
+      "episodeNumber": 11,
+      "label": "TheRealSquiddo (Squiddo)",
+      "text": "Rebuilt her house; owns \"Garlic Hamster\" (`00:12:30`) and sheep \"El Macho\" (`01:32:45`); unknowingly loses the server farm coordinate book to Spoke.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TcEPha03_WE",
+      "sourceVideoId": "TcEPha03_WE",
+      "episodeNumber": 19,
+      "label": "Squiddo",
+      "text": "| **Squiddo** | Ally / Uncertain | Master builder whose builders vanished; unknowingly holds the Mafia trap coordinates inside a cat in her wall; stays behind for an \"anonymous\" building commission (`02:52:35`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "x9-V64fR9sU",
+      "sourceVideoId": "x9-V64fR9sU",
+      "episodeNumber": 27,
+      "label": "TheRealSquiddo (Squiddo)",
+      "text": "Ally who provides Sleepy Nation coordinates before `baconnwaffles0` blows up her castle.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "U7TCIEmotdI",
+      "sourceVideoId": "U7TCIEmotdI",
+      "episodeNumber": 32,
+      "label": "Squiddo",
+      "text": "| **Squiddo** | `TheRealSquiddo` | Squiddo, Squid, Copper | `@Squiddo` | `00:01:04`, `00:02:53`, `00:05:54`, `00:12:19`, `00:15:39`, `00:16:28`, `00:18:02`, `00:23:52`, `00:30:17`, `00:34:05`, `00:36:10`, `00:45:33`, `00:50:14`, `00:57:05`, `00:58:50` | Suspects Point Nemo is compromised; leaves Point Nemo at ashswagg's urging (`00:59:25`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "U7TCIEmotdI",
+      "sourceVideoId": "U7TCIEmotdI",
+      "episodeNumber": 32,
+      "label": "TheRealSquiddo (TheRealSquiddo)",
+      "text": "- *Motivations:* Living quietly with ashswagg at Point Nemo, building aesthetic rooms (Garlic Hamster's habitat), and keeping peace.\n- *Relationships:* Former friend of SpokeIsHere (Season 1 Master Builders), romantic partner of ashswagg.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "941po3HH0fs",
+      "sourceVideoId": "941po3HH0fs",
+      "episodeNumber": 78,
+      "label": "Squiddo",
+      "text": "| **Squiddo** | — | `Squiddo` | Supporting / Target | Haunted by invisible Spoke and Mapicc; framed for attacking ApexPoint/ZeroCycle; house set on fire. | Former affiliate of the server's largest dictatorship (per Spoke). | Base damaged by fire. Alive. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "dcn93cKGs-Y",
+      "sourceVideoId": "dcn93cKGs-Y",
+      "episodeNumber": 57,
+      "label": "Twirps",
+      "text": "| **Twirps** | `@Twirps` | Supporting Antagonist | Member of LettuceK's LAW squad (credited in description). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_cyb2yKhKt4",
+      "sourceVideoId": "_cyb2yKhKt4",
+      "episodeNumber": 80,
+      "label": "Twirps",
+      "text": "Credited in description (`UU event players`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UnFIrVKA9Zc",
+      "sourceVideoId": "UnFIrVKA9Zc",
+      "episodeNumber": 137,
+      "label": "Twirps",
+      "text": "| **Twirps** | `Twirps` (`@Twirps`) | — | Credited participant | Credited in video description. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ym2wmd19S_c",
+      "sourceVideoId": "Ym2wmd19S_c",
+      "episodeNumber": 140,
+      "label": "Twirps",
+      "text": "| **Twirps** | `@Twirps` | Credited / Supporting | Credited in episode description; listed as `Twirps †` on wiki featured creators. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

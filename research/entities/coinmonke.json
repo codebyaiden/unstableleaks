@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "ZeTQAuvjFLQ",
+      "sourceVideoId": "ZeTQAuvjFLQ",
+      "episodeNumber": 18,
+      "label": "CoinMonke",
+      "text": "| **CoinMonke** | Warden / Ally | Mining City's strict warden; refuses to execute Parrot and LuigiToan; blackmailed into aiding the Bank Vault heist; fired by Reddoons; arms the miners for the rebellion and pulls the trio's stasis chambers to save them from ashswagg. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "irwCY0qNEHg",
+      "sourceVideoId": "irwCY0qNEHg",
+      "episodeNumber": 87,
+      "label": "CoinMonke",
+      "text": "| **CoinMonke** | Coin | `@CoinMonkeExtras` | Parrot's old friend. Joins a bandit crew to raid the Tomb, rescued by Parrot/Theo, leads them to the End Station. | Bandit crew (briefly). | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Udk48Sm60yE",
+      "sourceVideoId": "Udk48Sm60yE",
+      "episodeNumber": 106,
+      "label": "CoinMonke",
+      "text": "- **Key Actions:** Supplies Nautili and reveals the smuggler route (King's River -> Smuggler's Pass -> LAW's Graveyard).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "E5jfdzB6RnY",
+      "sourceVideoId": "E5jfdzB6RnY",
+      "episodeNumber": 4,
+      "label": "Merfinn",
+      "text": "| **Merfinn** | `Merfinn` | Merfinn | `00:11:15` | `00:19:15` | Alive; PrinceZam Empire guard |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "J0Jj6A72OoE",
+      "sourceVideoId": "J0Jj6A72OoE",
+      "episodeNumber": 5,
+      "label": "Merffinn",
+      "text": "| **Merffinn** | `Merffinn` | Merffinn | `00:35:50` | `03:05:55` | Alive; Zam Empire guard |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Merffinn",
+      "text": "| **Merffinn** | `Merffinn` | Merffinn | `00:05:30` | `02:49:00` | Zam guard (End #1, Jungle, Volcano, Final Prison) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Merffinn",
+      "text": "| **Merffinn** | `Merffinn` | Merffinn | `01:30:35` | `02:40:30` | Alive; Zam guard who sabotages railgun |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

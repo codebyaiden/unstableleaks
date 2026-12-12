@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "ZBxGfg91HEY",
+      "sourceVideoId": "ZBxGfg91HEY",
+      "episodeNumber": 25,
+      "label": "Quackenstein123",
+      "text": "Mystery Diamond Player seen leaving Rose's destroyed house who gives Spoke and Mapicc `\"Mafia Eyes\"`.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "x9-V64fR9sU",
+      "sourceVideoId": "x9-V64fR9sU",
+      "episodeNumber": 27,
+      "label": "Quackenstein123",
+      "text": "Spoke's IRL father and former coerced Mafia architect (Diamond Player) who built the Stasis Chambers mountain with Rose and provides `\"Mafia Eyes\"`.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

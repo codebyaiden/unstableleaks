@@ -1,0 +1,93 @@
+{
+  "references": [
+    {
+      "episodeId": "zMoihcFz2kY",
+      "sourceVideoId": "zMoihcFz2kY",
+      "episodeNumber": 122,
+      "label": "Shoe Billy (Billy the Butcher)",
+      "text": "- **Username / Aliases:** `Shoe Billy` / `Billy the Butcher`\n- **Appearances:** `00:18:51` – `00:36:55`, `00:42:53` – `00:44:25`\n- **Actions & Motivations:** Theo's former mentor (`00:17:43`); hired by the corrupt police with an elytra (`00:23:27`) to hunt Theo and Parrot; forced to retreat after needing three restocks (`00:36:55`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "O-ipuD6qy1Q",
+      "sourceVideoId": "O-ipuD6qy1Q",
+      "episodeNumber": 125,
+      "label": "ShoeBilly (ShoeBilly_)",
+      "text": "- **Username / Aliases:** `ShoeBilly_` (ShoeBilly)\n- **Actor:** `lahdoh` (per Wiki)\n- **Appearances:** `[00:47:05–00:51:30]`\n- **Actions:** Stalks Parrot and Theo through the wilderness (stealing horses, laying fake ciphers, testing food supplies); ambushes Parrot alone and admits Cindercrest killed the 1,000 Skymore players; forced to flee when Theo ambushes him.\n- **Affiliations:** **Cindercrest** (assassin / squad leader).\n- **Status Changes:** Retreats alive after Theo's counter-ambush.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3Uhv1tJo7gc",
+      "sourceVideoId": "3Uhv1tJo7gc",
+      "episodeNumber": 132,
+      "label": "ShoeBilly_",
+      "text": "| **ShoeBilly_** | ShoeBilly | Cindercrest Commander (`00:05:14`–`00:08:15`) | Cindercrest's other top killer alongside Flame. Participates in the Fort Feather aerial assault. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bP86n9nFoJY",
+      "sourceVideoId": "bP86n9nFoJY",
+      "episodeNumber": 133,
+      "label": "ShoeBilly_",
+      "text": "| **ShoeBilly_** | ShoeBilly | Antagonist (`00:04:32`–`01:03:10`) | Elytra-mace specialist for Cindercrest. Rides Theo's donkey Dingus (`[00:13:20]`) and destroys the Highwater Arrow Cannon after Flame clears the lower artillery. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_hyFGrcVv5U",
+      "sourceVideoId": "_hyFGrcVv5U",
+      "episodeNumber": 136,
+      "label": "ShoeBilly",
+      "text": "| **ShoeBilly** | `ShoeBilly_` | ShoeBilly | Cindercrest warrior | Noted as the only other elytra-mace user besides Wemmbu; duels Wemmbu at Steampunk City (`00:02:26`–`00:05:30`), loses, and mocks Wemmbu for being Arachnid's pawn. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UnFIrVKA9Zc",
+      "sourceVideoId": "UnFIrVKA9Zc",
+      "episodeNumber": 137,
+      "label": "ShoeBilly",
+      "text": "| **ShoeBilly** | `ShoeBilly_` | Shoe Belly | Warrior | Fights at the mountain bridge (`00:07:30`); later attacked by Wemmbu at Steampunk City (`00:39:14`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "NT2Is90lFoI",
+      "sourceVideoId": "NT2Is90lFoI",
+      "episodeNumber": 138,
+      "label": "ShoeBilly",
+      "text": "| **ShoeBilly** | `ShoeBilly_` | — | Cindercrest warrior | Intercepts Parrot's squad during the river retreat (`00:09:10`–`00:13:45`); later drawn away to Highwater by Soldier 73's false intel. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8t8YBu7bdT0",
+      "sourceVideoId": "8t8YBu7bdT0",
+      "episodeNumber": 157,
+      "label": "ShoeBilly",
+      "text": "| **ShoeBilly** | `ShoeBilly` | Prisoner in Inferno | Encountered by Flame's group in Inferno (`[01:04:45]`) | Alive / In Terminus |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZT-k42SC7L0",
+      "sourceVideoId": "ZT-k42SC7L0",
+      "episodeNumber": 160,
+      "label": "ShoeBilly_",
+      "text": "- *Appearances*: `[00:49:42]`–`[00:52:50]`, `[02:04:40]`\n- *Actions*: Debates Flame at Spawn over personal attachments; fights Flame during the Terminus/post-rescue clash.\n- *Affiliations*: Cindercrest.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bHxLy6Qza3M",
+      "sourceVideoId": "bHxLy6Qza3M",
+      "episodeNumber": 161,
+      "label": "ShoeBilly_",
+      "text": "Aids Parrot in rescuing villagers from Highwater City (`[01:42:50]`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "-YEo4K3UcRk",
+      "sourceVideoId": "-YEo4K3UcRk",
+      "episodeNumber": 163,
+      "label": "ShoeBilly_ (Billy)",
+      "text": "- **Username / Aliases:** `ShoeBilly_` / `Shoe Billy` / `Billy`\n- **Appearances:** `00:32:45` – `03:50:44`\n- **Actions & Motivations:** Assassin for hire (`00:48:30`); misses the signal to assassinate Clown (`01:27:26`); captured by Clown in the Mist (`03:31:35`); reveals he was paid by Clown since Capital City (`03:48:30`) and attacks Parrot.\n- **Status Changes:** Defected / exposed as a Nether-paid mercenary.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

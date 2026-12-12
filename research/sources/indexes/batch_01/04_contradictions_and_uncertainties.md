@@ -1,0 +1,8 @@
+# UnstableLeaks — Contradictions, Access Limits & Uncertainties (Batch 1)
+
+1. **Ep 2 Original Upload Deletion:** ParrotX2's original upload of *This Button Destroys the World* (Apr 27, 2024) was deleted/unlisted around August 2026; Batch 1 relies on verified community reupload `XyK-6IF3M50` (and notes `W30sIndEDFk`). A dedicated Wiki page for Ep 2 could not be browsed (`google:browse` policy-denied).
+2. **Ep 1 Publication Date Offset:** YouTube API `publishTime` is `2024-04-22T00:46:10Z` (UTC), whereas the Wiki indexes it as **April 21, 2024** (US timezones). Both are preserved.
+3. **Ep 4 Health Bar Continuity Error:** As documented on the Wiki, Spoke's health bar inconsistently switches between hardcore hearts and regular hearts during *How I Stole 10,356,000 Duped Items*.
+4. **Ep 4 Infobox Status Marker (`Leow0ok`):** The Wiki infobox for Ep 4 marks `Leow0ok` with `†`, reflecting his later canonical death rather than an on-screen death in Ep 4.
+5. **Visual-Only & Caption Limitations:** Transcripts capture spoken dialogue only; exact on-screen chat messages (e.g., Tyrad's death message in Ep 3), coordinate numbers on paper slips (Ep 4), and non-speech audio cues are not directly verifiable without frame-level video inspection. Auto-generated captions occasionally misspell usernames (e.g., "Wamboo"/"Wimoo" for `Wemmbu`, "Mapic"/"Meepic" for `Mapicc`, "Jpex"/"JPEGs" for `Jepexx`, "Jamato"/"Jato" for `JamatoP`), which have been corrected using Wiki records and creator descriptions.
+6. **Wiki `Special:AllPages` Blocked:** `google:browse` returned a block on `Special:AllPages`, and `Episode_Order` truncated after #115; Season 2+ (#116–166+) titles were recovered from Wiki episode navigation tables and targeted searches.

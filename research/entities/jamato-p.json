@@ -1,0 +1,109 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | `JamatoP` | JamatoP | `00:00:00` | `00:59:25` | Alive; severed ties with Spoke |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "s4Qm81fKfyk",
+      "sourceVideoId": "s4Qm81fKfyk",
+      "episodeNumber": 3,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | `JamatoP` | JamatoP | `00:00:33` | `00:01:05` | Alive; later base abandoned |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | `JamatoP` | JamatoP | `00:01:05` | `00:03:50` | Alive; claims he split from Spoke |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TcEPha03_WE",
+      "sourceVideoId": "TcEPha03_WE",
+      "episodeNumber": 19,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | Mentor (Off-screen) | Spoke's exploit mentor; surrendered to ashswagg to protect Spoke, discovered exploits were patched, and escaped The Outpost with one secret Mafia-ending item (`03:46:20`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3WzeGqQIqWA",
+      "sourceVideoId": "3WzeGqQIqWA",
+      "episodeNumber": 98,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | Jamato | Supporting (`00:43:14`–`00:54:25`; `01:02:08` monologue) | **Affiliation:** First-week player / former friend of Spoke. **Actions:** Rescues Mapicc from BAT spies; invites Mapicc and Spoke to leave the server's wars behind; confronts Spoke's ego/manipulation (`00:52:01`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4hJr0kmjKlo",
+      "sourceVideoId": "4hJr0kmjKlo",
+      "episodeNumber": 108,
+      "label": "JamatoP",
+      "text": "OG First Generation player living at -12.5M in the Farlands. Initially guides Wemmbu and Eggchan through the Underworld/Soul Keepers' portal, survives a tower fall via totem, attacks Wemmbu upon realizing the SerpentBound lie, and vanishes instantaneously at the portal without pulling a rod.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "j7JddsoUH8A",
+      "sourceVideoId": "j7JddsoUH8A",
+      "episodeNumber": 130,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | Jamato | `jamatopecan` | Main Antagonist | Revealed alive and as leader of **Null**; blackmails Spoke, tracks rebel camps via Spoke's route, survives/returns after anvil assassination, captures allies & Mapicc, banishes Spoke. | \"Justice\" against griefers/trappers/killers (especially Spoke). Leader of Null. | Full Netherite (repaired at anvil), signed blackmail book. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FEropZ_Tq7Y",
+      "sourceVideoId": "FEropZ_Tq7Y",
+      "episodeNumber": 135,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | Jamato (`@jamatopecan`) | Main Antagonist (`00:24:04`–`02:48:55`) | Spoke's former best friend and secret Warden/Leader of NULL & Purgatory. Executes Vixuality, banishes Spoke to Solitude, and is exposed in front of all prisoners when Spoke knocks him off the watchtower. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ipEi6kkTIlI",
+      "sourceVideoId": "ipEi6kkTIlI",
+      "episodeNumber": 141,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | Purgatory Leader | Main Antagonist (`01:14:35`, `01:31:30`–`02:04:45`) | Runs the Hunger Games; issues bounty books for freedom; confiscates high-tier gear; abducts Mapicc and JumperWho; attempts to exile Spoke. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8_Au10osdEo",
+      "sourceVideoId": "8_Au10osdEo",
+      "episodeNumber": 143,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | `@jamatopecan` | Main Antagonist (`01:56:30`–`02:26:35`) | Built the Orbital Wither Cannon; holds the Totem of NULL after killing the previous leader; nukes Purgatory; kills Mapicc; surrenders after his bluff fails and is imprisoned by Spoke. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ynkhNRpQ9Xc",
+      "sourceVideoId": "ynkhNRpQ9Xc",
+      "episodeNumber": 146,
+      "label": "JamatoP",
+      "text": "| **JamatoP** | Jamato | `JamatoP` | Former NULL leader held in chains by Spoke; sabotages Wither cannon; leaves Crystal #4 and a book for MinuteTech. | Undermine Spoke's control over NULL. | Imprisoned / escaped via stasis/invis. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "V9HzAdwgf-I",
+      "sourceVideoId": "V9HzAdwgf-I",
+      "episodeNumber": 148,
+      "label": "JamatoP",
+      "text": "Spoke's rival from Purgatory; lures Spoke through a trapped maze (`00:27:12`) and warns of Overworld forces uniting against NULL.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "lA1ohDqw8XA",
+      "sourceVideoId": "lA1ohDqw8XA",
+      "episodeNumber": 152,
+      "label": "JamatoP",
+      "text": "& **Wemmbu**: Referenced extensively via *The Tomb*, JamatoP's totem, and the Orbital Strike Cannon.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

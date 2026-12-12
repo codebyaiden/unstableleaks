@@ -1,0 +1,101 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derapchu | `00:28:24` | `00:29:00` | Alive; hired as Wonder Guardian |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "soYelcGVPac",
+      "sourceVideoId": "XyK-6IF3M50",
+      "episodeNumber": 2,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derapchu | `00:34:41` | `00:46:10` | Alive; Wonder Guardian |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derapchu | `00:41:30` | `00:45:00` | Alive *(captured later off-screen before Ep 7)* |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derapchu | `00:32:10` | `03:23:30` | Freed from Atlantis Prison; joins raid team |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derapchu | `00:10:00` | `~00:48:00` | **Missing** after Vault breach (`00:50:50`, `01:16:30`) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "Derapchu (Derapchu)",
+      "text": "Helps craft the first `20` maps (`00:36:22`), accidentally pearls into the wrong cell during the Control Room brawl (`03:02:55`), and escapes (`03:29:40`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TtVKfqquGwA",
+      "sourceVideoId": "TtVKfqquGwA",
+      "episodeNumber": 29,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derap | `@Derapchu` | `00:14:00`–`00:23:00`, `00:47:00`–`00:49:05` | **Supporting Character.** BAT member leading his own mini-team; fights in the prison and helps rescue Parrot at HQ. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "kkd96ca-U2Q",
+      "sourceVideoId": "kkd96ca-U2Q",
+      "episodeNumber": 31,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | Derap | `@Derapchu` | `00:02:20`–`00:03:30`, `00:05:55`–`00:14:15`, `00:20:45`–`00:51:40`, `00:59:18`–`01:02:15` | **Deuteragonist.** Rescues Parrot from the void trap, is strapped to the Wire Trap, loses Cube during a 30-min bathroom break, helps recover the Armory in Redstone Town, fights off 6 Bandits, and detains Cube solo. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4JyJCTNUEAc",
+      "sourceVideoId": "4JyJCTNUEAc",
+      "episodeNumber": 34,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | `Derapchu` | N/A | `@Derapchu` | `00:00:25`, `00:10:35`, `00:14:05` (and BAT raids) | BAT member participating in the hunt and mole check. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QbDvvN2cBbA",
+      "sourceVideoId": "QbDvvN2cBbA",
+      "episodeNumber": 40,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | \"Drapu\"/\"Dabu\"/\"Giraffe\" (ASR) | `@Derapchu` | `00:04:45`–`00:12:25`, `00:21:05`–`00:34:20`, `00:49:00`–`00:54:35` | BAT | Survived; rescued from BAT prison |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IKaPHKQvG7M",
+      "sourceVideoId": "IKaPHKQvG7M",
+      "episodeNumber": 44,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | — | `@Derapchu` | BAT member. Subject of Parrot's loyalty test and blamed by Jumper for Spoke's animal pranks; participates in Spoke's interrogation. | Bounty Assassin Team (BAT). | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "faY0qDzcKxg",
+      "sourceVideoId": "faY0qDzcKxg",
+      "episodeNumber": 45,
+      "label": "Derapchu",
+      "text": "| **Derapchu** | — | `@Derapchu` | BAT member. Tested by Parrot, banished alongside Jumper, trapped in the void box, and rescued onto Sky. | Bounty Assassin Team (BAT). | Alive |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

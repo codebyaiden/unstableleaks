@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "j1cyBXZhqTs",
+      "sourceVideoId": "j1cyBXZhqTs",
+      "episodeNumber": 70,
+      "label": "Sir Pig",
+      "text": "| **Sir Pig** | `SirPig` (or `Sir_Pig`) | N/A | Cast member | `00:29:35`–`00:30:10` | Leader of Capital City; declares war on Boosfer's bandits. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TphfLyzVbqQ",
+      "sourceVideoId": "TphfLyzVbqQ",
+      "episodeNumber": 118,
+      "label": "SirPig_",
+      "text": "| **SirPig_** | Mayor SirPig | `SirPig_` | Confronts Parrot over unpaid taxes; removed as Mayor of Capital City and replaced by Fymada. | Tax collection / greed. | Leaves Capital City (works at Merchant City in Ep #119). **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "m0K2HV50fIM",
+      "sourceVideoId": "m0K2HV50fIM",
+      "episodeNumber": 119,
+      "label": "SirPig_",
+      "text": "| **SirPig_** | Sir Pig | `SirPig_` | Former Capital City mayor now running Merchant City's bounty system; reveals a stranger ordered Spoke's red chestplate; vanishes via stasis and triggers bunker ambush. | Money / coerced or allied with NULL's employer. | Vanishes via fishing rod stasis (`00:52:48`). **Alive (missing).** |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

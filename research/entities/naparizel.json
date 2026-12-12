@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "haxHwlvEN5g",
+      "sourceVideoId": "haxHwlvEN5g",
+      "episodeNumber": 20,
+      "label": "Naparizel",
+      "text": "Former Mining/Capital City escapee living in Skyblock Civilization; joins the End and Capital City scouting missions.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FW095YeIhmU",
+      "sourceVideoId": "FW095YeIhmU",
+      "episodeNumber": 103,
+      "label": "Naparizel (\"Napa\")",
+      "text": "**Deceased** (`00:04:20`) — killed fighting LettuceK's assassins (`SilentinShadow` per wiki) at the banquet hall; leaves his helmet to Parrot.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

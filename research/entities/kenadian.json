@@ -1,0 +1,61 @@
+{
+  "references": [
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Kenadian",
+      "text": "| **Kenadian** | `_Kenadian_` | Kenadian | `02:50:15` | `03:23:30` | Alive; redstone/exploit specialist joining final raid |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "Kenadian (_Kenadian_)",
+      "text": "Original designer of Proton (`02:38:10`); measures the 21-chunk wall (`02:44:41`) and builds the honey-block Ender Pearl Launcher (`02:58:40`) before being stasis-teleported out (`03:06:34`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "Kenadian (_Kenadian_)",
+      "text": "Original designer of Proton (`00:22:50`); builds the honey stasis chamber (`02:15:20`) and makeshift Wither bores (`03:12:50`), destroys Control Room lockdown levers (`03:04:00`), sacrifices the last elytra for Parrot (`03:33:10`), and is rescued via her `\"EPCS BASE\"` stasis (`03:45:40`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "93n-NH9mEL8",
+      "sourceVideoId": "93n-NH9mEL8",
+      "episodeNumber": 16,
+      "label": "Kenadian (_Kenadian_)",
+      "text": "| **Kenadian (`_Kenadian_`)** | Ally / Stasis Operator & Villager Transporter | `00:29:51` – `01:04:00`, `03:05:00` – `03:19:30` | **Alive** (Able to return to Overworld; fled during raid) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "AUcJWUH4d1E",
+      "sourceVideoId": "AUcJWUH4d1E",
+      "episodeNumber": 24,
+      "label": "Kenadian",
+      "text": "Leader of the Farmers. Leads the Capture the Flag victory, provides the 3 Silence-trim templates for Parrot's Diamond-trim bluff, and engineers the Redstone for the bomber raid and prison break.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MXD53PF5nvY",
+      "sourceVideoId": "MXD53PF5nvY",
+      "episodeNumber": 28,
+      "label": "_Kenadian_",
+      "text": "| **_Kenadian_** | `_Kenadian_` | Ken, Canadian (caption typo) | `@Kenadian` | `00:20:50`–`00:31:55`, `00:41:02`–`00:42:55` | **Supporting Character.** Master trap/prison builder coerced into designing and supplying the fortress after Wemmbu threatens to leak her stasis coordinates; briefly taken hostage by Theo before being released. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MXD53PF5nvY",
+      "sourceVideoId": "MXD53PF5nvY",
+      "episodeNumber": 28,
+      "label": "_Kenadian_",
+      "text": "- **Affiliations:** Former District 13 and Invisible Mafia member; builder of the Mafia's Spawn Prison (`00:23:45`, `00:29:11`).\n- **Status Changes:** Stasis-pulled by Wemmbu (`00:20:50`); realizes her stasis coordinates were compromised by Wifies (`00:21:40`); taken hostage by Theo (`00:41:02`) and released unharmed (`00:43:50`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

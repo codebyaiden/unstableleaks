@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "RDsvjW82SRc",
+      "sourceVideoId": "RDsvjW82SRc",
+      "episodeNumber": 49,
+      "label": "AJTHEBOLD",
+      "text": "Tournament host and organizer who sets the 3-totem stasis rules and awards the Elytra.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8UQ6nkR-tXk",
+      "sourceVideoId": "8UQ6nkR-tXk",
+      "episodeNumber": 50,
+      "label": "AJTHEBOLD",
+      "text": "Tournament host.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

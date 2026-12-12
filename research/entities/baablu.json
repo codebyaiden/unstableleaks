@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "93n-NH9mEL8",
+      "sourceVideoId": "93n-NH9mEL8",
+      "episodeNumber": 16,
+      "label": "Baablu",
+      "text": "| **Baablu** | Citizen of End Civilization | `01:21:10` – `01:29:30`, `02:46:15` | **Alive** (Escaped raid) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VBhOumCHKac",
+      "sourceVideoId": "VBhOumCHKac",
+      "episodeNumber": 47,
+      "label": "Baablu",
+      "text": "| **Baablu** | — | `@Baablu` | Minor antagonist. Manipulates Wemmbu into fighting MinuteTech and respawning the dragon, betrays him for Fantst, surrenders at the end and is spared. | Fantst's faction; formerly ParrotX2's End Civilization. | Alive (spared) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FET2iLvAeQQ",
+      "sourceVideoId": "FET2iLvAeQQ",
+      "episodeNumber": 90,
+      "label": "Baablu",
+      "text": "& **Fantst** (`Fantst`, captions: `Fanced`/`Fans`/`Vance`)\n- **Appearances:** `00:05:50` – `00:18:45`, `00:36:40` – `00:40:20`\n- **Actions:** Fellow inmates imprisoned for their Ender Dragon spawn plot; fitted with Curse of Binding pumpkins.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "JzOZVD8z7YM",
+      "sourceVideoId": "JzOZVD8z7YM",
+      "episodeNumber": 93,
+      "label": "Baablu",
+      "text": "& **Fantst** — *Supporting / Prisoners*\n- **Actions:** Participate in SargeRaxby's drills; Baablu smuggles the invisibility potion used in the tunnel breakout.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

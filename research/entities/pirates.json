@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "The Pirates",
+      "text": "Bandits/raiders led by Jaden_MAN, recognizable by their **pirate shields** (blue-patterned shields).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "29tLMMQ6YCc",
+      "sourceVideoId": "29tLMMQ6YCc",
+      "episodeNumber": 33,
+      "label": "The Pirates",
+      "text": "Bandit faction led by **Jaden_MAN** (\"Pirate King\") operating across the Great Sea archipelago. Key members shown: Arcn, loppezz, LettuceK, TheobaldTheBird (defected), plus guards/captains.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

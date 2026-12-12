@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "j1cyBXZhqTs",
+      "sourceVideoId": "j1cyBXZhqTs",
+      "episodeNumber": 70,
+      "label": "Boomie",
+      "text": "| **Boomie** | `boomiee` | Boommy (caption) | `@boomiee` | `00:41:05`–`00:56:35` | Boosfer's teammate; learns Wemmbu's identity and escapes. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QlW3qCTCfK4",
+      "sourceVideoId": "QlW3qCTCfK4",
+      "episodeNumber": 71,
+      "label": "Boomie",
+      "text": "| **Boomie** | `boomiee` | Boommy (caption) | `@boomiee` | `00:41:43`–`00:52:05` | Captured by Rangers; rescued by Parrot & Theo; **killed** by Wemmbu at the treasure site. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "DwlWTKGUBoQ",
+      "sourceVideoId": "DwlWTKGUBoQ",
+      "episodeNumber": 72,
+      "label": "boomie_ (Boomie)",
+      "text": "- **Aliases:** Boommy (ASR)\n- **Actor/Creator:** `@boomiee`\n- **Appearances:** `00:10:55` – `00:16:30`, `00:37:20` – `00:46:40`\n- **Actions:** Imprisoned in The Lobster Cage; freed by Parrot; recaptured as a hostage by Ocean Rangers; rescued again by Parrot; accompanies Parrot to the Sunken Empire.\n- **Motivations:** Escaping captivity and living a peaceful life.\n- **Status Changes:** **Deceased** — killed by the invisible player (Wemmbu) at the Sunken Empire (`00:46:40`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

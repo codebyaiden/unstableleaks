@@ -1,0 +1,45 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "Roshambo",
+      "text": "| **Roshambo** | `roshambogames` | Roshambo | `00:27:12` | `00:29:00` | Alive; hired as Wonder Guardian |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "soYelcGVPac",
+      "sourceVideoId": "XyK-6IF3M50",
+      "episodeNumber": 2,
+      "label": "Roshambo",
+      "text": "| **Roshambo** | `roshambogames` | Roshambo | `00:02:32` | `00:46:10` | Alive; secretly allied with Wemmbu, then helps Parrot build final bunker |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "E5jfdzB6RnY",
+      "sourceVideoId": "E5jfdzB6RnY",
+      "episodeNumber": 4,
+      "label": "Roshambo",
+      "text": "| **Roshambo** | `roshambogames` | Roshambo | `00:01:30` | `01:32:45` | Alive; controls End base & hidden stash |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_qc8ZF2KyeQ",
+      "sourceVideoId": "_qc8ZF2KyeQ",
+      "episodeNumber": 10,
+      "label": "Roshambogames (Ro)",
+      "text": "Hires Wemmbu and Eggchan to bomb Spoke's End Base (`00:08:50`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KyLqZkfv3BU",
+      "sourceVideoId": "KyLqZkfv3BU",
+      "episodeNumber": 11,
+      "label": "Roshambogames (Ro / roshambogames)",
+      "text": "Met at the peaceful Flower Farm (`03:20:55`); confirms he is not planning a war before Ash's invisible operatives blow up the farm.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

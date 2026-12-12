@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "_6ucSC1-7ZI",
+      "sourceVideoId": "_6ucSC1-7ZI",
+      "episodeNumber": 134,
+      "label": "The_BanditKing",
+      "text": "| **The_BanditKing** | Bandit King | Supporting (`00:29:05`–`01:05:15`) | Formerly the richest bottom dweller (intentionally failing missions to stay comfortable); lets Wemmbu/Jaden use his enchantment table and later tends bar at Weave's Drop. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4v_jk0w7wR0",
+      "sourceVideoId": "4v_jk0w7wR0",
+      "episodeNumber": 139,
+      "label": "The_BanditKing",
+      "text": "| **The_BanditKing** | `The_BanditKing` | Bandit King, Banny King | Rival / Temporary guide | Encountered across warden river (`00:29:22`); later captured naked after InfamousJJ & Dione4K broke his armor and stole his enchantment table (`01:31:05`); leads group into evil castle ambush (`01:37:50`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ytm8WiQLNZA",
+      "sourceVideoId": "Ytm8WiQLNZA",
+      "episodeNumber": 150,
+      "label": "The_BanditKing",
+      "text": "Purge survivor who betrays Wemmbu to Arachn1d for a mace (`00:45:10`) and is left cursed by the Thorns machine (`01:26:05`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

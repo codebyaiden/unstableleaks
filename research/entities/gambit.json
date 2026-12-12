@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "YPExvQkv_iI",
+      "sourceVideoId": "YPExvQkv_iI",
+      "episodeNumber": 23,
+      "label": "Gambit (Mace)",
+      "text": "Wemmbu's prized mace—one of the last on the server. Disenchanted and re-enchanted with **Density IV/V** and **Wind Burst I** during training, then surrendered to FlameFrags (destined for ClownPierce).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "Gambit",
+      "text": "Wemmbu's mace, which he keeps hidden in his ender chest when forced to drop his gear (`01:07:10` / Wiki).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

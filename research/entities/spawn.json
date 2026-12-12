@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "09kYLH4QQ24",
+      "sourceVideoId": "09kYLH4QQ24",
+      "episodeNumber": 56,
+      "label": "Spawn",
+      "text": "Shown by Spoke to Mapicc as a griefed, chaotic wasteland following the Mafia's collapse.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4He0k2FSx7Q",
+      "sourceVideoId": "4He0k2FSx7Q",
+      "episodeNumber": 62,
+      "label": "Spawn",
+      "text": "Wither-infested, lava-cast-covered chaos zone.\n- **Capital City:** Major hub led by Reddoons featuring Market Street, the Capital Grand Market Exchange, the Underground Black Market, and the Post Office (code `112`, Platform 50).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

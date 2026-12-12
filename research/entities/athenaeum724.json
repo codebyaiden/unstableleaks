@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "lA1ohDqw8XA",
+      "sourceVideoId": "lA1ohDqw8XA",
+      "episodeNumber": 152,
+      "label": "Athenaeum724",
+      "text": "Leader/guardian of the **Scholars** at the Citadel (`01:03:14`); preserves server history, warns of the coming war and Wemmbu's superweapon (`01:10:21`), and refuses to divulge *The Tomb*.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rRcSULCJcAI",
+      "sourceVideoId": "rRcSULCJcAI",
+      "episodeNumber": 164,
+      "label": "Athenaeum724",
+      "text": "- **Username / Aliases:** `Athenaeum724`\n- **Appearances:** `00:53:00` – `01:01:10`, `01:58:20` – `02:04:20`\n- **Actions & Motivations:** Leader of the **Scholarly Association** at The Citadel; preserves pre-Third Era history; tasks Wemmbu with identifying the Mage of the Deep.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

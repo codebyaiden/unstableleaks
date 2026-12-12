@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Spepticle",
+      "text": "| **Spepticle** | `Spepticle` | SpepticIe | `02:07:20` | `~02:56:00` | Alive; citizen & self-described \"medic\" |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "Spepticle (Spepticle)",
+      "text": "Prisoner; farms `4` ender pearls (`03:01:35`) and is **killed by PrinceZam** (`03:05:10`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CaTr9k9nb5E",
+      "sourceVideoId": "CaTr9k9nb5E",
+      "episodeNumber": 99,
+      "label": "Spepticle",
+      "text": "| **Spepticle** | \"The Owl\" / \"Septicle\" (auto-caption) | Deuteragonist (`00:28:10`–`00:49:40`) | **Affiliation:** High-ranking LAW insider (secretly Parrot's ally). **Actions:** Guides Parrot to qualify; leaks Wemmbu's escape; serves as debate commentator; **takes the fall for Jackman102's murder and is executed by LettuceK** (`00:49:40`). **Status:** Deceased (†). |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "Pangi (Pangi)",
+      "text": "Former Zam guard; loses 1 totem to Wemmbu's trap (`00:08:12`) and is later **chunk-banned** walking through Zam's Nether portal (`01:16:33`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "haxHwlvEN5g",
+      "sourceVideoId": "haxHwlvEN5g",
+      "episodeNumber": 20,
+      "label": "Pangi",
+      "text": "Cheerful, naive citizen and builder who befriends Wemmbu, builds a massive drowned farm, and leaves the civilization before the final meeting.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "Pangi",
+      "text": "| **Pangi** | `Pangi` | Pangi | Pangi | `00:16:15`–`00:20:05`, `00:54:40`–`00:56:30` | **Supporting Character.** Former officer of PrinceZam guarding Zam's forest retirement home; gives Wemmbu half of Zam's XP stash and advises him against empire hubris. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

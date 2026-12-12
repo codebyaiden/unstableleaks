@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "4He0k2FSx7Q",
+      "sourceVideoId": "4He0k2FSx7Q",
+      "episodeNumber": 62,
+      "label": "Dragon_MC",
+      "text": "- **Appearances:** `00:15:50` – `00:17:00`\n- **Actions & Motivations:** Smuggled from spawn to Capital City (arriving 25 minutes late while eating chocolate brownies).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "iH-skNpydl4",
+      "sourceVideoId": "iH-skNpydl4",
+      "episodeNumber": 67,
+      "label": "DragonMC_",
+      "text": "| **DragonMC_** | `DragonMC_` | Dragon | `@dragon_mc_` | `00:00:45`–`00:01:40` | **Minor Character.** Gives Parrot Verda's first book in Capital City's potion shop (mentioned as owed 10% at `00:54:40`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "DwlWTKGUBoQ",
+      "sourceVideoId": "DwlWTKGUBoQ",
+      "episodeNumber": 72,
+      "label": "DragonMC_",
+      "text": "Gives Parrot and Theo the book and lodestone compass at the start.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TphfLyzVbqQ",
+      "sourceVideoId": "TphfLyzVbqQ",
+      "episodeNumber": 118,
+      "label": "DragonMC",
+      "text": "| **DragonMC__** | Dragon | `@dragon_mc_` | Reunites with Parrot at old potion shop; hosts the royal horse-taming ceremony. | Capital City citizen. | **Alive.** |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

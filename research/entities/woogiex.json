@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Woogiex",
+      "text": "| **Woogiex** | `Woogiex` | Woogie | `00:05:30` | `~00:14:55` | Zam guard (End #1) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Woogiex",
+      "text": "| **Woogiex** | `Woogiex` | Woogie | `00:10:00` | `03:08:15` | Alive; Leo's bounty hunter |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

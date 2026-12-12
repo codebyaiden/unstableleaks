@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "j1cyBXZhqTs",
+      "sourceVideoId": "j1cyBXZhqTs",
+      "episodeNumber": 70,
+      "label": "Salvationism",
+      "text": "| **Salvationism** | `Salvationism` | Sal | Cast member | `00:11:48`–`00:14:25`, `00:30:05`–`00:49:25` | Leader/Commander of Capital City Guard Force. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ex9FC7A-A1I",
+      "sourceVideoId": "ex9FC7A-A1I",
+      "episodeNumber": 73,
+      "label": "Salvationism",
+      "text": "- **Role:** Capital City guard captain\n- **Appearances:** `00:05:30` – `00:41:15`\n- **Actions:** Fights End bandits alongside Wemmbu; leads Capital City guards in the raid on Flame's base; designs the World Eater desert void trap.\n- **Status Changes:** **Deceased** — killed by FlameFrags during the desert trap battle (`00:38:00` – `00:41:15`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

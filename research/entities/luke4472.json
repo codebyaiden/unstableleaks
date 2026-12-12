@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "4tc58Z2iO8g",
+      "sourceVideoId": "4tc58Z2iO8g",
+      "episodeNumber": 68,
+      "label": "Luke4472",
+      "text": "| **Luke4472** | `Luke4472` | Luke | Played by `LettuceK` | `00:35:45`–`01:08:25` | Rescued from Skullhound Bandits; leads FlameFrags to MinuteTech in the End. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "zCqJWe1dczo",
+      "sourceVideoId": "zCqJWe1dczo",
+      "episodeNumber": 89,
+      "label": "Luke4472",
+      "text": "- **Appearances:** `00:03:01` – `00:04:00`\n- **Actions & Motivations:** Warns Flame about the Northern Council meeting and advises him to run.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

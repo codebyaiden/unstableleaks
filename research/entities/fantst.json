@@ -1,0 +1,69 @@
+{
+  "references": [
+    {
+      "episodeId": "soYelcGVPac",
+      "sourceVideoId": "XyK-6IF3M50",
+      "episodeNumber": 2,
+      "label": "Fantst",
+      "text": "| **Fantst** | `Fantst` | Fantst | `00:12:45` | `00:14:20` | Alive; Wonder Guardian who leaves after Statue Wonder falls |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Fantst",
+      "text": "| **Fantst** | `Fantst` | Fantst | `01:13:20` | `01:58:55` | **Chunk Banned** (`01:58:50`) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Fantst",
+      "text": "| **Fantst** | `Fantst` | Fantst | `01:57:15` | `02:11:30` | Freed from Snow Globe; **re-chunk-banned himself** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Fantst",
+      "text": "| **Fantst** | `Fantst` | Fantst | `01:50:30` | `~02:56:00` | Alive; freed from self-chunk-ban, joins colony |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "93n-NH9mEL8",
+      "sourceVideoId": "93n-NH9mEL8",
+      "episodeNumber": 16,
+      "label": "Fantst",
+      "text": "| **Fantst** | Citizen of End Civilization | `02:25:54`, `02:46:40`, `03:14:35`, `03:20:20` | **Alive** (Escaped raid) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8bvsM_u1Lh0",
+      "sourceVideoId": "8bvsM_u1Lh0",
+      "episodeNumber": 43,
+      "label": "Fantst",
+      "text": "| **Fantst** | \"Fans\"/\"Fanta\" (ASR) | `@Fantst` | `00:02:20`–`00:09:05`, `00:22:30`–`00:27:55` | Ice Mountain Invaders (Leader) | Survived (escaped via stasis chamber after blowing up the Ice Mountain) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VBhOumCHKac",
+      "sourceVideoId": "VBhOumCHKac",
+      "episodeNumber": 47,
+      "label": "Fantst",
+      "text": "| **Fantst** | — | `@Fantst` | Main antagonist of the Power Arc's climax. Previously blew up Ice Mountain; leads Baablu's team to dupe Ender Dragons and destroy Spawn; flees when defeated (`00:40:30`–`00:41:45`). | Fantst's team; enemy of Wemmbu & Loppezz. | Alive (fled) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8cUugaivbew",
+      "sourceVideoId": "8cUugaivbew",
+      "episodeNumber": 79,
+      "label": "Fantst",
+      "text": "| **Fantst** | — | `Fantst` | Supporting Ally | Chats with Wemmbu at The Hot Hog restaurant before LAW arrives. | Friendly with Wemmbu. | Alive. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

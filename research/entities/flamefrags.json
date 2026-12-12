@@ -1,0 +1,517 @@
+{
+  "references": [
+    {
+      "episodeId": "E5jfdzB6RnY",
+      "sourceVideoId": "E5jfdzB6RnY",
+      "episodeNumber": 4,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | FlameFragsMC | `00:11:15` | `00:19:15` | Alive; PrinceZam Empire guard (debut) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | FlameFragsMC | `~00:50:00` | `02:24:00` | Zam guard (Jungle, Nether Volcano, End #1) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | FlameFragsMC | `00:04:15` *(brief)* / `00:06:40` | `03:20:35` | Alive; Zam's enforcer hunting Wemmbu |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3N712OoF_FY",
+      "sourceVideoId": "3N712OoF_FY",
+      "episodeNumber": 13,
+      "label": "FlameFrags (FlameFragsMC)",
+      "text": "Zam Empire's top fighter; defeats Ro with a wooden sword (`01:03:20`), duels Wemmbu (`01:06:55`), leads the counter-raid, and defeats ManePear (`02:46:21`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPExvQkv_iI",
+      "sourceVideoId": "YPExvQkv_iI",
+      "episodeNumber": 23,
+      "label": "FlameFrags (Main Antagonist of Episode)",
+      "text": "Revealed to be the mace-less Diamond-trim Mafia player. Former sparring partner of ManePear; fights to survive, counters maces with Slow Falling arrows and the umbrella method, and extorts Gambit from Wemmbu on behalf of ClownPierce.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VKAJNHx40xQ",
+      "sourceVideoId": "VKAJNHx40xQ",
+      "episodeNumber": 38,
+      "label": "FlameFrags",
+      "text": "Legendary PvPer living near spawn. Fights Wemmbu's Elytra-mace style with sword/cobweb PvP and invents/uses the Slow Falling counter mid-duel to force a stalemate.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Vhnn_sG7xUk",
+      "sourceVideoId": "Vhnn_sG7xUk",
+      "episodeNumber": 39,
+      "label": "FlameFrags",
+      "text": "POV protagonist. Master sword/cobweb PvPer pursuing full enchanted Netherite armor and totems to become \"immortal.\" Acquires a maxed Netherite helmet, Netherite boots, and 2 totems (1 popped vs. BAT, 1 popped vs. Wemmbu).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UJyBjBXaiZI",
+      "sourceVideoId": "UJyBjBXaiZI",
+      "episodeNumber": 41,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame, \"Self-proclaimed Immortal\" | `@FlameFragsMC` | `00:00:00`–`00:36:42` (POV) | Solo | Survived 1,000 TNT trap; eliminated Razor's team |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KSam6yqbA-s",
+      "sourceVideoId": "KSam6yqbA-s",
+      "episodeNumber": 46,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `@FlameFrags` | Protagonist (POV). Hunts the Toxic Clan across 6 bases, defeats T0X1N & 6 commanders in a 1v7, clutches a 300-block Wind Charging trap, rescues Ashen. | Solo player; owner of Ashen. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "E3lN0tAufX4",
+      "sourceVideoId": "E3lN0tAufX4",
+      "episodeNumber": 48,
+      "label": "FlameFrags",
+      "text": "POV protagonist. Solo PvP master who wipes out the Toxic Civilization using melee, cobwebs, Slow Falling arrows, TNT dupers, and (temporarily) a gifted mace. Refuses to keep the mace after VENOM's death.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "RDsvjW82SRc",
+      "sourceVideoId": "RDsvjW82SRc",
+      "episodeNumber": 49,
+      "label": "FlameFrags",
+      "text": "Wemmbu's primary rival and Grand Finals opponent. Wins the tournament.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8UQ6nkR-tXk",
+      "sourceVideoId": "8UQ6nkR-tXk",
+      "episodeNumber": 50,
+      "label": "FlameFrags",
+      "text": "POV protagonist and tournament champion. Defeats an unnamed Round 1 opponent, FerreMC, TheobaldTheBird, and Wemmbu.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "-WtYNyJlGbI",
+      "sourceVideoId": "-WtYNyJlGbI",
+      "episodeNumber": 52,
+      "label": "FlameFrags",
+      "text": "— *POV / Protagonist*\n- **Actions:** Investigates Jaden's disappearance, tails LettuceK, eavesdrops on LAW, bargains with Leow0ok (1 stack XP + IOU, then another stack XP) to learn crossbow-carting and stage a fake surrender, raids LAW's auction, chases LAW across their pearl cannon destination, and rescues Jaden_MAN.\n- **Motivations:** Loyal to his best friend Jaden_MAN; refuses to abandon him despite LAW's warnings.\n- **Equipment:** Netherite gear, invisibility potions, totems, crossbow, rails, TNT minecarts, flint and steel, ender pearls.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "kpUHhYpHolg",
+      "sourceVideoId": "kpUHhYpHolg",
+      "episodeNumber": 54,
+      "label": "FlameFrags",
+      "text": "— *Antagonist turned Temporary Ally*\n- **Actions:** Hunts Wemmbu with The Avengers, betrays his own team at the Ice Spikes when they break formation, and tosses Wemmbu's mace back out of spite.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "7WMdry6jMxA",
+      "sourceVideoId": "7WMdry6jMxA",
+      "episodeNumber": 55,
+      "label": "FlameFrags",
+      "text": "— *POV / Protagonist*\n- **Actions:** Reluctantly joins Jaden's Avengers, leaves his stasis in Jaden's hands, fakes a dupe glitch to take Wemmbu's mace from Sharpness, betrays The Avengers at the Ice Spikes, teams briefly with Wemmbu, returns the mace, and gets teleported by Jaden's stasis pull.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "dcn93cKGs-Y",
+      "sourceVideoId": "dcn93cKGs-Y",
+      "episodeNumber": 57,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | Protagonist / POV (`00:00:00`–`00:35:10`) | **Affiliation:** Solo. **Actions:** Escapes void trap, helps Jaden get netherite, survives TNT minecarts, a Wither, a dripstone/TNT trap, two Wardens, and Slow Falling; forces LettuceK to retreat. **Status:** Alive; armor broken down to diamond, betrayed by Jaden_MAN. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MTTAHCfE8KY",
+      "sourceVideoId": "MTTAHCfE8KY",
+      "episodeNumber": 59,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | Protagonist / POV (`00:00:00`–`00:33:15`) | **Affiliation:** Allied with Lomedy. **Actions:** Refuses Jaden's offer, kills pirates, rebuilds base with Lomedy, invisibly griefs Spongs' farm for Slow Falling arrows, defeats Jaden at the Pirate Islands. **Status:** Alive; base restored, cuts ties with Jaden permanently. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "xxbwmsi4n-U",
+      "sourceVideoId": "xxbwmsi4n-U",
+      "episodeNumber": 61,
+      "label": "FlameFrags",
+      "text": "- **Appearances:** `00:00:00` – `00:52:58` (Protagonist / POV)\n- **Actions & Motivations:** Hired mercenary seeking a maxed-out god horse. Adapts to the Farmer Code with traps and hoes before escalating to TNT dupers to avenge Lomedy's destroyed farm.\n- **Equipment:** Leather armor, hoes (including Netherite Hoe), TNT traps, ender pearls; receives the maxed-out god horse at the end.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "oBZ7ydMaQis",
+      "sourceVideoId": "oBZ7ydMaQis",
+      "episodeNumber": 64,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Flame, Immortal Demon | `@FlameFragsMC` | `00:25:00`–`00:35:45` | **Main Rival / Antagonist.** Holds the title of strongest player; ambushed by Wemmbu's orbital strikes in an Ancient City, loses his chestplate, and retreats. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6skFEOjUros",
+      "sourceVideoId": "6skFEOjUros",
+      "episodeNumber": 65,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Flame, Immortal Demon | `@FlameFragsMC` | Throughout (`00:00:00`–`00:57:45`) | **Protagonist / POV.** Runs quests for Spoke to re-gear; defeats the Skull Hounds 1v3; loses to Wemmbu's orbital strike cannons and loses his Mafia chestplate. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "1zaoCECm97o",
+      "sourceVideoId": "1zaoCECm97o",
+      "episodeNumber": 66,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Flame, Immortal Demon | `@FlameFragsMC` | Throughout (`00:00:00`–`00:28:35`) | **Protagonist / POV.** Rebuilds from iron armor in a mesa base, builds a 300-wolf teleportation army, wipes out the bandits for full netherite, and learns Wemmbu is \"dead.\" |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4tc58Z2iO8g",
+      "sourceVideoId": "4tc58Z2iO8g",
+      "episodeNumber": 68,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Flame, \"Immortal Demon\" | `@FlameFragsMC` | Throughout (`00:00:00`–`01:09:49`) | Hunts for Wemmbu; rescues Luke4472; duels MinuteTech; meets Boosfer. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F06GCUbg1EA",
+      "sourceVideoId": "F06GCUbg1EA",
+      "episodeNumber": 69,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Flame | `@FlameFragsMC` | `00:18:45`–`00:19:35`, `00:21:40`–`00:22:15`, `00:25:50`–`00:28:25`, `00:32:25`–`00:34:20`, `00:35:45`–`00:41:30` | Manipulated into doing Spoke's missions; survives Wemmbu's Orbital Strike Cannons. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ex9FC7A-A1I",
+      "sourceVideoId": "ex9FC7A-A1I",
+      "episodeNumber": 73,
+      "label": "FlameFrags",
+      "text": "- **Actor/Creator:** `@FlameFragsMC`\n- **Appearances:** `00:02:35` – `00:04:20`, `00:18:05` – `00:51:43`\n- **Actions:** Trades potion mats for ender pearls with an incognito Wemmbu; defends his base and slaughters Capital City guards; survives the desert void trap and wipes Salvationism's ~30-guard army; turns on Boosfer after realizing he is being stalled.\n- **Motivations:** Learn what actually happened to Wemmbu and settle their rivalry.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "1lbv8ts49C4",
+      "sourceVideoId": "1lbv8ts49C4",
+      "episodeNumber": 74,
+      "label": "FlameFrags",
+      "text": "- **Aliases:** The Immortal Demon (referenced by ParrotX2)\n- **Appearances:** Throughout (`00:00:00` – `01:00:38`)\n- **Actions:** Agrees to Boosfer's deal to learn what happened to Wemmbu; trades shulker shells for pearls with incognito Wemmbu; defends Boosfer at base; retrieves helmet/potions from ParrotX2; digs bedrock escape tunnel and attempts triple neo; survives desert void trap and wipes ~30 Capital City guards; duels Wemmbu; chases Boosfer into the escape tunnel.\n- **Motivations:** Uncover the truth behind Wemmbu's rumored death and get a rematch.\n- **Equipment:** Diamond/Netherite combat gear, cobwebs, potions, ender pearls, Parrot's Unbreaking III diamond helmet.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "O8ouRPbdDH4",
+      "sourceVideoId": "O8ouRPbdDH4",
+      "episodeNumber": 76,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `FlameFrags` (`FlameFragsMC`) | POV Protagonist | Raids Nether outpost, kills 2 guards & General Chungus, helps kidnap FerreMC, betrays Parrot/Theo to Clown, then switches sides and solos Clown's army. | Wants to know if Wemmbu is truly dead so he can get his rematch. Solo / temporary contractor with Parrot & Theo. | Diamond/Netherite gear, potions, Elytra, Clown guard shield disguise. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "WgJtDIyF0dA",
+      "sourceVideoId": "WgJtDIyF0dA",
+      "episodeNumber": 77,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `FlameFragsMC` | Tritagonist / Foil | Attacks Parrot over shield, burns shopkeeper's apple, helps kidnap Ferre, overhears Parrot & betrays him to Clown, then switches sides to fight Clown's army and proposes the Tomb deal. | Seeks truth about Wemmbu for a rematch. | Netherite/Diamond gear, potions. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8cUugaivbew",
+      "sourceVideoId": "8cUugaivbew",
+      "episodeNumber": 79,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `FlameFragsMC` | Mentioned | Expected by Parrot and Theo to arrive at the courtroom trap (`[00:41:55]`), but never shows up. | Seeking Wemmbu (per Ep #76/#77). | Offscreen. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_cyb2yKhKt4",
+      "sourceVideoId": "_cyb2yKhKt4",
+      "episodeNumber": 80,
+      "label": "FlameFrags",
+      "text": "POV protagonist (\"The Immortal Demon\"). Rejects LAW's 2-week jail ultimatum, infiltrates their base, steals their shipment, and defeats their army solo.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "K8W0J7SzuZ8",
+      "sourceVideoId": "K8W0J7SzuZ8",
+      "episodeNumber": 81,
+      "label": "FlameFrags",
+      "text": "Hires Parrot in exchange for the Tomb of the Mafia info; builds the 1,000,000-block-out obsidian dome trap.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "BjNNkG4YlZY",
+      "sourceVideoId": "BjNNkG4YlZY",
+      "episodeNumber": 82,
+      "label": "FlameFrags",
+      "text": "Waiting inside the obsidian dome trap; forces Wemmbu into an immediate rematch at the episode's end.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rDMwg4wtbjs",
+      "sourceVideoId": "rDMwg4wtbjs",
+      "episodeNumber": 83,
+      "label": "FlameFrags",
+      "text": "POV protagonist. Exposes Wemmbu with ParrotX2, burns his Orbital Dog Cannon against LAW, and reluctantly teams up with Wemmbu to end LAW's interference.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YCxuX6G7FcA",
+      "sourceVideoId": "YCxuX6G7FcA",
+      "episodeNumber": 85,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `@FlameFrags` | Protagonist (POV). Fights 1,000 LAW players alongside Wemmbu, temporarily uses elytra/mace, then defeats Wemmbu in their 1v1 rematch. | Rival of Wemmbu; enemy of LAW. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YFmakMh8sWU",
+      "sourceVideoId": "YFmakMh8sWU",
+      "episodeNumber": 86,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `@FlameFragsMC` | Co-protagonist & rival. Forces Wemmbu into 1v1, teams up against LAW, wins final 1v1. | Rival of Wemmbu. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "zCqJWe1dczo",
+      "sourceVideoId": "zCqJWe1dczo",
+      "episodeNumber": 89,
+      "label": "FlameFrags",
+      "text": "- **Aliases:** The Immortal Demon\n- **Appearances:** `00:00:00` – `00:44:30` (Protagonist / POV)\n- **Actions & Motivations:** Fights to defend his identity and reputation against LAW's exile order, rescues Lomedy, and endures a 100+ player Warden-and-Weakness ambush before entering self-imposed training exile.\n- **Equipment:** Netherite armor, sword, TNT minecarts, dripstone, wolf-summoning fishing rod rig.\n- **Status:** Alive; exiled (Training Arc begins).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IfLcuflwJVc",
+      "sourceVideoId": "IfLcuflwJVc",
+      "episodeNumber": 92,
+      "label": "FlameFrags",
+      "text": "— *POV / Protagonist*\n- **Actions:** Escapes Ace's initial ambush, takes refuge at Lomedy's farm, invents the pearl + wind charge movement combo, loots breeze rods from a Trial Chamber, duels Ace, fails to hold off LAW's slow-falling army, and sets out on his Training Arc.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_486dPklBLU",
+      "sourceVideoId": "_486dPklBLU",
+      "episodeNumber": 96,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Invisible Guy | Protagonist / POV (`00:00:00`–`01:02:05`) | **Affiliation:** Solo; infiltrates Swight's mercenary class. **Actions:** Uses invisibility, generic netherite, and a voice changer to hide from Swight; sandbags early drills; recovers bandit stash; recovers stolen shulker; wins 1v2 vs elite bandits. **Motivation:** Master Sword & Shield PvP and stop LAW from killing him. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "GbOiO6aNz5A",
+      "sourceVideoId": "GbOiO6aNz5A",
+      "episodeNumber": 100,
+      "label": "FlameFrags",
+      "text": "- **Aliases:** The Immortal Demon, \"Invis Guy\" (while disguised)\n- **Appearances:** Throughout (`00:00:00` – `00:59:58`)\n- **Actions:** Wins Swight's tournament incognito; trains in Shield PvP and bow boosting; helps defend the mountain civilization and raid the bandit glass dome without taking kill credit; survives armor-stand dripstone trap; exposed by LAW/Swight; duels Swight to a stalemate and trades the bandit vault for his escape.\n- **Motivations:** Master Shield PvP to defeat LAW and overcome his exile.\n- **Equipment:** Invisibility potions, voice changer, Punch II bow, sword, shield, cobwebs, TNT minecarts, diamond/Netherite gear.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Wcgk8gEV334",
+      "sourceVideoId": "Wcgk8gEV334",
+      "episodeNumber": 102,
+      "label": "FlameFrags",
+      "text": "- **Aliases:** The Immortal Demon, \"Little Bro\" (by ManePear)\n- **Appearances:** Throughout (`00:00:00` – `01:33:49`)\n- **Actions:** Finds ManePear; learns Spear basics and cooldown-skipping; wipes a stacked team's base; blows cover in town and helps destroy it; captured by SargeLAW; escapes Curse of Binding prison with ManePear; wipes LAW's compound army with Explo Carting and raids their vault.\n- **Equipment:** Spear (`Accurate Spears` mod), Sword, Shield, Crossbow/Bow, TNT minecarts, Rails, Curse of Binding Copper Armor (temporary).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "D7hmj_cT-Qk",
+      "sourceVideoId": "D7hmj_cT-Qk",
+      "episodeNumber": 104,
+      "label": "FlameFrags",
+      "text": "- **Motivations:** Restore his reputation after repeated humiliations by The LAW; become a complete Combat Master (and eventually Combat Grandmaster) by mastering every PvP weapon.\n- **Key Actions:** Convinces ItzRealMe to train him by promising to destroy The LAW; passes the 4-weapon totem-pop test; learns ground mace combos and the Zone; repels a LAW squad solo without speaking; defeats ItzRealMe 3–2 in pops without a mace using Slow Falling arrows and a bluff.\n- **Equipment:** Netherite armor, sword (notes accidentally carrying a non-KB sword in past fights), spear, crossbow + TNT minecarts, wind charges, ender pearls, totems, Lomedy's mace (temporarily confiscated by ItzRealMe and returned), 4 Arrows of Slow Falling.\n- **Status:** Alive; significantly stronger in ground mace combat and mental focus (\"the Zone\").",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4hJr0kmjKlo",
+      "sourceVideoId": "4hJr0kmjKlo",
+      "episodeNumber": 108,
+      "label": "FlameFrags",
+      "text": "Appears briefly at the orbital platform in full netherite with god apples; threatens Wemmbu and Eggchan over past conflicts before stasising away.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "AjhaNdGsoFE",
+      "sourceVideoId": "AjhaNdGsoFE",
+      "episodeNumber": 109,
+      "label": "FlameFrags",
+      "text": "Protagonist / POV. Exiled from LAW territory after killing 1,000 players; seeks to counter LAW's weakness-potion spam by mastering TNT Minecart PvP. Defeats TheG0DofWar in a fair rematch and spares him.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "f_aRA-KcTQs",
+      "sourceVideoId": "f_aRA-KcTQs",
+      "episodeNumber": 114,
+      "label": "FlameFrags",
+      "text": "Wemmbu's uneasy ally during the raid and war; clashes with Wemmbu afterward when attacking Jaden_MAN for Lomedy's mace (`01:42:55`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPWMMa4XxLs",
+      "sourceVideoId": "YPWMMa4XxLs",
+      "episodeNumber": 115,
+      "label": "FlameFrags",
+      "text": "Protagonist / POV. Combat master returning from 7-month exile; storms LAW Prison, wields Spear + Mace at Northern Council, clashes with Jaden_MAN over Lomedy's mace, and reconciles with Lomedy.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZVrQRAf5dJg",
+      "sourceVideoId": "ZVrQRAf5dJg",
+      "episodeNumber": 117,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame, Flamey, Combat Master | `@FlameFragsMC` | Rebuilds base with Law's help; defeats bandits via cart PvP; defends base with spear/mace and wolf machine; vows to become Combat Grandmaster. | Self-improvement to Combat Grandmaster without turning evil. | Netherite armor, Spear, Mace, TNT Minecarts, Wolf-linked Fishing Rod. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F1awawd96H8",
+      "sourceVideoId": "F1awawd96H8",
+      "episodeNumber": 120,
+      "label": "FlameFrags",
+      "text": "- **Username / Aliases:** `FlameFrags`\n- **Appearances:** Entire episode (`00:00:00` – `01:10:45`)\n- **Actions & Motivations:** Serves LAW for 100 days to prevent repossession of his mega base; leads a squad of recruits; defeats Arachnid's ambushers; rejects Arachnid's recruitment offer; checks on LettuceK on Day 100 while pursuing his goal of becoming a \"combat grandmaster.\"\n- **Relationships & Affiliations:** LAW (temporary Elite / squad leader), Lomedy (partner), Gunther/Jake/Spongs (squadmates), LettuceK (former adversary/prisoner).\n- **Equipment:** Standard-issue LAW goat horn, borrowed mace (`00:14:05`), bow, TNT minecarts, shovel, glowing arrow, voice changer.\n- **Status Changes:** Promoted to LAW Elite (`00:03:15`); completes 100-day contract and retains his mega base (`01:10:20`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "pS1bWc29g0Q",
+      "sourceVideoId": "pS1bWc29g0Q",
+      "episodeNumber": 124,
+      "label": "FlameFrags",
+      "text": "- **Username / Aliases:** `FlameFrags` (Flame)\n- **Actor:** FlameFrags\n- **Appearances:** POV protagonist (`[00:00:00–00:46:55]`)\n- **Actions:** Infiltrates The Mist on a LAW contract, survives Supreme's Trial Chamber trap, wins a 1v2 Trial by Combat, recruits Lomedy, sneaks past the Mist walls, defeats/repels Aragnous's ambushers, duels Mistrul, and escapes on a Happy Ghast.\n- **Motivations:** Contracted by LAW to assassinate Mistrul, but primarily driven by his personal quest to reach **Combat Grandmaster** level.\n- **Relationships:** Relies on Lomedy as a trusted partner; antagonistic toward Supreme, Aragnous's soldiers, and Mistrul.\n- **Affiliations:** Hired by LAW; temporarily poses as a Mist Civilization recruit.\n- **Equipment:** Netherite gear, Knockback sword, Netherite spear, Mist shield, shulkers, invisibility potions, Slow Falling potions, totems, Happy Ghast.\n- **Status Changes:** Survives Mistrul's duel (4 totems popped) and escapes into the sky; separated from Lomedy at `[00:46:35]`.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CM3oAbFG48k",
+      "sourceVideoId": "CM3oAbFG48k",
+      "episodeNumber": 127,
+      "label": "FlameFrags",
+      "text": "- **Username / Aliases:** `FlameFrags` (Flame)\n- **Actor:** FlameFrags\n- **Appearances:** POV protagonist (`[00:00:00–01:04:10]`)\n- **Actions:** Survives Mistrul's ghast ambush; trains Mist refugees in PvP; escapes Flowtives' TNT trap; unlocks \"The Zone\"; kills Mistrul and ~60 Mist players; defeats and spares Flowtives; reunites with Lomedy.\n- **Equipment:** Wind charges, invisibility potions, Curse of Binding diamond armor (given by Flowtives), ice boat.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZjO0dep5VjU",
+      "sourceVideoId": "ZjO0dep5VjU",
+      "episodeNumber": 131,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame | `FlameFragsMC` | Secondary Antagonist / Reluctant Ally | Captures Eggchan for Cindercrest questioning, loses Eggchan to the assassin, guides Wemmbu to Linnwyrm, bids 2 stacks of diamond blocks + combat skills, reveals he is protecting \"Lamdy\" (`[00:56:40]`). | Serving Cindercrest / protecting Lamdy. | Netherite, Frost Walker boots (from Linnwyrm), armored wolves, Elytra. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3Uhv1tJo7gc",
+      "sourceVideoId": "3Uhv1tJo7gc",
+      "episodeNumber": 132,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame (`FlameFragsMC`) | POV Protagonist (`00:00:00`–`00:55:26`) | Reluctant Cindercrest warrior. Joins solely to protect Lomedy; fights at Fort Feather, kidnaps Eggchan, duels at the Great Sea, and survives Merchant City. Affiliated with Cindercrest (reluctantly); close friend of Lomedy; rival/uneasy truce with Wemmbu; bad history with Jaden_MAN. Uses netherite/diamond gear, temporarily gifted an elytra by Saparata (returned at `[00:41:28]`). Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bP86n9nFoJY",
+      "sourceVideoId": "bP86n9nFoJY",
+      "episodeNumber": 133,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame (`FlameFragsMC`) | Antagonist (`00:06:30`–`01:03:20`) | Cindercrest's strongest warrior. Breaches Fort Feather, survives Merchant City, speaks with Parrot on the bridge, and destroys Theo's lower artillery at Highwater City. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_hyFGrcVv5U",
+      "sourceVideoId": "_hyFGrcVv5U",
+      "episodeNumber": 136,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` (`@FlameFragsMC`) | — | Cindercrest ally | Leads army to Cave Kingdom demanding compensation for Steampunk City; fights Wemmbu alongside Jaden_MAN and Spongs (`00:13:21`–`00:20:35`); mocks Wemmbu's elytra-mace/orbital style at Capital City (`00:51:42`–`00:52:33`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UnFIrVKA9Zc",
+      "sourceVideoId": "UnFIrVKA9Zc",
+      "episodeNumber": 137,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` (`@FlameFragsMC`) | — | Protagonist / POV | **Motivation:** Protect Lomedy. **Actions:** Destroys Parrot's machine gun at Highwater, fights Wemmbu in 3v1 at Cave Kingdom, quits Cindercrest after LettuceK is freed, spares Parrot, destroys Saparata's gear stash, duels Wemmbu at Capital City. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "NT2Is90lFoI",
+      "sourceVideoId": "NT2Is90lFoI",
+      "episodeNumber": 138,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` (`@FlameFragsMC`) | — | Independent / Ex-Cindercrest | Pursues Parrot downriver, later confronts and spares Parrot (`00:49:40`–`00:54:05`), destroys Saparata's gear stash (`00:56:35`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ym2wmd19S_c",
+      "sourceVideoId": "Ym2wmd19S_c",
+      "episodeNumber": 140,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Strongest Player | Protagonist (`00:00:00`–`00:52:47`) | Seeks a 1v1 rematch with Wemmbu; defeats an invisible assassin, Jaden_MAN's force (using wolf packs), and Arachn1d's guards; seizes Eggchan's 4 stasis pearls; duels Wemmbu and receives the pearls. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ljppGDO4HlU",
+      "sourceVideoId": "ljppGDO4HlU",
+      "episodeNumber": 142,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | — | Protagonist (`00:00:00`–`00:41:27`) | Rebuilds his base via SargeLAW and LettuceK's 200k stash; wins a clean 1v1 against TheG0DofWar, spares him, and asks to be trained by him. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "yBy5NnLTiWQ",
+      "sourceVideoId": "yBy5NnLTiWQ",
+      "episodeNumber": 144,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame, Combat Master | `@FlameFragsMC` | Trains with TheG0DofWar; clears 3 arenas; avenges TheG0DofWar with a looted mace before burning it; fights Antaggg to a forced retreat. | Become Combat Grandmaster; honor TheG0DofWar's legacy. | Netherite armor, Sword, Lunge Spear, Carts/Exo. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "BCiRLHaeHkI",
+      "sourceVideoId": "BCiRLHaeHkI",
+      "episodeNumber": 145,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | Flame, Combat Master | `@FlameFragsMC` | Wins 16-player tournament despite rigged arenas; teams with Falconu; dominates Antaggg until cheated by a player-swap; agrees to ally with Falconu. | Avenge TheG0DofWar and beat Antaggg fairly. | Netherite armor (Blast Prot in finals), Sword, Spear, 2 stacks XP. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "BkYekSPynVo",
+      "sourceVideoId": "BkYekSPynVo",
+      "episodeNumber": 149,
+      "label": "FlameFrags",
+      "text": "Protagonist / POV. Exposes Antaggg's fraudulent reputation, defends Canary, invents/uses the invisible-wolf and flaming-bow-minecart tactics, and defeats Antaggg 1v1.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ytm8WiQLNZA",
+      "sourceVideoId": "Ytm8WiQLNZA",
+      "episodeNumber": 150,
+      "label": "FlameFrags",
+      "text": "Wemmbu's rival; duels Wemmbu in the forest (`00:48:40`) just to test him, hands over the 4 pearls, and briefly aids in the final battle.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "h68WUZ8b0O0",
+      "sourceVideoId": "h68WUZ8b0O0",
+      "episodeNumber": 153,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Protagonist; seeks adventure/anarchy, fiercely loyal to allies | Uses TNT launchers, TNT minecarts, Turtle Master, chorus fruit, Wither summoning, Curse of Binding break | Trapped in **Terminus** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8t8YBu7bdT0",
+      "sourceVideoId": "8t8YBu7bdT0",
+      "episodeNumber": 157,
+      "label": "FlameFrags",
+      "text": "| **FlameFrags** | `FlameFrags` | Protagonist; vows to use strength to protect the server | Survives Terminus rings, crafts knockoff shields, outsmarts LettuceK, breaks out with The LAW | Alive; free |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZT-k42SC7L0",
+      "sourceVideoId": "ZT-k42SC7L0",
+      "episodeNumber": 160,
+      "label": "FlameFrags",
+      "text": "- *Appearances*: Full episode (`[00:00:00]`–`[02:26:40]`)\n- *Actions*: Escapes Cindercrest siege, rallies LAW under `Morr0w_`, infiltrates Spawn rally, debates `ShoeBilly_`, infiltrates Terminus prison to rescue `NotSkrilley`, wins rematch, receives NULL warning.\n- *Motivations*: Rescue `NotSkrilley` and lead LAW against Cindercrest.\n- *Affiliations*: LAW (temporary war leader).\n- *Equipment*: Old Cindercrest shield (disguise), NULL shield (received at end).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "XbNyc7Azh7A",
+      "sourceVideoId": "XbNyc7Azh7A",
+      "episodeNumber": 165,
+      "label": "FlameFrags",
+      "text": "- **Username / Aliases:** `FlameFrags`\n- **Appearances:** Entire episode (`00:00:00` – `03:59:50`)\n- **Actions & Motivations:** Former high-ranking Invisible Mafia member who knows the Tomb's coordinates (`500,000, 500,000`); teams with Skrilley, Lumadaya, and the Guardians to defend the Tomb from NULL and Mortis; earns Atlas's recognition as reformed (`03:58:45`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

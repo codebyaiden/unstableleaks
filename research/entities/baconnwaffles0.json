@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "TcEPha03_WE",
+      "sourceVideoId": "TcEPha03_WE",
+      "episodeNumber": 19,
+      "label": "Baconnwaffles0",
+      "text": "| **Baconnwaffles0** | Brief Recruit | Recruited by PlanetLord as the \"best fighter,\" but flees immediately when Mafia hunters attack (`02:22:50`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "x9-V64fR9sU",
+      "sourceVideoId": "x9-V64fR9sU",
+      "episodeNumber": 27,
+      "label": "baconnwaffles0",
+      "text": "TNT specialist who destroys Squiddo's castle alongside two Diamond Players.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3BrIBpcl6ps",
+      "sourceVideoId": "3BrIBpcl6ps",
+      "episodeNumber": 35,
+      "label": "Baconnwaffles0",
+      "text": "| **Baconnwaffles0** | `Baconnwaffles0` | Bacon, Baconwaffles | `Baconnwaffles0` | `00:40:10`–`00:49:10` | Visits base for Jaron's tour; flees after broken Redstone and Warden encounter. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "09kYLH4QQ24",
+      "sourceVideoId": "09kYLH4QQ24",
+      "episodeNumber": 56,
+      "label": "Baconnwaffles0",
+      "text": "| **Baconnwaffles0** | — | Minor (`00:00:01`) | Mocks Spoke as \"broke\" and \"useless,\" triggering Spoke's reveal of his 1,000-player army. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

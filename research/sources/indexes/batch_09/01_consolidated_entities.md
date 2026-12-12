@@ -1,0 +1,50 @@
+# UnstableLeaks Batch 9: Consolidated Entities (Episodes #140–#166)
+
+## 1. Major Protagonists & Returning Core Cast
+
+- **FlameFrags** (`Flame`): Duels Wemmbu over Eggchan's stasis pearls (#140); rebuilds via LettuceK's 200k stash and spares TheG0DofWar (#142); trains under TheG0DofWar (#144); wins Tournament of Warriors with Falconu (#145); exposes and defeats Antaggg (#149); trapped in Terminus by Cloudwatch_ (#153); breaks out during the 10-faction raid (#157); rallies LAW under Morr0w_ to rescue NotSkrilley (#160); defends the Tomb of the Mafia against NULL and TheM0RTIS (#165).
+- **SpokeIsHere** (`Spoke`, King of the End): Survives JamatoP's Hunger Games (#141); allies with NULL Commander, kills `____Y____`, claims Totem of NULL, and imprisons JamatoP (#143); conquers the End and reopens the portal (#146); builds NULL Capital and defeats JumperWho's Veil Company (#148); explores the Underworld's Tomb and Citadel, trapping Mapicc inside (#152); recruits The Wraiths, captures MinuteTech, and nukes City of Gods (#155); fights ClownPierce's Cold War, arms Neverworm (`_slicee`), and retakes End Capital (#159); captured by ClownPierce, escapes with Galsin's crew, rescues Commander, kills `4Blaze` (#162); infiltrates the Nether to destroy Clown's defense machine and aims NULL's pearl cannons at Nootopia (#166).
+- **ParrotX2** (`Parrot`, Prisoner `#17718`): Exiled 400k blocks out, builds the Immortality Machine with PestoPasta2009 before being captured by ClownPierce (#147); exposes mole Snowlicker in S City/The Wastelands and enters the Underworld (#151); escapes the Underworld alive with The Mage's guidance before being dropped into the End (#156); clears End Prison Floors 1–5 with MinuteTech's sacrifice and rejects Spoke's alliance (#158); flies redstone blimp with villager to Spawn, defends Newtopia, and forms Overworld Alliance with Saparata and LettuceK (#161); leads 10,000-troop expedition to `(600,000, 600,000)`, loses Ten to Clown, and survives ShoeBilly_'s betrayal (#163).
+- **Wemmbu**: Throws duel to FlameFrags (#140); overthrows `arachn1d_` with Yungyx to free Eggchan from 16 pearls and cedes Cave Kingdom (#150); flees Spoke's NULL/Wraiths under King Saparata's 80k bounty, loses Fayrendell/Theondale and Jaden_MAN, enters the Underworld (#154); allies with Mapicc and Athenaeum724, defeats Agyl twice, uncovers Halastair's identity, and faces Halastair's apprenticeship offer (#164).
+
+---
+
+## 2. Major Antagonists & Rivals
+
+- **ClownPierce** (Emperor / King of the Nether): Captures ParrotX2 (#147); plans 6-week Overworld invasion (#151); ambushes NULL's celebration and sparks Cold War (#159); invades Highwater City early, destroys Capital City, besieges Newtopia with 100,000 soldiers (#161); captures SpokeIsHere (#162); recruits Ten at `(600,000, 600,000)` to build the World Destroyer and reveals he framed Parrot in Capital City via ShoeBilly_ (#163); triggers 5-horn mountain detonation at his Vortex (#166).
+- **Antaggg**: Leader of the Warriors; executes TheG0DofWar via Arrow Cannon (#144); cheats via player-swap in Tournament of Warriors (#145); exposed and defeated by FlameFrags in fair 1v1 (#149).
+- **JamatoP**: Runs Purgatory Hunger Games (#141); nukes Purgatory, sacrifices Mapicc, and is imprisoned by Spoke (#143); used as one of four End Crystal holders (#146).
+- **Cloud / `Cloudwatch_` (King Skybound)**: Mistrul's apprentice; lures FlameFrags and NotSkrilley into fake Windgrove vault and seals them in Terminus (#153).
+- **`____W____` (`W`, played by `LettuceK` per wiki)**: NULL Commander who arms TheM0RTIS, plants a tracking map on him to find the Tomb of the Mafia, and is killed by Flame's coalition (#165).
+- **`____X____` (`X`)**: Mace-wielding NULL Commander on End Prison Floor 5; killed by ParrotX2 and MinuteTech via TNT minecart ("banana carting") (#158).
+- **`____Y____` (`TheOathBinder`)**: Purgatory/Underworld figure killed by Spoke (#143); kills `hey_b1o` in the Underworld (#156); Soul Keeper bound by oath to the Mage who frees Wemmbu and Eggchan and is forced into Halastair's palace (#164).
+- **Agyl**: Ruthless elytra-mace PvPer serving Halastair; obeys orders not to pop totems in the Tomb cemetery, later summons an Ender Dragon to duel Wemmbu 1v1 (#164).
+- **Halastair (Mage of the Deep)**: Pre-Third Era Underworld figure capable of warping/deleting terrain and freezing time; offers to lead Wemmbu to the Forge if Wemmbu becomes his apprentice (#164).
+- **`ShoeBilly_` (`Billy`)**: Cindercrest debater (#160); assists Parrot at Highwater City (#161); secretly paid by ClownPierce since Capital City to frame Parrot, defects openly at `(600,000, 600,000)` (#163).
+- **`TheM0RTIS` (`Mortis`)**: Rogue Tomb Hunter who betrays Flame to `____W____` for NULL powers, then tries to betray `____W____` before fleeing under threat of a remote kill machine (#165).
+- **`4Blaze` (`Blaze`)**: Nether general occupying End capital (#159); captures Spoke with ClownPierce and is killed during Commander's rescue, dropping massive blaze powder (#162).
+- **`arachn1d_`**: Ruler of Kingdom of the Caves holding Eggchan; killed by Yungyx (#150).
+- **TorrinTheTitan**: ClownPierce's Nether general (#163, #166); proposes a Nether-End alliance to Spoke, who rejects it (#166).
+
+---
+
+## 3. Allies, Supporting Cast & Notable Casualties
+
+- **End & NULL Allies:** **Commander** (`_________` / `8________`, NULL strategist, creator of Mob Orbital Mark I, Warden Mob Cannon, waterless Nether stasis chamber; rescued by Spoke in #162, rescues Spoke on Happy Ghast in #166); **The Wraiths** (`Nightly`, ban Jaden_MAN in #154–#155); **EFB**, **Z08** (#159); **`_slicee`** (`Slice`, `SSJGhosty`, Worm King of Neverworm, #159, #166); **`04KL3AF`** (`0AKL3AF` / OakLeaf, cracks Elmise cipher and joins End, #162).
+- **Overworld Coalition & LAW:** **Saparata** (`Saps`, King of Cindercrest, puts 80k bounty on Wemmbu in #154, forms Overworld Alliance in #161, joins Nether invasion plan in #163); **LettuceK** (200k stash in #142, Cindercrest Rank 3 in Terminus in #157, praises Flame at LAW parade in #160, co-leads Overworld Alliance in #161, joins `(600,000, 600,000)` expedition in #163); **`Morr0w_`** (LAW leader, #157, #160, #162); **`OrionCat`** (LAW commander, #157, #160, #162); **NotSkrilley** (`@SkrilleyMC`, #153, #157, #160, #163, #165); **TheobaldTheBird** & **ReinaDrop** (#161, #162, #163); **OutlawAndrew**, **JumperWho** (#148, #161), **Pom Pom** (#161).
+- **Exile / Prison / Underworld:** **PestoPasta2009** (†, sacrifices self with TNT minecart vs Cindercrest, #147); **Duke Veil** & **Horace_Altman** (#147); **Snowlicker** (mole), **NoMic** (†), **MarcusTheVictor** (†), **DrMae** (†) (#151); **The Mage**, `kamp3` (†), `Stiller` (†), `Como`, `hey_b1o` (†) (#156); **MinuteTech** (former End King, surrenders 3rd End Prison run so Parrot can escape, #146, #155, #158); **Fernode Felix**, **O Tilted** (banned, #158); **Galsin**, **enchantedpickaxe** († in Elder Guardian dungeon), **xSummerTTV** († in Nether trap) (#162); **Eggchan** (#140, #150, #154, #164); **Mapicc** († in Purgatory #143, trapped in Underworld #152, allies with Wemmbu #164); **Athenaeum724** (Scholarly Association leader at Citadel, #152, #164); **fewfeud**, **Gallowser**, **Frog Mage** (#164).
+- **Warriors & Tomb of the Mafia:** **TheG0DofWar** († executed by Arrow Cannon, #142, #144); **Falconu**, `WitherSt0rm_` (†), `LordWhirlwind`, `PhantomZONE`, `Smokebomb_`, `ItzSharpen` (#145); **LeaderCanary** (#149); **Juan**, `Banner` (†), `Tals` (†), `Spongs`, **Flowtives**, **UncertainShip** (#157); **Lumadaya** (`Luma`, Queen of Polaris), **AtlasTheBrave**, **KaidoTheKiller** (`KaldoTheKiller`), **FreyaTheWise**, **AstridTheUndying** (#165).
+- **Other Key Figures:** **Yungyx** (new Cave King, #150); **CookieBunsquat** ("Emma", Fayrendell/Theondale, #154); **Jaden_MAN** († banned by Nightly/Wraiths, #154); **Firestar2008** (#154); **Sheldon** (`UKDWPCQOS`, Turtle Civ, #159); **Boy** (†) & **`minth4ra`** (Monarchs, #159); **Ten (`10`)** (former Mafia redstone genius recruited by Clown for World Destroyer, #163, #166); **Grim** (Nether Titan mech creator, betrays Spoke at Vortex, #166); **Thor** ("Devil Girl", former Clown ally freed from cage, #166); **Prismarina** (Guardian City Mayor, #163); **Dtowncat** (#163).
+
+---
+
+## 4. Factions, Locations, Weapons & Mechanics
+
+- **Factions:** NULL / End Empire, Neverworm (formerly The Worms), Nether Kingdom, Cindercrest, LAW, Overworld Alliance, Warriors, Canary, Veil Company, Soul Keepers, UU Scholarly Association, Polaris, Guardians of the Tomb, Tomb Hunters, Turtle Civilization, Monarch Civilization (destroyed), Birchington, Kingdom of the Caves, Guardian City.
+- **Key Locations:** Purgatory (#141, #143), Warrior Island (#145), End Deep / NULL Capital (#146, #148), S City / The Wastelands (#151), Terminus Prison (#153, #157, #160), Fayrendell / Theondale (#154), End Prison (5 floors + Final Floor at `(0,0)`, #158), Newtopia / Nootopia (#161, #163, #166), Highwater City & Capital City (#161, #163), Guardian City & The Mist / Windgrove (#163), `(600,000, 600,000)` (#163), Tomb of the Mafia at `(500,000, 500,000)` & Green "Game Over" Pipe (#165), The Underworld (Citadel, Tomb Cemetery, Pale Forest, #152, #156, #164), Clown's House / Vortex (#166).
+- **Weapons, Artifacts & Mechanics:**
+  - **Totem of NULL** (#143) & **Totem tying all NULL lives** (#162).
+  - **Arrow Cannon** (#144), **Mob Orbital Mark I** (100 turtles, #159), **Warden Mob Cannon** (#159), **Wither Cannons** (#162, #165, #166), **Pearl Orbitals** (#162, #166), **Portal Bombing** (#163).
+  - **Immortality Machine** (ghost-totem comparator / Ender-pearl variant, #147, #161).
+  - **World Destroyer** (superweapon designed by Ten, #163) & **Nether Titan Mech / Five-Horn Mountain Detonation** (#166).
+  - **Ciphers & Puzzles:** End Prison Clock Cipher (`A=1..Z=26` -> Door 11, #158); Elmise Cipher (#162); Pigpen Cipher monuments (`TEN`, `RIA`, `JIN`) & Vigenère Cipher (`600,000, 600,000`, #163); Voice-activated `"Halastair"` doors & Seven Lodestone Compasses (#164).

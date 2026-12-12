@@ -1,0 +1,37 @@
+{
+  "references": [
+    {
+      "episodeId": "E5jfdzB6RnY",
+      "sourceVideoId": "E5jfdzB6RnY",
+      "episodeNumber": 4,
+      "label": "Jepexx",
+      "text": "| **Jepexx** | `Jepexx` | JepexOfficial | `00:33:35` | `01:14:15` | Alive; Emerald City & farmhouse destroyed |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KyLqZkfv3BU",
+      "sourceVideoId": "KyLqZkfv3BU",
+      "episodeNumber": 11,
+      "label": "Jepexx (JepexOfficial)",
+      "text": "Owns a villager trading hall, a secret room of 200 nitwits (`00:50:25`), and a bamboo/panda farm (`00:54:50`) destroyed by Ash's invisible operatives.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "aR9APHl0-DY",
+      "sourceVideoId": "aR9APHl0-DY",
+      "episodeNumber": 37,
+      "label": "Jepexx",
+      "text": "Player recruited by Spoke as bait for Reddoons' Day 71–73 trade trap; goes AFK, ruining the ambush.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "941po3HH0fs",
+      "sourceVideoId": "941po3HH0fs",
+      "episodeNumber": 78,
+      "label": "Jepexx",
+      "text": "| **Jepexx** | JPEX | `JepexOfficial` | Supporting / Target | Warned by invisible Spoke/Mapicc (\"Angel/Devil\" & \"talking horse Roxy\") and rescued during an ocean boat chase. | Surviving griefer raids; protecting his horse Roxy. | Horse **Roxy** (saved). Alive. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

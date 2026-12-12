@@ -1,0 +1,21 @@
+{
+  "references": [
+    {
+      "episodeId": "s4Qm81fKfyk",
+      "sourceVideoId": "s4Qm81fKfyk",
+      "episodeNumber": 3,
+      "label": "Sharkilz",
+      "text": "| **Sharkilz** | `Sharkilz_` | Sharkilz | `00:22:42` | `00:35:40` | Alive; vault guard |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Sharkilz_",
+      "text": "| **Sharkilz_** | `Sharkilz_` | Sharkilz | `00:35:05` | `01:54:10` | **Chunk Banned** (`01:54:05`) |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

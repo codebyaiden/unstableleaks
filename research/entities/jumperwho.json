@@ -1,0 +1,237 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | JumperWho | `00:28:11` | `00:29:00` | Alive; hired as Wonder Guardian |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "soYelcGVPac",
+      "sourceVideoId": "XyK-6IF3M50",
+      "episodeNumber": 2,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | JumperWho | `00:34:41` | `00:46:10` | Alive; Wonder Guardian |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | JumperWho | `00:11:40` | `00:49:00` | **Chunk Banned** (`00:48:55`) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | JumperWho | `02:24:45` | `03:23:30` | Freed from End Prison #1; lures 6 guards in Flycatcher Trap |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | JumperWho | `00:10:00` | `03:08:15` | Alive; Leo's bounty hunter (also POV shown in episode) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KyLqZkfv3BU",
+      "sourceVideoId": "KyLqZkfv3BU",
+      "episodeNumber": 11,
+      "label": "JumperWho (jumperwho)",
+      "text": "Found AFK at the Guardian Farm (`01:39:45`) and Wither Skeleton Farm (`02:01:40`); pushed onto the Nether roof in an obsidian/amethyst box; threatens to summon Derapchu, Kenadian, Wifies, and Parrot (`02:08:20`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "JumperWho (jumperwho)",
+      "text": "Volunteers for solitary to expand the map (`00:51:55`), endures `6–7+` hours in solitary, is rescued from the Control Room (`02:58:40`), and escapes (`03:31:30`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "93n-NH9mEL8",
+      "sourceVideoId": "93n-NH9mEL8",
+      "episodeNumber": 16,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Citizen of End Civilization | `01:12:45` – `01:15:20`, `02:46:45`, `03:05:00` | **Alive** (Escaped raid to Outpost / Horace's staging base) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TtVKfqquGwA",
+      "sourceVideoId": "TtVKfqquGwA",
+      "episodeNumber": 29,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | Jumper | `@jumperwho` | `00:22:55`, `00:47:00`–`00:49:05` (referenced at `00:10:50`, `00:30:05`, `00:48:20`) | **Supporting Character.** Leader of BAT's spy/intelligence network; her spies place the decoy postage box in the prison and spot Parrot at HQ during the lockdown. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "kkd96ca-U2Q",
+      "sourceVideoId": "kkd96ca-U2Q",
+      "episodeNumber": 31,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | Jumper | `@jumperwho` | `00:03:32`–`00:04:50`, `00:05:25`–`00:14:25`, `00:16:15`–`00:25:05`, `01:02:15`–`01:06:05` | **Supporting Character.** BAT Spymaster; spots the invisible spy, flips the Blue disarm lever, and gives MrCube6 the flowerpot and dandelion. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4JyJCTNUEAc",
+      "sourceVideoId": "4JyJCTNUEAc",
+      "episodeNumber": 34,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `JumperWho` | Jumper | `@jumperwho` | `00:00:25`, `00:06:32`–`00:14:55`, `00:18:21`–`00:22:05`, `00:26:45`–`00:33:55`, `00:36:45`–`00:42:13` | Helps Parrot as double agent; kills her own spy; **expelled from BAT** by Leow0ok. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4JyJCTNUEAc",
+      "sourceVideoId": "4JyJCTNUEAc",
+      "episodeNumber": 34,
+      "label": "JumperWho (JumperWho)",
+      "text": "- *Motivations:* Finding the truth rather than blindly believing BAT's accusations; protecting Parrot while trying to maintain her spy team.\n- *Status:* Leaves/expelled from BAT at episode's end (`00:41:35`) after sacrificing one of her spies.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IKaPHKQvG7M",
+      "sourceVideoId": "IKaPHKQvG7M",
+      "episodeNumber": 44,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Jumper | `@jumperwho` | Founder/owner of the Void Base and spy-leader. Leads BAT into the base on Day 2, blames Derapchu for animal trolling (`00:32:50`), interrogates Spoke. | Bounty Assassin Team (BAT). | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "faY0qDzcKxg",
+      "sourceVideoId": "faY0qDzcKxg",
+      "episodeNumber": 45,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Jumper | `@jumperwho` | Former BAT spy-leader. Rescues Parrot midair, hosts BAT in her Void Base, gets banished by Parrot, trapped by the Director, and rescued by Leo. | Bounty Assassin Team (BAT). | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CNzhqZu3DIs",
+      "sourceVideoId": "CNzhqZu3DIs",
+      "episodeNumber": 51,
+      "label": "JumperWho",
+      "text": "Parrot's ally and a reluctant Paragon guard, blackmailed by Wifies's threat to expose her spy network. Confirms **Derapchu** and **Leow0ok** are also guards.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wgjRZCbGDjM",
+      "sourceVideoId": "wgjRZCbGDjM",
+      "episodeNumber": 84,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Jumper | `@jumperwho` | Suspected by Leo (`00:41:30`); watches Spoke from afar at the episode's end (per Wiki). | Former BAT spy-leader. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "tIWVas6rjZI",
+      "sourceVideoId": "tIWVas6rjZI",
+      "episodeNumber": 88,
+      "label": "JumperWho",
+      "text": "- **Appearances:** `00:06:10` – `00:15:25`, `00:17:00`, `00:41:27` – `00:54:15`\n- **Actions & Motivations:** Ex-B.A.T. member leading the `code 168 and 11` investigation into Spoke. Demands hard evidence (the missing armor pieces) before authorizing an execution, citing B.A.T.'s past mistake accusing Parrot of being the Director.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rmaDqwFVD0I",
+      "sourceVideoId": "rmaDqwFVD0I",
+      "episodeNumber": 94,
+      "label": "JumperWho",
+      "text": "— *Mentioned / Credited* (addressed in Leo's bait note).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "spXJwMbHZSw",
+      "sourceVideoId": "spXJwMbHZSw",
+      "episodeNumber": 110,
+      "label": "JumperWho",
+      "text": "Former BAT spy leader who betrayed Leo over his misuse of spies. Steals Spoke's, Mapicc's, and Zam's stasis pearls, secretly aids them (powdered snow, fake book, saving Zam, void tunnel), and recruits Spoke to help overthrow Leo and LettuceK.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "xDypUdR_8d0",
+      "sourceVideoId": "xDypUdR_8d0",
+      "episodeNumber": 113,
+      "label": "JumperWho",
+      "text": "Leader of the rogue BAT spies; pulls Zam's stasis, recruits MinuteTech, coordinates spy intel (`19,500, 10,000`), and helps Spoke corner Leow0ok.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "m0K2HV50fIM",
+      "sourceVideoId": "m0K2HV50fIM",
+      "episodeNumber": 119,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Jumper | `JumperWho` | Investigates Mapicc's disappearance; builds safe house & triple-shot Arrow Railgun; kidnaps SirPig_; uncovers NULL's kidnapping scheme; helps bait `_1_88_____x`. | Leader of BAT Spies; ally/investigator hired by Spoke. | Netherite gear, BAT Spy network. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "cVm98BBkQRY",
+      "sourceVideoId": "cVm98BBkQRY",
+      "episodeNumber": 123,
+      "label": "JumperWho",
+      "text": "- **Username / Aliases:** `JumperWho` (captions: *Jumper Hoo* / *Jump Rat*)\n- **Appearances:** Entire episode (`00:00:00` – `01:17:51`)\n- **Actions & Motivations:** Partners with Spoke to fight NULL; identifies Cornflake in the NULL book (`00:11:15`); voluntarily mobilizes her B.A.T. spies for the `(50,000, 50,000)` assault, losing them all in the explosion.\n- **Affiliations:** Leader of B.A.T. spies; partnered with SpokeIsHere.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "u21St-Q58GI",
+      "sourceVideoId": "u21St-Q58GI",
+      "episodeNumber": 126,
+      "label": "JumperWho",
+      "text": "- **Username / Aliases:** `JumperWho` (Jumper)\n- **Actor:** JumperWho\n- **Appearances:** `[00:00:00–01:11:12]`\n- **Actions:** Travels with Spoke and Mapicc across the Farlands; enchants gear at PlanetLord's village and names Spoke's sword `\"Raina\"`; fights alongside Spoke in the darkness biome ambush.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "j7JddsoUH8A",
+      "sourceVideoId": "j7JddsoUH8A",
+      "episodeNumber": 130,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Jumper | `jumperwho` | Tritagonist | Travels with Spoke & Mapicc, fights Null, stays behind at Emma's village to protect Emma (`[01:02:10]`). | Rescuing missing players. | Combat gear. **Captured** by Null (`[01:08:20]`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FEropZ_Tq7Y",
+      "sourceVideoId": "FEropZ_Tq7Y",
+      "episodeNumber": 135,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | Jumper | Supporting (`00:32:51`–`02:46:25`) | Initially refuses to trust Spoke, later supplies Redstone for the escape attempt and fights in the riot. Status: Alive (imprisoned). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ipEi6kkTIlI",
+      "sourceVideoId": "ipEi6kkTIlI",
+      "episodeNumber": 141,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `@jumperwho` | Ally (`00:25:20`–`01:33:50`) | Smuggles a mace into the arena and passes it to Spoke (`01:21:05`); abducted by JamatoP (`01:33:25`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8_Au10osdEo",
+      "sourceVideoId": "8_Au10osdEo",
+      "episodeNumber": 143,
+      "label": "JumperWho",
+      "text": "| **JumperWho** | `@jumperwho` | Ally (`00:49:00`–`01:38:25`) | Found at a treehouse; disagrees with Spoke's ruthless methods, leads the 30 bunker recruits out through an escape tunnel, calls Spoke insane, and departs. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "V9HzAdwgf-I",
+      "sourceVideoId": "V9HzAdwgf-I",
+      "episodeNumber": 148,
+      "label": "JumperWho",
+      "text": "Former ally turned resistance leader; arrives at NULL Capital (`00:35:27`), sabotages Spoke's conquest with a mole and pearl-cannon Warden trap (`01:00:43`), and flees into the End after the Veil Company battle (`01:17:50`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bHxLy6Qza3M",
+      "sourceVideoId": "bHxLy6Qza3M",
+      "episodeNumber": 161,
+      "label": "JumperWho",
+      "text": "Hosts Parrot's group at her base and shelters **Pom Pom** (`[00:51:20]`–`[00:55:11]`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

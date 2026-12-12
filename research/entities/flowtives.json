@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "CM3oAbFG48k",
+      "sourceVideoId": "CM3oAbFG48k",
+      "episodeNumber": 127,
+      "label": "Flowtives",
+      "text": "- **Username / Aliases:** `Flowtives` (Flow)\n- **Actor:** Flowtives\n- **Appearances:** `[00:09:45–00:25:25]`, `[00:33:45–00:43:50]`, `[00:55:20–01:00:10]`\n- **Actions:** Infiltrates FlameFrags' group; gives FlameFrags Curse of Binding armor; abandons the village before the raid; reveals himself as Mistrul's trainer and best friend; drops FlameFrags and Skrilley into an ice-spike pit; defeated and spared by FlameFrags.\n- **Status Changes:** Defeated and spared (`[01:00:10]`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "5hG_nAYEC2g",
+      "sourceVideoId": "5hG_nAYEC2g",
+      "episodeNumber": 154,
+      "label": "Flowtives",
+      "text": "| **Flowtives** | `Flowtives` | Master assassin | Ambushes Wemmbu for bounty with Slow Falling arrows; escapes underground | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8t8YBu7bdT0",
+      "sourceVideoId": "8t8YBu7bdT0",
+      "episodeNumber": 157,
+      "label": "Flowtives",
+      "text": "| **Flowtives** | `Flowtives` | Master assassin | Seeks revenge for his apprentice killed in The Mist; briefly teams with Flame; challenges Flame's purpose | Alive |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,509 @@
+{
+  "references": [
+    {
+      "episodeId": "soYelcGVPac",
+      "sourceVideoId": "XyK-6IF3M50",
+      "episodeNumber": 2,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | `00:00:02` | `00:46:31` | Alive; defeated by simultaneous cannon strikes |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "s4Qm81fKfyk",
+      "sourceVideoId": "s4Qm81fKfyk",
+      "episodeNumber": 3,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | *(Mentioned/briefly shown `00:16:45`)* | `00:17:00` | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "J0Jj6A72OoE",
+      "sourceVideoId": "J0Jj6A72OoE",
+      "episodeNumber": 5,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | `00:00:00` | `03:06:45` | Alive; vows to save Wifies |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | `00:00:25` | `02:59:20` | Alive; pursuing scavenger hunt |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6dtNsa-MGs8",
+      "sourceVideoId": "6dtNsa-MGs8",
+      "episodeNumber": 7,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | `00:00:03` | `03:23:30` | Alive; rescues Wifies, targeted by Zam's assassin |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | `01:19:53` | `02:59:30` | Alive; builds Flycatchers, escapes Clown |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | ParrotX2 | `00:00:02` | `03:44:50` | Alive; survives ClownPierce |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_qc8ZF2KyeQ",
+      "sourceVideoId": "_qc8ZF2KyeQ",
+      "episodeNumber": 10,
+      "label": "ParrotX2 (ParrotX2)",
+      "text": "On a scavenger hunt with Wifies; persuades Wemmbu to spare Rekrap's underground base, helps build the new Orbital Cannon under a 2-shot promise, and raids the Treasure Hunters (`02:14:30`–`03:02:45`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ybh0HAC88MA",
+      "sourceVideoId": "ybh0HAC88MA",
+      "episodeNumber": 12,
+      "label": "Parrot (ParrotX2)",
+      "text": "Protagonist; leads the scavenger hunt with Wifies, outsmarts Kier/Dev/Boosfer, recruits Wemmbu to destroy the Treasure Hunters' HQ, defeats Kier/Dev in the End, and knowingly walks into ClownPierce's trap to rescue his friends.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "Parrot (ParrotX2)",
+      "text": "Protagonist; intentionally enters Proton with Wifies (`00:01:20`), uncovers Kenadian's role, helps pioneer map Morse code, rescues JumperWho, and escapes last at Kenadian's insistence (`03:35:52`) before pulling Kenadian's stasis (`03:45:40`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "93n-NH9mEL8",
+      "sourceVideoId": "93n-NH9mEL8",
+      "episodeNumber": 16,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Protagonist; Founder & King of End Civilization | `00:00:01` – `03:47:09` | **Alive** (Trapped in the End; escaped with Wifies & Dean) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZeTQAuvjFLQ",
+      "sourceVideoId": "ZeTQAuvjFLQ",
+      "episodeNumber": 18,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Protagonist (POV) | Captured robbing Capital City; organizes the Library, Art Museum, Bank, and Tower Vault heists; frees 4 miners; leads the final uprising; escapes ashswagg via CoinMonke's stasis chamber and recovers LuigiToan's emerald. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "r_zCM4ueMAY",
+      "sourceVideoId": "r_zCM4ueMAY",
+      "episodeNumber": 21,
+      "label": "ParrotX2 (Parrot, POV)",
+      "text": "Driven by grief and loyalty to avenge LuigiToan; refuses to surrender to fear even after losing Dean's trust and Wifies's support.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "AUcJWUH4d1E",
+      "sourceVideoId": "AUcJWUH4d1E",
+      "episodeNumber": 24,
+      "label": "ParrotX2 (POV)",
+      "text": "Protagonist. Qualifies as both Warrior and Farmer, overthrows Purpled's corrupt Council, unites the Far Lands factions, rescues the Warriors from Void Prison, and confronts Ashswag directly.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZBxGfg91HEY",
+      "sourceVideoId": "ZBxGfg91HEY",
+      "episodeNumber": 25,
+      "label": "ParrotX2 (Parrot)",
+      "text": "Protagonist and leader of District 13; refuses to kneel to the Invisible Mafia, spares Friendly, endures Wifies' execution, and confronts ashswagg in the epilogue.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CpNP39w2hEk",
+      "sourceVideoId": "CpNP39w2hEk",
+      "episodeNumber": 26,
+      "label": "ParrotX2",
+      "text": "Leader of District 13; recruits Wemmbu and eggchan, argues with Wemmbu over the first Mace, and later reveals Wifies' death.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TtVKfqquGwA",
+      "sourceVideoId": "TtVKfqquGwA",
+      "episodeNumber": 29,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | `ParrotX2` | Parrot | Parrot (`@ParrotX2`) | Throughout (`00:00:00`–`00:51:45`) | **Protagonist / POV.** Hunted by ItzRealMe; initially refuses to trust BAT due to trauma from losing Dean and Wifies, but officially joins BAT after they save his life. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "kkd96ca-U2Q",
+      "sourceVideoId": "kkd96ca-U2Q",
+      "episodeNumber": 31,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | `ParrotX2` | Parrot | Parrot (`@ParrotX2`) | Throughout (`00:00:00`–`01:06:05`) | **Protagonist / POV.** Survives MrCube6's void trap, Wire Trap, and 12-Chamber Trap; solves 4CVIT's vault; helps Derapchu regain confidence; vows to kill the Director. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4JyJCTNUEAc",
+      "sourceVideoId": "4JyJCTNUEAc",
+      "episodeNumber": 34,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | Parrot, \"Alkaline\" (spy codename) | `@ParrotX2` | Throughout (`00:00:00`–`00:42:13`) | Framed as The Director; hunted by BAT; proves innocence face-to-face with The Director. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4JyJCTNUEAc",
+      "sourceVideoId": "4JyJCTNUEAc",
+      "episodeNumber": 34,
+      "label": "Parrot (ParrotX2)",
+      "text": "- *Motivations:* Clearing his name after being framed as The Director; uncovering The Director's identity to avenge Wifies.\n- *Skills/Tactics:* Wind Charge elytra boosting (60 blocks/sec), Wither-spawning to breach obsidian, exploiting Jumper's Knowledge Library rules.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Vhnn_sG7xUk",
+      "sourceVideoId": "Vhnn_sG7xUk",
+      "episodeNumber": 39,
+      "label": "ParrotX2",
+      "text": "BAT member/ally who argues against fighting FlameFrags, emphasizing they need to save resources for **the Director**.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QbDvvN2cBbA",
+      "sourceVideoId": "QbDvvN2cBbA",
+      "episodeNumber": 40,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | `@ParrotX2` | `00:00:00`–`00:54:35` (POV) | Bounty Assassin Team (BAT) | Survived; lost BAT HQ; vows to kill The Director |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IKaPHKQvG7M",
+      "sourceVideoId": "IKaPHKQvG7M",
+      "episodeNumber": 44,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | `@ParrotX2` | BAT member/investigator. Spots Spoke's invisibility particles and bread-eating, initiates Elder Guardian lockdown, tests Leo/Derapchu's loyalty, interrogates Spoke. | Bounty Assassin Team (BAT); distrusts Spoke and suspects him of being the Director. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "faY0qDzcKxg",
+      "sourceVideoId": "faY0qDzcKxg",
+      "episodeNumber": 45,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | `@Parrot` (`ParrotX2`) | Protagonist (POV). Hunts the Director, bribes 4CVIT, alienates BAT, reconciles with Leo, rescues Jumper & Derapchu, discovers Wifies is the Director. | BAT (fractured); former partner of Wifies. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CNzhqZu3DIs",
+      "sourceVideoId": "CNzhqZu3DIs",
+      "episodeNumber": 51,
+      "label": "ParrotX2",
+      "text": "POV protagonist. Prisoner inside Paragon who exhausts every escape vector before defeating Wifies psychologically via the Spyglass.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4He0k2FSx7Q",
+      "sourceVideoId": "4He0k2FSx7Q",
+      "episodeNumber": 62,
+      "label": "ParrotX2",
+      "text": "- **Appearances:** `00:00:01` – `00:47:45` (Protagonist / POV)\n- **Actions & Motivations:** Recently escaped Paragon. Turns from potion shopkeeper to underground smuggler to survive Capital City's 90% tax, then leverages Reddoons's need for Hexatope to erase the entire city's debt.\n- **Equipment:** 9 carrots (initially), potion supplies, invisibility, Sky (Happy Ghast), anvil, stolen totems/god apples/netherite ingots.\n- **Relationships:** Reunited partner of TheobaldTheBird; rival to Boosfer; uneasy negotiator with Reddoons; aided by Leow0ok and BAT.\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "iH-skNpydl4",
+      "sourceVideoId": "iH-skNpydl4",
+      "episodeNumber": 67,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | `ParrotX2` | Parrot | Parrot (`@ParrotX2`) | Throughout (`00:00:00`–`00:56:15`) | **Protagonist / POV.** Solves all of Verda's clues (sky shulker, fox trap, Pigpen cipher, execution-chamber compass), discovers Verdaria, and plans to distribute the wealth to Spawn. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "j1cyBXZhqTs",
+      "sourceVideoId": "j1cyBXZhqTs",
+      "episodeNumber": 70,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | Pah (caption) | `@ParrotX2` | `00:23:31`–`00:29:15` | Co-owns Market Street potion shop; warns Wemmbu about his Netherite trims. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QlW3qCTCfK4",
+      "sourceVideoId": "QlW3qCTCfK4",
+      "episodeNumber": 71,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | Parrot | `@ParrotX2` | `00:10:48` (spotted), `00:45:30`–`00:53:55` | Hunts Great Sea treasure with Theo; witnesses Boomie's death; allowed to keep treasure. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "DwlWTKGUBoQ",
+      "sourceVideoId": "DwlWTKGUBoQ",
+      "episodeNumber": 72,
+      "label": "ParrotX2 (Parrot)",
+      "text": "- **Aliases:** Parrot\n- **Appearances:** Throughout (`00:00:00` – `00:53:05`)\n- **Actions:** Receives Great Sea lead from DragonMC_; infiltrates Ranger Point; smuggles axolotl/fish to clear Mining Fatigue; kills guard Tyler; decodes Pirate Speak piston clue; rescues Boomie from Ocean Rangers; reaches and loots the Sunken Empire; survives confrontation with Wemmbu.\n- **Motivations:** Uncover the Sunken Empire treasure while maintaining his moral code of helping innocents and building an alternative to warring factions.\n- **Relationships:** Business/expedition partner with TheobaldTheBird (temporarily fractured, later reconciled); protector of Boomie_; wary rival/investigator of the invisible player (Wemmbu).\n- **Affiliations:** Capital City Potion Shop\n- **Equipment:** Lodestone compass, Happy Ghast (Sky), Frost Walker boots, Riptide trident, wind charges, invisibility potions, fishing rod, axolotl & fish buckets.\n- **Status Changes:** Gains Sunken Empire treasure and a concrete lead on the invisible player's identity.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "1lbv8ts49C4",
+      "sourceVideoId": "1lbv8ts49C4",
+      "episodeNumber": 74,
+      "label": "ParrotX2 (@ParrotX2)",
+      "text": "- **Appearances:** `00:16:35` – `00:21:45`\n- **Actions:** Mocks FlameFrags for serving as Boosfer's henchman; gives Flame an Unbreaking III diamond helmet and potions; cryptically warns that the fight Flame wants is closer than he thinks.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "O8ouRPbdDH4",
+      "sourceVideoId": "O8ouRPbdDH4",
+      "episodeNumber": 76,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | `Parrot` (`ParrotX2`) | Deuteragonist | Disguised as Clown guard; traps Flame, proposes alliance, disables castle alarms, kidnaps & releases Ferre with tracker maps, apologizes to Flame, chases Clown to vault, accepts Tomb deal. | Wants to raid Clown's Nether vault and redistribute wealth / help server. Allied with Theo; uneasy truce/deal with Flame. | Clown guard shield disguise, traps/observers, Elytra (from Theo). Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "WgJtDIyF0dA",
+      "sourceVideoId": "WgJtDIyF0dA",
+      "episodeNumber": 77,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | `Parrot` (`ParrotX2`) | POV Protagonist | Sneaks into Nether, allies with Flame, beats trivia game, disables castle alarms, plants tracker maps on Ferre, apologizes to Flame, raids Clown's vault, accepts Tomb deal. | Wants to redistribute Clown's hoarded Nether wealth to the server; later agrees to investigate Wemmbu's fate. | Clown guard shield disguise, Totem of Undying, chorus fruit, Theo's Elytra, stolen vault Shulkers. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8cUugaivbew",
+      "sourceVideoId": "8cUugaivbew",
+      "episodeNumber": 79,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Fake Invisible Knight / Impersonator | `Parrot` (`ParrotX2`) | Main Antagonist | Impersonates Wemmbu's trims & voice changer, stages trials at Boosfer's, sets courtroom trap to expose Wemmbu for FlameFrags; states *\"I'm just doing this for someone else.\"* | Fulfilling his deal with FlameFrags (from Ep #76/#77) to uncover what happened to Wemmbu. | Matching diamond armor w/ Netherite Dune trims, voice changer, Wind Burst/Harming launch. Unmasked (`[00:51:22]`). Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_cyb2yKhKt4",
+      "sourceVideoId": "_cyb2yKhKt4",
+      "episodeNumber": 80,
+      "label": "ParrotX2",
+      "text": "Hired by FlameFrags to track Wemmbu; arrives at the end (`00:52:45`) upset over FlameFrags missing the courthouse ambush, then proposes a final trap.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "K8W0J7SzuZ8",
+      "sourceVideoId": "K8W0J7SzuZ8",
+      "episodeNumber": 81,
+      "label": "ParrotX2",
+      "text": "POV protagonist. Hired by FlameFrags; uses detective work, impersonation, and Wifies-inspired predictive psychology to expose Wemmbu.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "BjNNkG4YlZY",
+      "sourceVideoId": "BjNNkG4YlZY",
+      "episodeNumber": 82,
+      "label": "ParrotX2",
+      "text": "Orchestrates the stronghold attrition trap and the 1,000,000-block-out obsidian dome trap.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rDMwg4wtbjs",
+      "sourceVideoId": "rDMwg4wtbjs",
+      "episodeNumber": 83,
+      "label": "ParrotX2",
+      "text": "Appears in the opening dome trap (`00:01:02`–`00:05:25`), then departs with his reward.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "irwCY0qNEHg",
+      "sourceVideoId": "irwCY0qNEHg",
+      "episodeNumber": 87,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | `@Parrot` (`ParrotX2`) | Protagonist (POV). Seeks the Mafia Tomb, loses his gear in Eight-Fold, steals Marlowww's key, uncovers the Tomb's secret, takes nothing, quits treasure hunting. | Best friend of TheobaldTheBird. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Oa0tqKHb4VA",
+      "sourceVideoId": "Oa0tqKHb4VA",
+      "episodeNumber": 91,
+      "label": "ParrotX2",
+      "text": "- **Appearances:** `00:00:00` – `00:59:27` (Protagonist / POV)\n- **Actions & Motivations:** Follows the Owl's compass, rescues Pajama Sammy, defends Tribo Village from the Phantoms instead of rushing back for his own election deadline, and qualifies among the 16 King candidates with 108 votes.\n- **Equipment:** Knockback II sword, bow, totems, invisibility potions, glowberries, Theo's elytra (temporarily).\n- **Status:** Alive; top-16 King candidate.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3WzeGqQIqWA",
+      "sourceVideoId": "3WzeGqQIqWA",
+      "episodeNumber": 98,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot | Supporting (`00:24:44`–`00:30:15`) | **Affiliation:** Unstable SMP King candidate. **Actions:** Confronts Spoke alone at Capital City; exposes Leo's shield trick using JumperWho's identical shield; prevents Capital City's destruction. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CaTr9k9nb5E",
+      "sourceVideoId": "CaTr9k9nb5E",
+      "episodeNumber": 99,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot, \"Parot\" (Theo's poster) | Protagonist / POV (`00:00:00`–`01:03:10`) | **Affiliation:** Candidate; allies with Theo and Spepticle. **Actions:** Kills Jackman102 to protect the Owl; campaigns in Capital City; exposes Wemmbu's escape in debate; stops Spoke from nuking Capital City; advances to Top 8. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FW095YeIhmU",
+      "sourceVideoId": "FW095YeIhmU",
+      "episodeNumber": 103,
+      "label": "ParrotX2",
+      "text": "- **Appearances:** Throughout (`00:00:00` – `01:12:55`)\n- **Actions:** Survives banquet ambush; tries to save Naparizel; trades his book to Boosfer to save Horace; tracks Arachnid; uses named-arrow message + Turtle Master to beat Arachnid's TNT trap; rescues Horace from Purpled's lava cage; passes Horace & Fymada's trust test; reaches Top 4; resolves to find Wemmbu.\n- **Motivations:** Defeat LettuceK in the election and protect innocent players through trust and delegation.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Udk48Sm60yE",
+      "sourceVideoId": "Udk48Sm60yE",
+      "episodeNumber": 106,
+      "label": "ParrotX2",
+      "text": "- **Motivations:** Stop LettuceK from rigging the King election and exposing his lies to the server.\n- **Key Actions:** Travels 16 hours to recruit Wemmbu; bluffs Dolphin Highway guards; reads calibrated sculk stakeout; uses F3 flight glitch; exposes graveyard impersonator; confronts LettuceK on stage with Wemmbu.\n- **Status:** Alive; blackmailed via Theo's capture.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CU2HOhS9yOo",
+      "sourceVideoId": "CU2HOhS9yOo",
+      "episodeNumber": 107,
+      "label": "ParrotX2",
+      "text": "- **Key Actions:** Leads Wemmbu back to spawn for the debate; apologizes sincerely when boxed in by Wemmbu; arranges 4CVIT's help with the ender pearl cannon.\n- **Status:** Alive (blackmailed by LettuceK at the debate per Ep #106).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "AjhaNdGsoFE",
+      "sourceVideoId": "AjhaNdGsoFE",
+      "episodeNumber": 109,
+      "label": "ParrotX2",
+      "text": "Election candidate against LettuceK. Briefly meets FlameFrags at the Northern Council before heading toward the Great Sea to find Wemmbu.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "2WusTNLmBpE",
+      "sourceVideoId": "2WusTNLmBpE",
+      "episodeNumber": 112,
+      "label": "ParrotX2",
+      "text": "Protagonist / POV. Former election candidate; escapes LAW Prison, exposes LettuceK, rebuilds District 13, leads the rebellion, spares LettuceK, and is crowned King.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "TphfLyzVbqQ",
+      "sourceVideoId": "TphfLyzVbqQ",
+      "episodeNumber": 118,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot, King of Unstable | `@ParrotX2` | Stakes crown on 100-day Spawn fix; clears Withers; reforms Capital City; wins 900 diamonds at bow minigame; outsmarts SargeLAW with decoy convoy. | Protect new players and prove worthy of kingship. | Enchanted Netherite gear, Crown, Bow, White Royal Horse. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "zMoihcFz2kY",
+      "sourceVideoId": "zMoihcFz2kY",
+      "episodeNumber": 122,
+      "label": "ParrotX2",
+      "text": "- **Username / Aliases:** `ParrotX2` / `Parrot` (captions: *King Curry* / *Paradex 2*)\n- **Appearances:** Entire episode (`00:00:00` – `00:52:20`)\n- **Actions & Motivations:** King who opened spawn; framed for 43 murders; escapes prison with the Vanguard; rescues locked-in newcomers from a bombed apartment; tricks the police captains into confessing before 100 witnesses.\n- **Affiliations:** King of Spawn/Server; allied with Fymada, TheobaldTheBird, and Merchant City.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "O-ipuD6qy1Q",
+      "sourceVideoId": "O-ipuD6qy1Q",
+      "episodeNumber": 125,
+      "label": "ParrotX2",
+      "text": "- **Username / Aliases:** `ParrotX2` (Parrot, King)\n- **Actor:** ParrotX2\n- **Appearances:** POV protagonist (`[00:00:01–00:56:48]`)\n- **Actions:** Leads the search for Skymore's 1,000 missing players; decodes Zoe's farmland Morse code and acrostic cipher; spots Cindercrest's fake Caesar cipher; stages an argument with Theo to bait ShoeBilly; uncovers Zoe's final book and Cindercrest's invasion plot.\n- **Motivations:** Protect his new-player citizens as King and uncover what happened to Skymore.\n- **Relationships:** Close tactical partnership with Theo; gains ReinaDrop as an ally.\n- **Affiliations:** King of Spawn / Skymore.\n- **Status Changes:** Uncovers Cindercrest's 1-week deadline to attack Spawn.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Zw_HE1mQ7rA",
+      "sourceVideoId": "Zw_HE1mQ7rA",
+      "episodeNumber": 128,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | King Parrot | `Parrot` (`ParrotX2`) | Supporting Ally | Initially refuses to help Wemmbu (`[00:05:35]`), later rescues Wemmbu from the flying machine on a Happy Ghast after Eggchan begs him (`[00:44:22]`). | Focused on his kingdom/cities; rescues Wemmbu for a owed favor. | Happy Ghast, milk, rockets, golden apples. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "HDDxxeh3r-E",
+      "sourceVideoId": "HDDxxeh3r-E",
+      "episodeNumber": 129,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | King Parrot | `Parrot` (`ParrotX2`) | POV Protagonist | Recruits bandits, bets kingdom on Reina's duel, takes Dono Gold hostage, buys 40,000 TNT from ClownPierce, blows up/loots LAW, arms tens of thousands at Spawn. | Protecting Spawn Kingdom and new players from Cindercrest. King of Unstable SMP. | King's crown, looted diamonds, 40,000 TNT, LAW gear. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3Uhv1tJo7gc",
+      "sourceVideoId": "3Uhv1tJo7gc",
+      "episodeNumber": 132,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot / King Parrot | Antagonist to Cindercrest (`00:43:35`–`00:51:40`) | King of Unstable. Feigns surrender with white flags at Merchant City to lure Cindercrest's blimp into his anti-air arrow defense trap. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bP86n9nFoJY",
+      "sourceVideoId": "bP86n9nFoJY",
+      "episodeNumber": 133,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot / King Parrot | POV Protagonist (`00:00:00`–`01:11:56`) | First King of Unstable. Defends Fort Feather, traps Cindercrest at Merchant City, orders the Highwater Arrow Cannon, stalls Saparata, and flees after Wemmbu's orbital strike. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_hyFGrcVv5U",
+      "sourceVideoId": "_hyFGrcVv5U",
+      "episodeNumber": 136,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` (`@ParrotX2`) | — | King of the Unstable SMP | Confronts Saparata at Capital City (`00:42:21`–`00:43:15`) before Wemmbu bombs the city. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UnFIrVKA9Zc",
+      "sourceVideoId": "UnFIrVKA9Zc",
+      "episodeNumber": 137,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | — | King of the Unstable SMP | Commands LAW & Skymore Legions (600 troops); nuked LAW City after SargeLAW refused him; operates aerial machine gun at Highwater; spared by FlameFrags after showing remorse (`01:01:05`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "NT2Is90lFoI",
+      "sourceVideoId": "NT2Is90lFoI",
+      "episodeNumber": 138,
+      "label": "Parrot",
+      "text": "| **Parrot** | `ParrotX2` | — | Protagonist / First King | Raids Cindercrest blimps at Steampunk City, deceives Saparata via Soldier 73, trades LettuceK for ReinaDrop (`00:47:20`), orders Capital City evacuation (`00:59:10`), betrayed by his Royal Army, loses Spawn duel to Saparata (`01:11:25`) and is banished. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "1EgS0othQe4",
+      "sourceVideoId": "1EgS0othQe4",
+      "episodeNumber": 147,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | Parrot, King of Unstable | `@ParrotX2` | Builds Advanced Civilization; finds Leo's villager; defeats Clown's guards; builds Immortality Machine; defeats Saparata; captured by ClownPierce. | Defeat Saparata and retake Spawn. | Enchanted Diamond/Netherite, Ghost Totem, 200k+ diamonds. **Alive (captured by ClownPierce).** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "we2dBzQxtgQ",
+      "sourceVideoId": "we2dBzQxtgQ",
+      "episodeNumber": 151,
+      "label": "ParrotX2",
+      "text": "Protagonist / POV. Former exiled King; refuses to give up his villager, exposes Snowlicker, discovers the Underworld below S City, and leads the mass boat escape.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "BWmWZTDxFrk",
+      "sourceVideoId": "BWmWZTDxFrk",
+      "episodeNumber": 156,
+      "label": "ParrotX2",
+      "text": "| **ParrotX2** | `ParrotX2` (\"Parrot\") | Protagonist; leads Mining City prisoners toward escape | Tests Underworld rules, crafts poison Suspicious Stew, escapes alone | Alive; dropped into **The End** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-j9GWjyWpY",
+      "sourceVideoId": "9-j9GWjyWpY",
+      "episodeNumber": 158,
+      "label": "ParrotX2",
+      "text": "- *Aliases*: Prisoner #17718\n- *Actor/Creator*: ParrotX2\n- *Appearances*: Full episode (`[00:00:00]`–`[01:31:30]`)\n- *Actions*: Survives Floor 1 arena, clears Floor 2 double-neo, trains under MinuteTech to defeat O Tilted 3–1 on Floor 3, solves Floor 4's clock cipher, defeats `____X____` with banana carting on Floor 5, accepts MinuteTech's surrender, rejects SpokeIsHere.\n- *Motivations*: Escape the End Prison and warn/protect the Overworld from ClownPierce and SpokeIsHere.\n- *Relationships*: Teammate and protégé to MinuteTech; enemy of SpokeIsHere.\n- *Affiliations*: Overworld / Former Spawn Kingdom\n- *Equipment*: Coliseum PvP kit (confiscated after Floor 3), stolen maps & cartography table (Floor 4), TNT minecarts, Flame bow, `____X____`'s mace (Floor 5).\n- *Status Changes*: Incarcerated → Escaped End Prison.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bHxLy6Qza3M",
+      "sourceVideoId": "bHxLy6Qza3M",
+      "episodeNumber": 161,
+      "label": "ParrotX2",
+      "text": "- *Appearances*: Full episode (`[00:00:00]`–`[03:59:50]`)\n- *Actions*: Leads 20k-player civilization, flies redstone blimp with villager to Spawn, rescues villagers at Highwater City, defends Capital City and Newtopia, unites Overworld leaders.\n- *Motivations*: Protect the Overworld from ClownPierce's Nether invasion and bridge the divide between old and new players.\n- *Affiliations*: Overworld Alliance (co-leader).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "-YEo4K3UcRk",
+      "sourceVideoId": "-YEo4K3UcRk",
+      "episodeNumber": 163,
+      "label": "ParrotX2",
+      "text": "- **Username / Aliases:** `ParrotX2` / `Parrot`\n- **Appearances:** Entire episode (`00:00:00` – `03:59:50`)\n- **Actions & Motivations:** Forms temporary alliance with Saparata; infiltrates Highwater City and the Nether; leads 10,000 Overworld troops to the Great Sea; decodes Pigpen and Vigenère ciphers; fails to sway Ten; survives ShoeBilly_'s betrayal and resolves to invade the Nether.\n- **Affiliations:** Overworld Coalition / Spawn Kingdom.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

@@ -1,0 +1,29 @@
+{
+  "references": [
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Arcn",
+      "text": "| **Arcn** | `Arcn` | ArchMinecraft | `01:06:30` | `01:17:20` | **Chunk Banned** (`01:17:15`) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "Arcn",
+      "text": "| **Arcn** | `Arcn` | Arcane, Arkin | `@arcnmc` | `00:21:30`–`00:24:05`, `01:04:30`–`01:06:25` | **Antagonist / Traitor.** Hired as the empire's guard for 18 stacks of XP; betrays Wemmbu and Eggchan to Jaden_MAN for higher pay (`01:05:35`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "29tLMMQ6YCc",
+      "sourceVideoId": "29tLMMQ6YCc",
+      "episodeNumber": 33,
+      "label": "Arcn",
+      "text": "| **Arcn** | `Arcn` | Arin (caption) | `@ArcnMC` | `00:18:22`–`00:23:55`, `00:34:30`–`00:39:50` | Captures Wemmbu; wins 1v1 totem-pop duel; wields a Mace in castle fight. |",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

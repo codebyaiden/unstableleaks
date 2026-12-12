@@ -1,0 +1,597 @@
+{
+  "references": [
+    {
+      "episodeId": "wG9dbWNsems",
+      "sourceVideoId": "wG9dbWNsems",
+      "episodeNumber": 1,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `00:03:18` | `00:56:38` | Alive; hostile toward Spoke, hunting his secrets |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "soYelcGVPac",
+      "sourceVideoId": "XyK-6IF3M50",
+      "episodeNumber": 2,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `00:00:04` | `00:34:05` | Alive; manipulating Parrot and Guardians |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "s4Qm81fKfyk",
+      "sourceVideoId": "s4Qm81fKfyk",
+      "episodeNumber": 3,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `00:00:00` | `00:51:19` | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "J0Jj6A72OoE",
+      "sourceVideoId": "J0Jj6A72OoE",
+      "episodeNumber": 5,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `00:05:55` | `03:05:55` | Alive; hunts Parrot & Spoke |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "o8ocybrrdfw",
+      "sourceVideoId": "o8ocybrrdfw",
+      "episodeNumber": 6,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `00:00:00` | `03:00:12` | Alive; vows to build chunk-ban prisons |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "wbTIN42an0o",
+      "sourceVideoId": "wbTIN42an0o",
+      "episodeNumber": 8,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `00:00:00` | `03:31:11` | Alive; betrayed & griefed by Zam |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VSI12NnAnAY",
+      "sourceVideoId": "VSI12NnAnAY",
+      "episodeNumber": 9,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `01:37:55` | `02:09:00` | Alive; shelters Parrot briefly |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_qc8ZF2KyeQ",
+      "sourceVideoId": "_qc8ZF2KyeQ",
+      "episodeNumber": 10,
+      "label": "Wemmbu (Wemmbu)",
+      "text": "Protagonist; broke after Zam's betrayal, becomes a mercenary bomber, teams with Parrot and Wifies, rebuilds an Orbital Strike Cannon, raids the Treasure Hunters' Vault, and declares war on Zam.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ybh0HAC88MA",
+      "sourceVideoId": "ybh0HAC88MA",
+      "episodeNumber": 12,
+      "label": "Wemmbu (wemmbumc)",
+      "text": "Hired by Boosfer to bomb Rekrap's valley (`01:35:40`), persuaded by Parrot to spare the underground base and destroy the Treasure Hunters' HQ instead (`01:43:05`–`02:50:20`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3N712OoF_FY",
+      "sourceVideoId": "3N712OoF_FY",
+      "episodeNumber": 13,
+      "label": "Wemmbu (Wemmbu)",
+      "text": "Protagonist; wages war on the Zam Empire, recruits ManePear, rescues Ro's nation from FlameFrags, abducts 3 Zam officers, breaks Eggchan out, and obliterates the Zam Empire with pre-charged orbital strikes before being captured by ClownPierce.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "76GgWa0Lb-E",
+      "sourceVideoId": "umgRNJBOn7w",
+      "episodeNumber": 14,
+      "label": "Wemmbu (Wemmbu)",
+      "text": "Protagonist; survives Zam's initial betrayal, recruits Eggchan and later Kenadian, and escapes Proton via a 25-TNT-minecart Ender Pearl Launcher (`03:13:54`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "olL0XFoPRZk",
+      "sourceVideoId": "olL0XFoPRZk",
+      "episodeNumber": 15,
+      "label": "Wemmbu (wemmbumc)",
+      "text": "Outside ally; visits Proton twice (`01:21:50`, `02:21:30`), sets his pearl in the honey stasis (`02:27:10`), and delivers `10` shulkers of contraband (`02:45:50`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "EAzylenTscQ",
+      "sourceVideoId": "EAzylenTscQ",
+      "episodeNumber": 17,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | Protagonist; Prisoner | `00:00:00` – `03:06:34` | **Alive** (Escaped the room; surrendered Mace to ClownPierce; searching for Eggchan) |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "haxHwlvEN5g",
+      "sourceVideoId": "haxHwlvEN5g",
+      "episodeNumber": 20,
+      "label": "Wemmbu (POV)",
+      "text": "Resourceful, rebellious PvPer who accidentally discovers Skyblock Civilization, exposes Jaron's contraband hypocrisy, and escapes with a rare mace.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPExvQkv_iI",
+      "sourceVideoId": "YPExvQkv_iI",
+      "episodeNumber": 23,
+      "label": "Wemmbu (POV)",
+      "text": "Protagonist of the episode. Seeks combat mastery under ManePear, learns restock optimization and mace PvP, and ultimately sacrifices his prized mace **Gambit** to save Eggchan from FlameFrags.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CpNP39w2hEk",
+      "sourceVideoId": "CpNP39w2hEk",
+      "episodeNumber": 26,
+      "label": "Wemmbu",
+      "text": "Protagonist; fiercely determined to beat ClownPierce, obtains two Maces (one from the beacon trap, one ransomed from FerreMC), leads the Spawn Prison distraction, and holds ClownPierce in a 30-minute 1v1 duel.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MXD53PF5nvY",
+      "sourceVideoId": "MXD53PF5nvY",
+      "episodeNumber": 28,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | Wemmbu (`@wemmbumc`) | Throughout (`00:00:00`–`00:54:05`) | **Protagonist / POV.** Retired Mafia fighter attempting to live peacefully 14M blocks out; forced into building a megabase trap and eventually dueling Theo. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "MXD53PF5nvY",
+      "sourceVideoId": "MXD53PF5nvY",
+      "episodeNumber": 28,
+      "label": "Wemmbu",
+      "text": "- **Motivations:** Initially refuses to fight Theo out of principle (*\"I just don't want to give him what he wants\"*); shifts to realizing intimidation and power are required to protect builds on the server (`00:54:00`).\n- **Relationships:** Best friends with Eggchan; blackmails _Kenadian_ using Wifies's leaked stasis spreadsheet (`00:21:35`), though later feels guilty enough to go save her when Theo takes her hostage (`00:43:00`).\n- **Equipment:** Mace, Netherite armor, Elytra, Wind Charges, Ender Pearls, Totems of Undying, Axe (for insta-mining mushroom blocks).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "9-LyPLUoX-o",
+      "sourceVideoId": "9-LyPLUoX-o",
+      "episodeNumber": 30,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | Wemmbu (`@wemmbumc`) | Throughout (`00:00:00`–`01:07:35`) | **Protagonist / POV.** Co-founder and enforcer of the Eggchan Empire; wipes out ~20 Pirates, grows disillusioned with Eggchan's tyranny, and surrenders his gear to save Eggchan. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "29tLMMQ6YCc",
+      "sourceVideoId": "29tLMMQ6YCc",
+      "episodeNumber": 33,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu, Wemb, Bamboo (caption) | `@wemmbumc` | Throughout (`00:00:00`–`00:47:54`) | Exiled to Great Sea; robbed Pirates; lost duel to Arcn; allied with Theo; chases Jaden into the pit. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "29tLMMQ6YCc",
+      "sourceVideoId": "29tLMMQ6YCc",
+      "episodeNumber": 33,
+      "label": "Wemmbu (Wemmbu)",
+      "text": "- *Motivations:* Revenge on Jaden_MAN for destroying the Eggchan Empire and exiling them; protecting Eggchan; escaping the Great Sea.\n- *Equipment:* Secretly retained **Mace**, Trial Chamber iron armor -> stolen Protection I–III diamond armor -> Protection IV Unbreaking III helmet (from Eggchan), Wind Charges, Slowness Arrows, Riptide Trident (from Theo).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "48fZaSwUdmg",
+      "sourceVideoId": "48fZaSwUdmg",
+      "episodeNumber": 36,
+      "label": "Wemmbu",
+      "text": "POV protagonist. Former/skilled mace-wielder seeking revenge on Jaden_MAN and recovery of his stolen mace. Initially dismissive of teamwork and lore, he reluctantly forms a 4-person squad, honors Rejoicin's memory by sparing Jaden's life, and traps Jaden indefinitely. Equipped with Riptide trident, Mace, Protection IV armor (upgraded at trading hall), and later the Palace Elytra.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VKAJNHx40xQ",
+      "sourceVideoId": "VKAJNHx40xQ",
+      "episodeNumber": 38,
+      "label": "Wemmbu",
+      "text": "POV protagonist. Starts with only a Mace and Efficiency IV pickaxe; upgrades to enchanted armor, saturation stew, rockets, and totems to duel FlameFrags to a stalemate.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Vhnn_sG7xUk",
+      "sourceVideoId": "Vhnn_sG7xUk",
+      "episodeNumber": 39,
+      "label": "Wemmbu",
+      "text": "Arrives for a rematch with Elytra and Mace; fights FlameFrags to a stalemate after Slow Falling counters his mace, then gives FlameFrags Spoke's base coordinates.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "u2CxccaHBhM",
+      "sourceVideoId": "u2CxccaHBhM",
+      "episodeNumber": 42,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | \"Wimbleu\"/\"Wemu\" (ASR) | `@wemmbumc` | `00:00:00`–`00:34:35` (POV) | Solo | Survived; looted Mafia City, defeated WyLL_'s guards |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8bvsM_u1Lh0",
+      "sourceVideoId": "8bvsM_u1Lh0",
+      "episodeNumber": 43,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | \"Webu\" (ASR) | `@wemmbumc` | `00:00:00`–`00:28:35` (POV) | Solo / Ally to loppezz | Survived; failed to save Ice Mountain; gifted Netherite to loppezz |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "VBhOumCHKac",
+      "sourceVideoId": "VBhOumCHKac",
+      "episodeNumber": 47,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | `@Wemmbu` | Protagonist (POV). Helps Baablu get End Crystals, duels MinuteTech, gets betrayed by Baablu/Fantst, allies with MinuteTech, defeats 3 duped dragons, spares Baablu. | Former branch leader of PrinceZam Empire; uneasy ally of MinuteTech; enemy of Fantst. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "RDsvjW82SRc",
+      "sourceVideoId": "RDsvjW82SRc",
+      "episodeNumber": 49,
+      "label": "Wemmbu",
+      "text": "POV protagonist. Mace specialist aiming to win the Elytra and defeat FlameFrags. Places 2nd (runner-up).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8UQ6nkR-tXk",
+      "sourceVideoId": "8UQ6nkR-tXk",
+      "episodeNumber": 50,
+      "label": "Wemmbu",
+      "text": "FlameFrags's rival and Grand Finals opponent (runner-up).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "C2LjQWaKZek",
+      "sourceVideoId": "C2LjQWaKZek",
+      "episodeNumber": 53,
+      "label": "Wemmbu",
+      "text": "— *POV / Protagonist*\n- **Actions:** Loses his Breach mace to Sharpness's pot trap, launches to the Farlands via 4CVIT's cannon, fights Sharpness three times, discovers repeating chunks, broken F3, wiped ender chests, and Zam Empire echoes, and saves Sharpness from the void to preserve his mace.\n- **Equipment:** Netherite gear, second mace (Density), elytra, wind charges, fishing rod, totems.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "kpUHhYpHolg",
+      "sourceVideoId": "kpUHhYpHolg",
+      "episodeNumber": 54,
+      "label": "Wemmbu",
+      "text": "— *POV / Protagonist*\n- **Actions:** Evades The Avengers' first ambush, witnesses Burgle5's echo, defeats Lakerek and Mxsterwu at the Golden Temple, defeats and interrogates Fantst, teams up with FlameFrags during the Ice Spikes battle, recovers his Breach mace, and commits to finding The Forge.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "7WMdry6jMxA",
+      "sourceVideoId": "7WMdry6jMxA",
+      "episodeNumber": 55,
+      "label": "Wemmbu",
+      "text": "— *Rival / Temporary Ally*\n- **Actions:** Survives the first ambush, fights at the Ice Spikes, temporarily teams with FlameFrags to rout The Avengers, and receives his mace back.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UC17MxP9b0A",
+      "sourceVideoId": "UC17MxP9b0A",
+      "episodeNumber": 58,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | The Destroyer (by Eggchan) | Protagonist / POV (`00:00:00`–`00:46:35`) | **Affiliation:** Duo with Eggchan. **Actions:** Hunts for The Forge; destroys Farlands Trial Chamber vaults; loots 47 Enchanted Golden Apples; discovers Memory 7; defeats Firestar2008 (forced stasis) and Nitenly (forced stasis twice); vows to enter the void beyond. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QhxnImk2GFQ",
+      "sourceVideoId": "QhxnImk2GFQ",
+      "episodeNumber": 60,
+      "label": "Wemmbu",
+      "text": "- **Appearances:** `00:00:00` – `01:14:35` (Protagonist / POV)\n- **Actions & Motivations:** Driven to find **The Forge** beyond the Farlands; infiltrates Void City, upgrades gear at the villager hall, trains Firestar for intel, decodes and fires the Orbital Strike Cannon array, and defeats Serpent & Nightly before returning through the End Portal.\n- **Equipment:** God-tier Netherite armor (Silence armor trims), mace, elytra, tipped arrows, lodestone compass, ender pearls.\n- **Relationships:** Close partner to **Eggchan**; adversarial/uneasy truce with Serpent, Nightly, GG Gamer, and Firestar.\n- **Status:** Alive; returns through the Void City End Portal toward spawn.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "oBZ7ydMaQis",
+      "sourceVideoId": "oBZ7ydMaQis",
+      "episodeNumber": 64,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | Wemmbu (`@wemmbumc`) | Throughout (`00:00:00`–`00:36:15`) | **Protagonist / POV.** Returns from the Farlands with 100 Orbital Strike Cannons; destroys Capital City's garden, LAW's base, and Jaden's castle; defeats FlameFrags to claim the title of strongest. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "6skFEOjUros",
+      "sourceVideoId": "6skFEOjUros",
+      "episodeNumber": 65,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Wemmbu | `@wemmbumc` | `00:37:44`–`00:56:20` (flashforward `00:00:15`) | **Main Antagonist.** Hunts Flame down with Orbital Strike Cannons, mace, and Wardens; breaks Flame's chestplate and claims the title of strongest. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F06GCUbg1EA",
+      "sourceVideoId": "F06GCUbg1EA",
+      "episodeNumber": 69,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | N/A | `@wemmbumc` | `00:35:30`–`00:41:30` | Battles FlameFrags at the Mafia stash with Orbital Strike Cannons; falsely believed killed by Spoke. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "j1cyBXZhqTs",
+      "sourceVideoId": "j1cyBXZhqTs",
+      "episodeNumber": 70,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | \"Invisible Knight\" (later), \"Mr. Invisible\" | `@wemmbumc` | Throughout (`00:00:00`–`00:57:36`) | Fakes death; joins Capital City Guard Force; identity exposed to Boosfer & Boomie. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "QlW3qCTCfK4",
+      "sourceVideoId": "QlW3qCTCfK4",
+      "episodeNumber": 71,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | \"Angry Toenail\" (by LobsterMan), \"Helmet\" | `@wemmbumc` | Throughout (`00:00:00`–`01:01:47`) | Kills Boomie & TheLobsterMan; identity revealed to Jaden_MAN; spares Jaden's empire. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ex9FC7A-A1I",
+      "sourceVideoId": "ex9FC7A-A1I",
+      "episodeNumber": 73,
+      "label": "Wemmbu",
+      "text": "- **Aliases:** Invisible Player\n- **Appearances:** Throughout (`00:00:00` – `00:51:54`)\n- **Actions:** Trades pearls silently with FlameFrags; brews invisibility; visits Eggchan in the End; recruits Salvationism and Capital City guards; raids Flame's base; baits Flame and Boosfer into a desert void trap; turns Flame against Boosfer; follows Boosfer into the Nether void trap.\n- **Motivations:** Maintain his faked death and secret identity by eliminating Boosfer without appearing in the kill feed.\n- **Relationships:** Secretly allied/friendly with Eggchan; manipulating Salvationism; hunted by/rivaling FlameFrags and Boosfer.\n- **Equipment:** Invisibility potions, voice changer, Riptide trident, ender pearls, combat armor/weapons.\n- **Status Changes:** Pulled into Boosfer's Nether void trap at the episode's cliffhanger.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "7As1EXxthAA",
+      "sourceVideoId": "7As1EXxthAA",
+      "episodeNumber": 75,
+      "label": "Wemmbu",
+      "text": "- **Appearances:** Throughout (`00:00:01` – `01:09:37`)\n- **Actions:** Survives the Nether void trap; steals Happy Ghast Morasha; fights maxed Wither Skeletons and Soul Keepers; captured and forms a truce with Boosfer; kills AuvmorUndead, KiaranTheHold0, ThirdEyeOpened, and DocDespair8; escapes via bedrock pearl glitch and wind charges; spares Boosfer under a silence pact.\n- **Motivations:** Escape The Underworld and protect his secret identity.\n- **Equipment:** Invisibility potions, unenchanted mace (via Boosfer), ender pearls, wind charges, Shulker box (inaccessible due to block-placing restriction).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8cUugaivbew",
+      "sourceVideoId": "8cUugaivbew",
+      "episodeNumber": 79,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | Invisible Knight (disguise) | `Wemmbu` | POV Protagonist | Framed by LAW, confronts impersonator, sets codeword with Eggchan, fights 2v1 at Boosfer's island, breaks out of courtroom obsidian trap, unmasks ParrotX2. | Protecting his faked-death secret while refusing to abandon his signature trims/voice. | Diamond armor w/ Netherite Dune trims, mace, Riptide trident, invisibility potions, voice changer. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rDMwg4wtbjs",
+      "sourceVideoId": "rDMwg4wtbjs",
+      "episodeNumber": 83,
+      "label": "Wemmbu",
+      "text": "Exposed as the Invisible Knight. Proposes the temporary truce against LAW and the final 2-vs-All-of-LAW showdown with LettuceK.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YCxuX6G7FcA",
+      "sourceVideoId": "YCxuX6G7FcA",
+      "episodeNumber": 85,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | `@wemmbumc` | Temporary ally & 1v1 rival. Uses nukes/mace against LAW, gives Flame spare elytra/mace, loses Mafia chestplate and concedes to Flame. | Rival of FlameFrags. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YFmakMh8sWU",
+      "sourceVideoId": "YFmakMh8sWU",
+      "episodeNumber": 86,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | `@Wemmbu` | Protagonist (POV). Fake identity exposed; teams with Flame to fight LAW; robs Black Market; loses 1v1 rematch to Flame; cornered at the end. | Rival/ally of FlameFrags; enemy of LAW. | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "zCqJWe1dczo",
+      "sourceVideoId": "zCqJWe1dczo",
+      "episodeNumber": 89,
+      "label": "Wemmbu",
+      "text": "- **Appearances:** `00:07:22` – `00:08:00` (captured on stage at the Northern Council).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "FET2iLvAeQQ",
+      "sourceVideoId": "FET2iLvAeQQ",
+      "episodeNumber": 90,
+      "label": "Wemmbu",
+      "text": "- **Appearances:** `00:00:00` – `00:48:03` (Protagonist / POV)\n- **Actions & Motivations:** Captured weakened after fighting FlameFrags; hides two items in an ender chest, endures prison labor and the Northern Council parade, briefly escapes via Spoke, gets recaptured and pumpkin-bound, and rejects Spoke's conditional prison-break offer.\n- **Status:** Alive; locked in solitary confinement with a Curse of Binding pumpkin.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "JzOZVD8z7YM",
+      "sourceVideoId": "JzOZVD8z7YM",
+      "episodeNumber": 93,
+      "label": "Wemmbu",
+      "text": "— *POV / Protagonist*\n- **Actions:** Smuggles contraband, wins 1v1 prison drills, leads a failed tunnel breakout, accepts Spoke's loyalty deal under duress, fights out of LAW Prison, and resolves to return to the Farlands.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rmaDqwFVD0I",
+      "sourceVideoId": "rmaDqwFVD0I",
+      "episodeNumber": 94,
+      "label": "Wemmbu",
+      "text": "— *Supporting / Reluctant Assassin*\n- **Actions:** Initially refuses Spoke's deal, accepts after Spoke kills the solitary guards, escapes LAW Prison, and attempts to kill Leo at the Infinity Base.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "KgsTBDRttPg",
+      "sourceVideoId": "KgsTBDRttPg",
+      "episodeNumber": 95,
+      "label": "Wemmbu",
+      "text": "— *POV / Protagonist*\n- **Actions:** Escapes LAW territory, battles Lawmen at the 2v1000 site, fails to get a pearl cannon from 4CVIT, reunites with MinuteTech and Eggchan, botches Spoke's assassination of Leo, frees Eggchan via the End Portal pearl trick, breaks through Capital City and the Great Sea tunnel, and is rescued by Jaden_MAN.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "HNnqJmlLR_w",
+      "sourceVideoId": "HNnqJmlLR_w",
+      "episodeNumber": 97,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | Protagonist / POV (`00:00:00`–`01:13:00`) | **Affiliation:** Allied with Eggchan and Jaden's Pirate City. **Actions:** Hunts the Rare Item Collector; interrogates Frog Civ, DaFraDo, and slime merchant; defeats Ouroboroid; fails to stop LettuceK from stealing the music discs. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "s0UdN6baK2c",
+      "sourceVideoId": "s0UdN6baK2c",
+      "episodeNumber": 101,
+      "label": "Wemmbu",
+      "text": "- **Appearances:** Throughout (`00:00:00` – `01:09:08`)\n- **Actions:** Leads Pirates in the first assault; launched 1M blocks away; clears 30 Elder Guardians for Sunken City builders; retrieves Linnwyrm's *Log of the Sea* and receives Riptide III trident + Netherite gear; infiltrates LAW's compound with Eggchan; crafts a Spear; kills TheG0DofWar; destroys the Orbital Strike Cannon; retreats from Pirate City.\n- **Equipment:** Mace, Elytra, Riptide III Trident, Netherite armor (trimmed), Spear, TNT minecart, Flame bow, Wind charges.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Udk48Sm60yE",
+      "sourceVideoId": "Udk48Sm60yE",
+      "episodeNumber": 106,
+      "label": "Wemmbu",
+      "text": "- **Motivations:** Initially reluctant, agrees to return to expose LettuceK; harbors deep resentment toward Parrot for exposing his fake death (see Ep #107 for his secret plot).\n- **Key Actions:** Fights through King's River and LAW's Graveyard; bluffs SargeLAW with 137 TNT minecarts; boxes Parrot and nearly kills him before sparing him; appears on stage to disprove his \"death.\"\n- **Status:** Alive.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CU2HOhS9yOo",
+      "sourceVideoId": "CU2HOhS9yOo",
+      "episodeNumber": 107,
+      "label": "Wemmbu",
+      "text": "- **Motivations:** Initially seeks revenge on Parrot for exposing his fake death; ultimately spares Parrot and pivots to recovering his Farlands superweapons (elytra mace and orbital strikes) to crush The LAW.\n- **Key Actions:** Plots with eggchan to kill Parrot; solos 4 LAWmen including `xXFadingKnightXx`; spares Parrot; exposes LettuceK's lie on stage; launches via ender pearl cannon toward the Farlands.\n- **Status:** Alive; en route to the Farlands.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4hJr0kmjKlo",
+      "sourceVideoId": "4hJr0kmjKlo",
+      "episodeNumber": 108,
+      "label": "Wemmbu",
+      "text": "Protagonist / POV. Motivated to reclaim his Orbital Strike Cannons to overthrow The LAW. Deceives JamatoP with the SerpentBound story, loses his elytra durability against Withers before mending it, and rigs a stasis-reload link to his orbital cannon before entering the End.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "CLm57ZHTJvQ",
+      "sourceVideoId": "CLm57ZHTJvQ",
+      "episodeNumber": 111,
+      "label": "Wemmbu",
+      "text": "Protagonist / POV. Survives the LAW-fortified End without orbitals, recovers MinuteTech's stash, breaks through to the Overworld, and annihilates the 1,000-player LAW army with Orbital Strike Cannons before being checkmated by LettuceK's hostage reveal.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "f_aRA-KcTQs",
+      "sourceVideoId": "f_aRA-KcTQs",
+      "episodeNumber": 114,
+      "label": "Wemmbu",
+      "text": "Protagonist / POV. Rescues Jaden_MAN indirectly by distracting LettuceK, nukes LAW waves, rescues Parrot/Theo, battles TheG0DofWar and Purpled, defends Jaden from Flame, and casts the deciding vote to spare LettuceK.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "YPWMMa4XxLs",
+      "sourceVideoId": "YPWMMa4XxLs",
+      "episodeNumber": 115,
+      "label": "Wemmbu",
+      "text": "Flame's rival and temporary ally; storms LAW Prison and coastal base with Flame, then defends Jaden_MAN from Flame post-battle.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "La1zClF8jdY",
+      "sourceVideoId": "La1zClF8jdY",
+      "episodeNumber": 116,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | Wimbu, \"The Legendary Wemmbu\" | `@wemmbumc` | Refuses Arachnid's summons; defends Wheat Kingdom; wins 4v4; clears tomb; defeats Wraith; returns mace. | Needs building blocks; wants to help/protect Wheat Kingdom (and briefly tempted by the mace). | Full Netherite armor, 2 Maces, Elytra, Stab-shot gear. **Alive.** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "qkXpSSmDKXw",
+      "sourceVideoId": "qkXpSSmDKXw",
+      "episodeNumber": 121,
+      "label": "Wemmbu",
+      "text": "- **Username / Aliases:** `Wemmbu` (captions: *Webu* / *Wembo* / *Wimbleu*)\n- **Appearances:** Entire episode (`00:00:00` – `00:44:35`)\n- **Actions & Motivations:** Escapes the initial ambush thanks to Eggchan; infiltrates the Deep Dark civilization; rescues Eggchan; defeats 300+ players and forces the 1,000-player army to retreat.\n- **Equipment:** Starts in Protection II armor (`00:00:15`), uses Orbital Strike Cannon (`00:00:45`), steals trimmed commander's god Netherite pants (`00:09:36`), wears knight disguise with Swift Sneak (`00:13:00`), and receives full god armor from Lord Ren's stash (`00:34:30`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Zw_HE1mQ7rA",
+      "sourceVideoId": "Zw_HE1mQ7rA",
+      "episodeNumber": 128,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | `Wemmbu` | POV Protagonist | Protects Eggchan, fights tavern bandits, infiltrates Dizzyu's base, gets captured in flying machine, rescued by Parrot, defeats and bans the assassin. | Protecting Eggchan and uncovering who hired the assassin. Allied with Eggchan; owes Parrot a favor. | Mace, Elytra, orbitals (lost Farlands stasis), Netherite gear. Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "ZjO0dep5VjU",
+      "sourceVideoId": "ZjO0dep5VjU",
+      "episodeNumber": 131,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | `Wemmbu` | POV Protagonist | Teams briefly with assassin, fights yungymc at fishing village, investigates Wheat Village, raids Flame's base, visits Linnwyrm, infiltrates island maze, faces Arach1nd's ultimatum. | Rescuing Eggchan at any cost. Allied with Jaden_MAN; reluctant truce with FlameFrags. | Mace, orbitals, Elytra, Netherite gear (briefly leather disguise). Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "3Uhv1tJo7gc",
+      "sourceVideoId": "3Uhv1tJo7gc",
+      "episodeNumber": 132,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | Wimbleu / Wimoo / Wimu (captions) | Major Character (`00:17:15`–`00:39:50`) | Former rival of Flame and wielder of the Orbital Strike Cannons. Blows up Flame's base rescuing Eggchan, then allies briefly with Flame and Jaden to track the assassin. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "bP86n9nFoJY",
+      "sourceVideoId": "bP86n9nFoJY",
+      "episodeNumber": 133,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | — | Antagonist (`01:04:14`–`01:08:50`) | Arrives by sky with Yungyx and Arachn1d to obliterate Highwater City with Orbital Strike Cannons. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_6ucSC1-7ZI",
+      "sourceVideoId": "_6ucSC1-7ZI",
+      "episodeNumber": 134,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | Wembu / Weber / Wamoo (captions) | POV Protagonist (`00:00:00`–`01:58:54`) | Forced to join the Kingdom of the Caves to save Eggchan. Rises from bottom feeder to Royalty/second-in-command; raids Dione4K, infiltrates Merchant City, assassinates ParamountX, and destroys Highwater City. Status: Alive. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_hyFGrcVv5U",
+      "sourceVideoId": "_hyFGrcVv5U",
+      "episodeNumber": 136,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` (`@wemmbumc`) | — | Protagonist / POV | **Motivation:** Free Eggchan from Arachnid's captivity. **Actions:** Duels ShoeBilly, defies orders by orbitaling Steampunk City, fights FlameFrags/Jaden_MAN/Spongs, plants TNT at Codmaster's house, bombs both sides at Capital City. **Status:** Betrayed by Arachnid and dropped into the Purge pit (`00:55:31`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "UnFIrVKA9Zc",
+      "sourceVideoId": "UnFIrVKA9Zc",
+      "episodeNumber": 137,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | — | Cave Kingdom enforcer | Arrives mid-battle at Highwater (`00:24:28`), fights Flame/Jaden/Spongs at Cave Kingdom (`00:40:20`), bombs Capital City killing 800+ innocents, flees after dueling Flame (`01:17:41`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "NT2Is90lFoI",
+      "sourceVideoId": "NT2Is90lFoI",
+      "episodeNumber": 138,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` (`@wemmbumc`) | — | Cave Kingdom enforcer | Bombs Capital City (`00:59:44`–`01:02:40`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "4v_jk0w7wR0",
+      "sourceVideoId": "4v_jk0w7wR0",
+      "episodeNumber": 139,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` (`@wemmbumc`) | — | Protagonist / POV | **Motivation:** Survive the Purge, reunite with Eggchan, and ban Arachnid. **Actions:** Clutches drop on cobwebs, allies with Yungyx, escapes Royal Guard & InfamousJJ/Dione4K, vows to ban Arachnid (`01:57:10`). |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ym2wmd19S_c",
+      "sourceVideoId": "Ym2wmd19S_c",
+      "episodeNumber": 140,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `\"Wimbleu\"` / `\"Wimoo\"` (auto-captions) | Antagonist / Rival (`00:34:11`–`00:52:47`) | Uses explosives and mace in the upside-down forest duel; intentionally throws the fight late (`00:49:51`–`00:51:40`); reveals he planned to return Eggchan's pearls out of friendship and asks for a real fight later. |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "Ytm8WiQLNZA",
+      "sourceVideoId": "Ytm8WiQLNZA",
+      "episodeNumber": 150,
+      "label": "Wemmbu",
+      "text": "Protagonist / POV. Overthrows Arachn1d, destroys 15+ stasis pearls, shuts down the Thorns Curse machine, frees Eggchan, and cedes the Cave Kingdom to Yungyx.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "5hG_nAYEC2g",
+      "sourceVideoId": "5hG_nAYEC2g",
+      "episodeNumber": 154,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Protagonist; seeks freedom and survival; reluctantly defends server | Mace, orbital cannons (`-29496, 100, 12561140`), Forge compass; refuses Spoke's empire | Entered **The Underworld** |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "IOS7FKtiyxE",
+      "sourceVideoId": "IOS7FKtiyxE",
+      "episodeNumber": 155,
+      "label": "Wemmbu",
+      "text": "| **Wemmbu** | `Wemmbu` | Spoke's primary rival | Rejects Spoke's alliance; tricks Spoke into self-destructing orbital cannons; flees | Alive |",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "rRcSULCJcAI",
+      "sourceVideoId": "rRcSULCJcAI",
+      "episodeNumber": 164,
+      "label": "Wemmbu",
+      "text": "- **Username / Aliases:** `Wemmbu`\n- **Appearances:** Entire episode (`00:00:00` – `03:59:30`)\n- **Actions & Motivations:** Enters the Underworld seeking the Forge to defeat SpokeIsHere and NULL; uncovers Halastair's name; defeats Agyl twice; reaches Halastair's final test.",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}

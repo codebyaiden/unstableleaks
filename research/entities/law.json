@@ -1,0 +1,93 @@
+{
+  "references": [
+    {
+      "episodeId": "-WtYNyJlGbI",
+      "sourceVideoId": "-WtYNyJlGbI",
+      "episodeNumber": 52,
+      "label": "The Law (LAW)",
+      "text": "Newly formed bounty-hunter/vigilante organization led by LettuceK (\"the sheriff\").\n- **Bounty Assassin Team (B.A.T.):** Led by Leow0ok; their headquarters is shown in ruins.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "dcn93cKGs-Y",
+      "sourceVideoId": "dcn93cKGs-Y",
+      "episodeNumber": 57,
+      "label": "LAW",
+      "text": "Led by **LettuceK**, acting as the primary organized hunting force targeting FlameFrags in this episode.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "oBZ7ydMaQis",
+      "sourceVideoId": "oBZ7ydMaQis",
+      "episodeNumber": 64,
+      "label": "LAW (Old LAW Base)",
+      "text": "Located ~150,000 blocks southwest of Capital City; led by LettuceK and destroyed by Wemmbu's orbital strikes (`00:08:25`, `00:09:45`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "8cUugaivbew",
+      "sourceVideoId": "8cUugaivbew",
+      "episodeNumber": 79,
+      "label": "LAW",
+      "text": "Led by LettuceK, policing Capital City.\n- **Invisible Knights Coalition:** Crowd gathered at the Capital City courtroom (`[00:36:25]`).\n- **Pirate Civilization (mentioned):** Jaden_MAN's faction in the Great Sea.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_cyb2yKhKt4",
+      "sourceVideoId": "_cyb2yKhKt4",
+      "episodeNumber": 80,
+      "label": "LAW",
+      "text": "Justice-enforcing organization led by LettuceK and Deputy_Ace, expanded to ~100 members. Prohibits invisibility inside its walls.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "_486dPklBLU",
+      "sourceVideoId": "_486dPklBLU",
+      "episodeNumber": 96,
+      "label": "LAW",
+      "text": "Hired Swight to assassinate FlameFrags; referenced by trainees as the server's dominant faction.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "HNnqJmlLR_w",
+      "sourceVideoId": "HNnqJmlLR_w",
+      "episodeNumber": 97,
+      "label": "LAW",
+      "text": "Led by LettuceK, invading the Great Sea with railguns and an Orbital Strike Cannon.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "D7hmj_cT-Qk",
+      "sourceVideoId": "D7hmj_cT-Qk",
+      "episodeNumber": 104,
+      "label": "The LAW",
+      "text": "Main antagonistic force motivating Flame's Training Arc.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "F1awawd96H8",
+      "sourceVideoId": "F1awawd96H8",
+      "episodeNumber": 120,
+      "label": "LAW",
+      "text": "Enforces resource authorization, deploys Elites/squads, guards Capital City, and holds former leader LettuceK in prison.\n- **Arachnid's Empire:** Hostile militarized faction demanding wheat tributes and preparing war against King ParrotX2.\n- **Wheat Civilization:** Agricultural settlement represented by Quiet Life.\n- **Northern Council:** Referenced as a landmark near the captured LAW compound (`00:18:30`).",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "pS1bWc29g0Q",
+      "sourceVideoId": "pS1bWc29g0Q",
+      "episodeNumber": 124,
+      "label": "LAW",
+      "text": "Faction that hired FlameFrags to assassinate Mistrul.\n- **Aragnous's Forces:** Rival hunting party tracking FlameFrags outside the Mist walls.",
+      "kind": "reported reference"
+    },
+    {
+      "episodeId": "HDDxxeh3r-E",
+      "sourceVideoId": "HDDxxeh3r-E",
+      "episodeNumber": 129,
+      "label": "LAW (~1,000 soldiers)",
+      "text": "Former largest server army under Sarge; split by defections and routed by Parrot's TNT ambush.\n- **Snowlicker Clan (mentioned):** Wiped out by Ralamus and the bandits (`[00:10:10]`, `[00:14:00]`).",
+      "kind": "reported reference"
+    }
+  ],
+  "disclosure": "Contributor research report; not an independent video or wiki review. Names, timestamps and story claims may require reconciliation."
+}
