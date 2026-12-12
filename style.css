@@ -1818,3 +1818,26 @@ p{overflow-wrap:break-word}
  .profile-banner .profile-name h1{font-size:clamp(29px,8vw,44px)}
 }
 @media(prefers-reduced-motion:reduce){.episode-media-action{transition:none!important;transform:none!important}}
+
+
+/* Long episodes: scan the whole chapter list, then open individual story beats. */
+.episode-detail .episode-chapter{border-bottom:1px solid var(--line);padding:0 0 12px}
+.episode-detail .episode-chapter summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;padding:6px 0 12px;line-height:1.4}
+.episode-chapter summary::-webkit-details-marker{display:none}
+.chapter-label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:clamp(17px,2vw,22px);font-weight:650;overflow-wrap:anywhere}
+.chapter-time{font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.episode-chapter summary>svg{width:18px;height:18px;color:var(--muted);flex:none;transition:transform 180ms var(--ease)}
+.episode-chapter[open] summary>svg{transform:rotate(180deg)}
+.episode-chapter .chapter-body{padding:0 0 8px}
+.episode-detail .lore-history:has(.episode-chapter)>li{padding-bottom:14px}
+.profile-episode-fact{display:grid;grid-template-columns:clamp(88px,12vw,130px) minmax(0,1fr) 16px;align-items:center;gap:10px;margin:8px 0;min-height:64px}
+.profile-episode-fact .episode-thumb{width:100%;border-radius:6px}
+.profile-episode-fact .profile-episode-text{min-width:0;display:grid;gap:4px;line-height:1.4}
+.profile-episode-fact strong{font-size:15px;overflow-wrap:anywhere}
+.profile-episode-fact .meta{font-size:13px;font-weight:400;color:var(--muted)}
+.profile-episode-fact>svg{width:16px;height:16px;color:var(--muted)}
+.episode-detail .episode-cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:0 24px}
+.episode-detail .episode-cast .wiki-entry{padding:12px 0;background:none;border-radius:0;border:0;border-top:1px solid var(--line)}
+.episode-detail .episode-cast .wiki-avatar{width:44px;flex:none}
+@media(hover:hover){.episode-chapter summary:hover .chapter-label,.profile-episode-fact:hover strong{color:var(--accent)}}
+@media(prefers-reduced-motion:reduce){.episode-chapter summary>svg{transition:none}}
