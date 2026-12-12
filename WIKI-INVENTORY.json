@@ -93,11 +93,32 @@
       "inspected": [],
       "ids": [
         "FZcTjE_PdBU",
-        "dimensional-war-spoke"
+        "dimensional-war-spoke",
+        "th4ra",
+        "worms",
+        "newtopia",
+        "pearl-orbitals",
+        "wither-cannon",
+        "waterless-stasis-chamber",
+        "grim-canyon-rod",
+        "slice-jr-totem",
+        "underscore",
+        "torrinthetitan",
+        "slicee",
+        "netherworm",
+        "spoke",
+        "grim-nether-titan",
+        "clownpierce",
+        "ten",
+        "null",
+        "nether-kingdom",
+        "soul-canyon",
+        "nether-defense-machine"
       ],
       "imported": [
         "FZcTjE_PdBU: index metadata only",
-        "Episode 166: user-confirmed transcript report, summary and 11 timestamped chapters"
+        "Episode 166: user-confirmed transcript report, summary and 11 timestamped chapters",
+        "Contributor findings integrated into entity histories"
       ],
       "remaining": [
         "review article, sources, media and linked pages",
@@ -3045,14 +3066,24 @@
         "exploit-arc",
         "wonders-cover",
         "empire-arc",
-        "wemmbu-finds-vault"
+        "wemmbu-finds-vault",
+        "spoke-prison-vault",
+        "vault-security",
+        "realreeon",
+        "sharkilz",
+        "only-a-squid",
+        "spoke",
+        "wemmbu",
+        "parrot",
+        "jamato-p"
       ],
       "imported": [
         "s4Qm81fKfyk: index and synopsis",
         "tyrad: partial profile",
         "exploit-arc / The Wonders conceal the experiments",
         "empire-arc / Wemmbu breaks into Spoke’s vault",
-        "Contributor Batch 1: 5 timestamped episode chapters and research notes"
+        "Contributor Batch 1: 5 timestamped episode chapters and research notes",
+        "Contributor findings integrated into entity histories"
       ],
       "remaining": [
         "review article, sources, media and linked pages",
@@ -6015,8 +6046,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "george-junior-guardian"
+      ],
+      "imported": [
+        "Contributor report entity: george-junior-guardian"
+      ],
       "remaining": [
         "review article, sources, media and linked pages"
       ],
@@ -6651,7 +6686,17 @@
         "duped-vaults-hunt",
         "mapicc",
         "leow0ok",
-        "roshambogames"
+        "roshambogames",
+        "roshambo-vault-network",
+        "jungle-sky-vault",
+        "jepexx-emerald-city",
+        "squiddo-wooden-castle",
+        "george-junior-guardian",
+        "capri",
+        "merffinn",
+        "spoke",
+        "therealsquiddo",
+        "flamefrags"
       ],
       "imported": [
         "E5jfdzB6RnY: index and synopsis",
@@ -6663,7 +6708,8 @@
         "roshambogames / The vaults",
         "jepexx / A vault beneath his field",
         "planetlord / The sky vault",
-        "Contributor Batch 1: 7 timestamped episode chapters and research notes"
+        "Contributor Batch 1: 7 timestamped episode chapters and research notes",
+        "Contributor findings integrated into entity histories"
       ],
       "remaining": [
         "review article, sources, media and linked pages",
@@ -6775,7 +6821,18 @@
         "exploit-arc",
         "impossible-armour",
         "wonders-destroyed",
-        "jamato-p"
+        "jamato-p",
+        "master-builders",
+        "wonder-guardians",
+        "wonders",
+        "orbital-strike-cannon",
+        "all-protections-armor",
+        "world-tearer",
+        "greg-mob",
+        "rodrick-mob",
+        "manny-mob",
+        "spoke",
+        "wemmbu"
       ],
       "imported": [
         "wG9dbWNsems: index and synopsis",
@@ -6789,7 +6846,8 @@
         "jamato-p / Where the partnership broke",
         "therealsquiddo / Building the Wonders",
         "roshambogames / Recruitment",
-        "Contributor Batch 1: 8 timestamped episode chapters and research notes"
+        "Contributor Batch 1: 8 timestamped episode chapters and research notes",
+        "Contributor findings integrated into entity histories"
       ],
       "remaining": [
         "review article, sources, media and linked pages",
@@ -12371,8 +12429,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "th4ra"
+      ],
+      "imported": [
+        "Contributor report entity: th4ra"
+      ],
       "remaining": [
         "resolve destination"
       ],
@@ -12534,8 +12596,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "monarch-civilization"
+      ],
+      "imported": [
+        "Contributor report entity: monarch-civilization"
+      ],
       "remaining": [
         "review article, sources, media and linked pages"
       ],
@@ -12944,8 +13010,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "newtopia"
+      ],
+      "imported": [
+        "Contributor report entity: newtopia"
+      ],
       "remaining": [
         "review article, sources, media and linked pages"
       ],
@@ -13300,8 +13370,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "orbital-strike-cannon"
+      ],
+      "imported": [
+        "Contributor report entity: orbital-strike-cannon"
+      ],
       "remaining": [
         "review article, sources, media and linked pages"
       ],
@@ -15555,8 +15629,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "sharkilz"
+      ],
+      "imported": [
+        "Contributor report entity: sharkilz"
+      ],
       "remaining": [
         "resolve destination"
       ],
@@ -16709,8 +16787,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "th4ra"
+      ],
+      "imported": [
+        "Contributor report entity: th4ra"
+      ],
       "remaining": [
         "review article, sources, media and linked pages"
       ],
@@ -18330,8 +18412,12 @@
       "lastInspected": null,
       "sections": [],
       "inspected": [],
-      "ids": [],
-      "imported": [],
+      "ids": [
+        "worms"
+      ],
+      "imported": [
+        "Contributor report entity: worms"
+      ],
       "remaining": [
         "review article, sources, media and linked pages"
       ],
@@ -18528,11 +18614,17 @@
       "sections": [],
       "inspected": [],
       "ids": [
-        "soYelcGVPac"
+        "soYelcGVPac",
+        "wemmbu",
+        "parrot",
+        "roshambogames",
+        "fantst",
+        "exploit-arc"
       ],
       "imported": [
         "soYelcGVPac: index and synopsis",
-        "Contributor Batch 1: 5 timestamped episode chapters and research notes"
+        "Contributor Batch 1: 5 timestamped episode chapters and research notes",
+        "Contributor findings integrated into entity histories"
       ],
       "remaining": [
         "review article, sources, media and linked pages",
@@ -22841,6 +22933,35 @@
     "unplaced": [
       "/wiki/Homunculus1031",
       "/wiki/JakeVC42"
+    ],
+    "reportMatches": [
+      {
+        "slug": "th4ra",
+        "aliases": [
+          "minth4ra",
+          "Devil Girl"
+        ],
+        "status": "Contributor match; exact identity and redirects require independent review"
+      },
+      {
+        "slug": "realreeon",
+        "aliases": [],
+        "status": "Contributor match; exact identity and redirects require independent review"
+      },
+      {
+        "slug": "sharkilz",
+        "aliases": [
+          "Sharkilz_"
+        ],
+        "status": "Contributor match; exact identity and redirects require independent review"
+      },
+      {
+        "slug": "merffinn",
+        "aliases": [
+          "Merfinn"
+        ],
+        "status": "Contributor match; exact identity and redirects require independent review"
+      }
     ]
   }
 }

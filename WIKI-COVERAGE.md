@@ -145,3 +145,7 @@ Imported a user-confirmed Gemini transcript-based report for Spoke's END vs NETH
 ## Contributor Gemini Batch 1 (episodes 1–4)
 
 Added 25 detailed timestamped chapters and selected uncertainty notes to the four existing episode records. Preserved their prior wiki-based summaries, canonical IDs, upload dates and disputed-canon flag. Episode 2 research timestamps refer only to community reupload XyK-6IF3M50, not canonical record soYelcGVPac. No new video records, character life-status changes, or completed wiki article claims. Source report has not been independently verified. Entity and appearance reconciliation remains pending. The next contributor research episode is #5.
+
+## Contributor research — entity reconciliation
+
+Integrated reports for episodes 1–4 and corrected episode 166 into 59 wiki entries, including 29 new canonical or provisional records. Added histories, affiliations, relationships, equipment, locations, items and shared arc evidence. Corrected Th4ra, Commander Underscore, TorrinTheTitan, Neverworm and Newtopia while preserving existing routes. Uncertain usernames, early death/debut claims and visual evidence remain pending; no wiki article marked complete and no artwork permissions inferred.

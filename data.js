@@ -188,7 +188,13 @@ export const data = {
       "affiliations": [
         "Kingdom of the Caves (former)",
         "District 13 (former)",
-        "Pirates (disbanded)"
+        "Pirates (disbanded)",
+        {
+          "targetId": "wonder-guardians",
+          "state": "former",
+          "detail": "Recruited during Spoke's research.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s"
+        }
       ],
       "allies": [
         "Eggchan (best friend)",
@@ -240,6 +246,12 @@ export const data = {
           "type": "Mace",
           "state": "Documented owner",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Crucible"
+        },
+        {
+          "targetId": "orbital-strike-cannon",
+          "state": "Historical use",
+          "detail": "Demonstrated to gain a Guardian position.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s"
         }
       ],
       "relatedIds": [
@@ -247,7 +259,16 @@ export const data = {
         "underworld-arc",
         "story-chronology",
         "exploit-arc",
-        "empire-arc"
+        "empire-arc",
+        "spoke",
+        "wonder-guardians",
+        "parrot",
+        "roshambogames",
+        "tyrad",
+        "realreeon",
+        "sharkilz",
+        "only-a-squid",
+        "spoke-prison-vault"
       ],
       "skinReference": "https://namemc.com/profile/Wemmbu.1",
       "roster": {
@@ -275,7 +296,66 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/e/ee/Wemmbu.png/revision/latest/scale-to-width-down/139?cb=20251226211654",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "wemmbu-1-198",
+          "title": "Investigating Spoke",
+          "summary": "Wemmbu becomes suspicious of Spoke's gear, earns a Guardian position and interferes with the End project.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "wonder-guardians"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=198s",
+          "timestampStart": 198,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "wemmbu-2-276",
+          "title": "A disputed perspective",
+          "summary": "The community reupload depicts Wemmbu coordinating with Roshambo against Parrot. Its possible retcon remains unresolved.",
+          "episodeId": "soYelcGVPac",
+          "season": "Season 1",
+          "relatedIds": [
+            "parrot",
+            "roshambogames"
+          ],
+          "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=276s",
+          "timestampStart": 276,
+          "evidenceType": "disputed-reupload-report"
+        },
+        {
+          "researchKey": "wemmbu-3-1036",
+          "title": "The illegal vault raid",
+          "summary": "Wemmbu tracks Spoke, confronts the vault guards, survives the minecart and lava containment systems, and forces Spoke to retreat. Tyrad's reported death needs visual confirmation.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "tyrad",
+            "realreeon",
+            "sharkilz",
+            "only-a-squid",
+            "spoke-prison-vault"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1036s",
+          "timestampStart": 1036,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "opponent",
+          "state": "historical",
+          "detail": "Confronts him beneath a Wonder and in the vault.",
+          "episodeId": "s4Qm81fKfyk",
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=685s"
+        }
+      ]
     },
     {
       "slug": "parrot",
@@ -331,7 +411,11 @@ export const data = {
         "invisible-mafia-arc",
         "story-chronology",
         "exploit-arc",
-        "empire-arc"
+        "empire-arc",
+        "wonders",
+        "orbital-strike-cannon",
+        "wemmbu",
+        "roshambogames"
       ],
       "skinReference": "https://namemc.com/profile/ParrotX2.1",
       "roster": {
@@ -364,7 +448,34 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/3/39/ParrotX2.png/revision/latest/scale-to-width-down/139?cb=20251207181341",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "parrot-2-2",
+          "title": "Investigating the Wonders",
+          "summary": "The disputed reupload depicts Parrot investigating the monuments, developing a countermeasure and learning of Wemmbu and Roshambo's apparent arrangement. His cannon strike coincides with the final destruction.",
+          "episodeId": "soYelcGVPac",
+          "season": "Season 1",
+          "relatedIds": [
+            "wonders",
+            "orbital-strike-cannon",
+            "wemmbu",
+            "roshambogames"
+          ],
+          "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=2s",
+          "timestampStart": 2,
+          "evidenceType": "disputed-reupload-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "equipment": [
+        {
+          "targetId": "orbital-strike-cannon",
+          "state": "Disputed account",
+          "detail": "Improved cannon in the disputed reupload.",
+          "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=2048s"
+        }
+      ]
     },
     {
       "slug": "spoke",
@@ -415,6 +526,30 @@ export const data = {
           "type": "Mace",
           "state": "Recovered after Jaden’s death",
           "source": "https://unstable-universe-mc.fandom.com/wiki/Maces#Jaden_MAN.27s_Mace"
+        },
+        {
+          "targetId": "all-protections-armor",
+          "state": "Historical possession",
+          "detail": "Pieces were later broken.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s"
+        },
+        {
+          "targetId": "orbital-strike-cannon",
+          "state": "Historical use",
+          "detail": "Used against the Wonders.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=3001s"
+        },
+        {
+          "targetId": "grim-canyon-rod",
+          "state": "Used",
+          "detail": "Received from Grim and activated at the Vortex.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12202s"
+        },
+        {
+          "targetId": "slice-jr-totem",
+          "state": "Consumed",
+          "detail": "Used during the Titan encounter.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=11435s"
         }
       ],
       "relatedIds": [
@@ -424,7 +559,29 @@ export const data = {
         "story-chronology",
         "exploit-arc",
         "empire-arc",
-        "dimensional-war-spoke"
+        "dimensional-war-spoke",
+        "jamato-p",
+        "wemmbu",
+        "wonders",
+        "world-tearer",
+        "all-protections-armor",
+        "orbital-strike-cannon",
+        "spoke-prison-vault",
+        "mapicc",
+        "roshambogames",
+        "jepexx",
+        "roshambo-vault-network",
+        "worms",
+        "netherworm",
+        "underscore",
+        "slicee",
+        "torrinthetitan",
+        "null",
+        "th4ra",
+        "grim-nether-titan",
+        "clownpierce",
+        "newtopia",
+        "nether-defense-machine"
       ],
       "skinReference": "https://namemc.com/profile/SpokeIsHere.1",
       "roster": {
@@ -447,7 +604,112 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/a/ac/SpokeIsHere.png/revision/latest/scale-to-width-down/139?cb=20241023021819",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "spoke-1-0",
+          "title": "The returning exploits",
+          "summary": "Spoke investigates incompatible armor enchantments with JamatoP, commissions the Wonders to conceal their work, and tests unusual items. Their partnership fractures as he escalates his plans. Wemmbu sabotages the End project and confronts him beneath a Wonder; Spoke eventually fires his cannon.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "jamato-p",
+            "wemmbu",
+            "wonders",
+            "world-tearer",
+            "all-protections-armor",
+            "orbital-strike-cannon"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s",
+          "timestampStart": 0,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "spoke-3-2216",
+          "title": "The prison revealed",
+          "summary": "Spoke reveals that the vault is also a prison. Wemmbu survives its defenses and confronts him before he escapes through stasis.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "wemmbu",
+            "spoke-prison-vault"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=2216s",
+          "timestampStart": 2216,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "spoke-4-0",
+          "title": "The anti-dupe campaign",
+          "summary": "Spoke and Mapicc raid duplicated wealth rather than keep it. Their actions damage other players' homes before they locate the enormous hidden stockpile.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "mapicc",
+            "roshambogames",
+            "jepexx",
+            "roshambo-vault-network"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=0s",
+          "timestampStart": 0,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "spoke-166-92",
+          "title": "Defending the Worms",
+          "summary": "Spoke defends Neverworm, rejects Torrin's alliance offer against Parrot and enters the Nether with Slice, Commander Underscore and a small NULL force.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "worms",
+            "netherworm",
+            "underscore",
+            "slicee",
+            "torrinthetitan",
+            "null"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
+          "timestampStart": 92,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "spoke-166-12052",
+          "title": "Breaking the Nether's defenses",
+          "summary": "Following Th4ra's betrayal and the trials, Spoke gains Grim's aid, rescues the Commander, disables the defense system and survives its collapse. He orders the pearl cannons aimed at Newtopia.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "th4ra",
+            "grim-nether-titan",
+            "clownpierce",
+            "underscore",
+            "newtopia",
+            "nether-defense-machine"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s",
+          "timestampStart": 12052,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "relationships": [
+        {
+          "targetId": "jamato-p",
+          "type": "ally",
+          "state": "former",
+          "detail": "Research partnership fractured over the experiments.",
+          "episodeId": "wG9dbWNsems",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2426s"
+        },
+        {
+          "targetId": "mapicc",
+          "type": "ally",
+          "state": "historical",
+          "detail": "Worked together to destroy duplicated resources.",
+          "episodeId": "E5jfdzB6RnY",
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=0s"
+        }
+      ]
     },
     {
       "slug": "flamefrags",
@@ -521,7 +783,30 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/6/69/FlameFrags.png/revision/latest/scale-to-width-down/139?cb=20251224110802",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "flamefrags-4-1155",
+          "title": "Early Empire conflict",
+          "summary": "FlameFrags appears in the report's account of the conflict in PrinceZam's territory. A series debut claim requires broader review.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "zam-empire",
+            "spoke",
+            "mapicc"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=1155s",
+          "timestampStart": 1155,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "zam-empire",
+        "spoke",
+        "mapicc"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "jaden-man",
@@ -1301,8 +1586,31 @@ export const data = {
         "permission": "unverified"
       },
       "relatedIds": [
-        "dimensional-war-spoke"
-      ]
+        "dimensional-war-spoke",
+        "spoke",
+        "ten",
+        "grim-nether-titan",
+        "vortex"
+      ],
+      "history": [
+        {
+          "researchKey": "clownpierce-166-12862",
+          "title": "The Vortex confrontation",
+          "summary": "ClownPierce ambushes Spoke's party, reveals Ten as Grim's replacement, and retreats before the defense complex collapses.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "ten",
+            "grim-nether-titan",
+            "vortex"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12862s",
+          "timestampStart": 12862,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "princezam",
@@ -1482,8 +1790,33 @@ export const data = {
         "status": "https://unstable-universe-mc.fandom.com/wiki/NULL"
       },
       "relatedIds": [
-        "story-chronology"
-      ]
+        "story-chronology",
+        "spoke",
+        "underscore",
+        "worms",
+        "netherworm",
+        "pearl-orbitals"
+      ],
+      "history": [
+        {
+          "researchKey": "null-166-92",
+          "title": "Defense of Neverworm",
+          "summary": "NULL reinforces Slice's defenders and repairs the settlement. It locates a flaw in Nether defenses but loses contact with the infiltration squad.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "underscore",
+            "worms",
+            "netherworm",
+            "pearl-orbitals"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
+          "timestampStart": 92,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "nether-kingdom",
@@ -1505,8 +1838,30 @@ export const data = {
       "relatedIds": [
         "law",
         "ten",
-        "dimensional-war-parrot"
-      ]
+        "dimensional-war-parrot",
+        "clownpierce",
+        "grim-nether-titan",
+        "nether-defense-machine"
+      ],
+      "history": [
+        {
+          "researchKey": "nether-kingdom-166-13892",
+          "title": "Loss of the defense system",
+          "summary": "The portal defense system is destroyed. Grim turns against ClownPierce, who names Ten as his replacement.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "clownpierce",
+            "ten",
+            "grim-nether-titan",
+            "nether-defense-machine"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=13892s",
+          "timestampStart": 13892,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "nitenly",
@@ -3134,7 +3489,8 @@ export const data = {
         "nether-kingdom",
         "parrot",
         "clownpierce",
-        "flamefrags"
+        "flamefrags",
+        "grim-nether-titan"
       ],
       "relationships": [
         {
@@ -3180,6 +3536,20 @@ export const data = {
             "dimensional-war-parrot"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Ten#History"
+        },
+        {
+          "researchKey": "ten-166-13155",
+          "title": "Named as Grim's replacement",
+          "summary": "ClownPierce names Ten as his replacement for Grim. This is a mention, not a verified physical appearance.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "clownpierce",
+            "grim-nether-titan"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=13155s",
+          "timestampStart": 13155,
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "roster": {
@@ -3197,7 +3567,8 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/d/dc/Ten.png/revision/latest/scale-to-width-down/139?cb=20261128192704",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "exploit-arc",
@@ -3232,22 +3603,27 @@ export const data = {
         {
           "eventId": "impossible-armour",
           "title": "Spoke and Jamato find impossible gear",
-          "summary": "After Spoke discovers armor with protections that should not coexist, Jamato shows him that other old anomalies are back too. Their shared aim is to investigate quietly, but their need for materials soon spreads duplicated goods outside the partnership.",
+          "summary": "After Spoke discovers armor with protections that should not coexist, Jamato shows him that other old anomalies are back too. Their shared aim is to investigate quietly, but their need for materials soon spreads duplicated goods outside the partnership. The report describes incompatible enchantments and JamatoP's unusual device.",
           "season": "Season 1",
           "episodeIds": [
             "wG9dbWNsems"
           ],
           "relatedIds": [
             "spoke",
-            "jamato-p"
+            "jamato-p",
+            "world-tearer",
+            "all-protections-armor"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-12",
+          "additionalSources": [
+            "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s"
+          ]
         },
         {
           "eventId": "wonders-cover",
           "title": "The Wonders conceal the experiments",
-          "summary": "Squiddo and her builders create the monuments with payment from Spoke’s duplicated stock. Wemmbu, already suspicious about Spoke’s gear, gets inside the operation by joining the guardians. He confronts Spoke in the End and later beneath a Wonder.",
+          "summary": "Squiddo and her builders create the monuments with payment from Spoke’s duplicated stock. Wemmbu, already suspicious about Spoke’s gear, gets inside the operation by joining the guardians. He confronts Spoke in the End and later beneath a Wonder. Squiddo's builders reportedly receive thirteen shulker boxes and Spoke later recruits guards.",
           "season": "Season 1",
           "episodeIds": [
             "wG9dbWNsems",
@@ -3258,15 +3634,21 @@ export const data = {
             "wemmbu",
             "therealsquiddo",
             "jamato-p",
-            "roshambogames"
+            "roshambogames",
+            "master-builders",
+            "wonder-guardians",
+            "wonders"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-12",
+          "additionalSources": [
+            "https://www.youtube.com/watch?v=wG9dbWNsems&t=529s"
+          ]
         },
         {
           "eventId": "wonders-destroyed",
           "title": "The Wonders are destroyed",
-          "summary": "Jamato withdraws when Spoke wants to escalate. After Spoke obtains illegal blocks and clashes again with Wemmbu, Jamato returns to say goodbye; they fire on the Wonders to bury the evidence. The unlisted Parrot episode offers a contested outside perspective on the destruction, not a separate event.",
+          "summary": "Jamato withdraws when Spoke wants to escalate. After Spoke obtains illegal blocks and clashes again with Wemmbu, Jamato returns to say goodbye; they fire on the Wonders to bury the evidence. The unlisted Parrot episode offers a contested outside perspective on the destruction, not a separate event. The first strike is described in Spoke's report; the disputed Parrot reupload portrays later destruction.",
           "season": "Season 1",
           "episodeIds": [
             "wG9dbWNsems",
@@ -3277,15 +3659,20 @@ export const data = {
             "spoke",
             "parrot",
             "wemmbu",
-            "jamato-p"
+            "jamato-p",
+            "orbital-strike-cannon",
+            "wonders"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-12",
+          "additionalSources": [
+            "https://www.youtube.com/watch?v=wG9dbWNsems&t=3001s"
+          ]
         },
         {
           "eventId": "duped-vaults-hunt",
           "title": "Spoke and Mapicc turn on the stockpiles",
-          "summary": "The duplicated wealth survives the destruction of the Wonders. Spoke enlists Mapicc to target Roshambo’s vaults, including goods held in PrinceZam’s castle. The raid campaign destroys Jepexx’s home, an unintended loss that undercuts Spoke’s claim that he is restoring order.",
+          "summary": "The duplicated wealth survives the destruction of the Wonders. Spoke enlists Mapicc to target Roshambo’s vaults, including goods held in PrinceZam’s castle. The raid campaign destroys Jepexx’s home, an unintended loss that undercuts Spoke’s claim that he is restoring order. The report locates the title's 10,356,000-item stockpile in the original vault walls.",
           "season": "Season 1",
           "episodeIds": [
             "E5jfdzB6RnY"
@@ -3298,10 +3685,17 @@ export const data = {
             "roshambogames",
             "jepexx",
             "planetlord",
-            "leow0ok"
+            "leow0ok",
+            "roshambo-vault-network",
+            "jungle-sky-vault",
+            "jepexx-emerald-city",
+            "squiddo-wooden-castle"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-12",
+          "additionalSources": [
+            "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=5571s"
+          ]
         },
         {
           "eventId": "ash-farm-betrayal",
@@ -3357,7 +3751,7 @@ export const data = {
         {
           "eventId": "wemmbu-finds-vault",
           "title": "Wemmbu breaks into Spoke’s vault",
-          "summary": "Wemmbu’s investigation continues beyond the Wonders. The vault he reaches appears to be a storehouse for the illicit goods, but Spoke has built it to contain intruders. This is the continuation of Wemmbu’s investigation, not a second destruction of the monuments.",
+          "summary": "Wemmbu’s investigation continues beyond the Wonders. The vault he reaches appears to be a storehouse for the illicit goods, but Spoke has built it to contain intruders. This is the continuation of Wemmbu’s investigation, not a second destruction of the monuments. The report names several guards and describes the prison escape. Tyrad's reported death requires confirmation.",
           "season": "Season 1",
           "episodeIds": [
             "s4Qm81fKfyk"
@@ -3366,10 +3760,18 @@ export const data = {
             "wemmbu",
             "spoke",
             "exploit-arc",
-            "tyrad"
+            "tyrad",
+            "spoke-prison-vault",
+            "vault-security",
+            "realreeon",
+            "sharkilz",
+            "only-a-squid"
           ],
           "source": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-12",
+          "additionalSources": [
+            "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1036s"
+          ]
         },
         {
           "eventId": "false-secret",
@@ -3641,7 +4043,9 @@ export const data = {
         "spoke",
         "jamato-p",
         "district-13",
-        "mafia"
+        "mafia",
+        "jepexx",
+        "roshambo-vault-network"
       ],
       "appearanceIds": [
         "x9-V64fR9sU",
@@ -3660,6 +4064,21 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "researchKey": "mapicc-4-3856",
+          "title": "Collateral damage",
+          "summary": "An unidentified attacker burns Mapicc's base. After Jepexx's home is damaged, Mapicc and Spoke reconsider their methods and later locate the hidden stockpile.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "jepexx",
+            "roshambo-vault-network"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=3856s",
+          "timestampStart": 3856,
+          "evidenceType": "contributor-transcript-report"
         },
         {
           "title": "Leaving Ashswagg behind",
@@ -3725,7 +4144,8 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/2/22/Mapicc_%28Strawberry%29.png/revision/latest/scale-to-width-down/139?cb=20260914175610",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "jamato-p",
@@ -3742,7 +4162,9 @@ export const data = {
       ],
       "relatedIds": [
         "spoke",
-        "mapicc"
+        "mapicc",
+        "world-tearer",
+        "wonders"
       ],
       "history": [
         {
@@ -3756,6 +4178,21 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+        },
+        {
+          "researchKey": "jamato-p-1-0",
+          "title": "The research partnership",
+          "summary": "JamatoP shares his vault and technology with Spoke, but objects to his growing destructive ambitions. His departure does not establish permanent absence.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "world-tearer",
+            "wonders"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s",
+          "timestampStart": 0,
+          "evidenceType": "contributor-transcript-report"
         },
         {
           "title": "Mapicc and the Far Lands",
@@ -3793,7 +4230,16 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/0/07/JamatoP.png/revision/latest/scale-to-width-down/139?cb=20260107224304",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "equipment": [
+        {
+          "targetId": "world-tearer",
+          "state": "Historical use",
+          "detail": "Shared the device.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s"
+        }
+      ]
     },
     {
       "slug": "leow0ok",
@@ -3810,7 +4256,9 @@ export const data = {
       ],
       "relatedIds": [
         "bounty-assassin-team",
-        "spoke"
+        "spoke",
+        "jungle-sky-vault",
+        "planetlord"
       ],
       "relationships": [
         {
@@ -3836,6 +4284,20 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "researchKey": "leow0ok-4-2721",
+          "title": "The jungle stash",
+          "summary": "Leow0ok defends the sky vault with PlanetLord. The report warns that a wiki death marker refers to a later event, not this encounter.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "jungle-sky-vault",
+            "planetlord"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=2721s",
+          "timestampStart": 2721,
+          "evidenceType": "contributor-transcript-report"
         }
       ],
       "affiliations": [
@@ -3873,7 +4335,8 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/9/99/Leow0ok.png/revision/latest/scale-to-width-down/139?cb=20251210003138",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "spawn",
@@ -3916,7 +4379,10 @@ export const data = {
         "spoke",
         "jamato-p",
         "mapicc",
-        "garlic-hamster"
+        "garlic-hamster",
+        "master-builders",
+        "wonders",
+        "squiddo-wooden-castle"
       ],
       "history": [
         {
@@ -3930,6 +4396,36 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
+        },
+        {
+          "researchKey": "therealsquiddo-1-529",
+          "title": "Commissioned monuments",
+          "summary": "Spoke reportedly pays the Master Builders thirteen shulker boxes of wealth for the five monuments.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "master-builders",
+            "wonders",
+            "spoke"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=529s",
+          "timestampStart": 529,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "therealsquiddo-4-561",
+          "title": "The burning castle",
+          "summary": "Squiddo's wooden castle burns during the anti-dupe raids. The report describes hundreds of hours of construction.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "squiddo-wooden-castle",
+            "mapicc",
+            "spoke"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=561s",
+          "timestampStart": 561,
+          "evidenceType": "contributor-transcript-report"
         },
         {
           "title": "The list of farms",
@@ -3979,7 +4475,16 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/c/c1/Therealsquiddo.png/revision/latest/scale-to-width-down/138?cb=20241122182837",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "affiliations": [
+        {
+          "targetId": "master-builders",
+          "state": "historical",
+          "detail": "Led the commissioned builders.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=529s"
+        }
+      ]
     },
     {
       "slug": "roshambogames",
@@ -3998,7 +4503,10 @@ export const data = {
         "spoke",
         "mapicc",
         "planetlord",
-        "zam-empire"
+        "zam-empire",
+        "wemmbu",
+        "parrot",
+        "roshambo-vault-network"
       ],
       "history": [
         {
@@ -4013,6 +4521,20 @@ export const data = {
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP"
         },
         {
+          "researchKey": "roshambogames-2-276",
+          "title": "The alleged secret arrangement",
+          "summary": "In the disputed reupload, Roshambo coordinates with Wemmbu against Parrot; this is not settled canon.",
+          "episodeId": "soYelcGVPac",
+          "season": "Season 1",
+          "relatedIds": [
+            "wemmbu",
+            "parrot"
+          ],
+          "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=276s",
+          "timestampStart": 276,
+          "evidenceType": "disputed-reupload-report"
+        },
+        {
           "title": "The vaults",
           "summary": "Roshambo confronts Spoke after the latter destroys a stockpile and later sets a trap in the End. Recovery of the remaining goods becomes a goal for Spoke and Mapicc.",
           "episodeId": "E5jfdzB6RnY",
@@ -4022,6 +4544,21 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "researchKey": "roshambogames-4-4636",
+          "title": "The End trap and stockpile",
+          "summary": "Roshambo's cache network becomes the target of the anti-dupe campaign. The report describes a trap in the End and the huge stash hidden in the first vault.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "mapicc",
+            "roshambo-vault-network"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=4636s",
+          "timestampStart": 4636,
+          "evidenceType": "contributor-transcript-report"
         },
         {
           "title": "The flower farm",
@@ -4072,7 +4609,16 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/c/cc/Roshambogames.png/revision/latest/scale-to-width-down/138?cb=20241126170806",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "affiliations": [
+        {
+          "targetId": "wonder-guardians",
+          "state": "historical",
+          "detail": "Guarded the monuments.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s"
+        }
+      ]
     },
     {
       "slug": "jepexx",
@@ -4085,7 +4631,8 @@ export const data = {
       "relatedIds": [
         "exploit-arc",
         "spoke",
-        "mapicc"
+        "mapicc",
+        "jepexx-emerald-city"
       ],
       "history": [
         {
@@ -4098,6 +4645,21 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "researchKey": "jepexx-4-3856",
+          "title": "An unintended victim",
+          "summary": "The campaign damages Jepexx's farmhouse after the pair targets a hidden cache, forcing them to reconsider their methods.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "mapicc",
+            "spoke",
+            "jepexx-emerald-city"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=3856s",
+          "timestampStart": 3856,
+          "evidenceType": "contributor-transcript-report"
         },
         {
           "title": "Return to the trading hall",
@@ -4134,7 +4696,8 @@ export const data = {
         "account": "Jepexx",
         "source": "https://namemc.com/profile/Jepexx.1",
         "kind": "matching-public-account"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "planetlord",
@@ -4148,7 +4711,9 @@ export const data = {
         "exploit-arc",
         "roshambogames",
         "spoke",
-        "mapicc"
+        "mapicc",
+        "jungle-sky-vault",
+        "leow0ok"
       ],
       "history": [
         {
@@ -4162,6 +4727,22 @@ export const data = {
           ],
           "season": "Season 1",
           "source": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items"
+        },
+        {
+          "researchKey": "planetlord-4-2721",
+          "title": "Defending the sky vault",
+          "summary": "PlanetLord and Leow0ok resist the effort to destroy the jungle stockpile.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "jungle-sky-vault",
+            "leow0ok",
+            "spoke",
+            "mapicc"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=2721s",
+          "timestampStart": 2721,
+          "evidenceType": "contributor-transcript-report"
         },
         {
           "title": "Return of the stockpiles",
@@ -4209,7 +4790,8 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/1/1d/PlanetLord.webp/revision/latest/scale-to-width-down/139?cb=20241230034811",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "jumperwho",
@@ -4223,7 +4805,8 @@ export const data = {
         "exploit-arc",
         "spoke",
         "jamato-p",
-        "roshambogames"
+        "roshambogames",
+        "wonder-guardians"
       ],
       "relationships": [
         {
@@ -4263,7 +4846,32 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/f/f2/JumperWho.png/revision/latest/scale-to-width-down/139?cb=20241124050939",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "jumperwho-1-1596",
+          "title": "Guardian recruitment",
+          "summary": "Recruited to help protect the Wonders.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "wonder-guardians"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s",
+          "timestampStart": 1596,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "affiliations": [
+        {
+          "targetId": "wonder-guardians",
+          "state": "historical",
+          "detail": "Guardian.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s"
+        }
+      ]
     },
     {
       "slug": "derapchu",
@@ -4277,7 +4885,8 @@ export const data = {
         "exploit-arc",
         "spoke",
         "jamato-p",
-        "roshambogames"
+        "roshambogames",
+        "wonder-guardians"
       ],
       "relationships": [
         {
@@ -4312,7 +4921,32 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/3/30/Derapchu.png/revision/latest/scale-to-width-down/139?cb=20260104163340",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "derapchu-1-1596",
+          "title": "Guardian recruitment",
+          "summary": "Recruited to help protect the Wonders.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "wonder-guardians"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s",
+          "timestampStart": 1596,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "affiliations": [
+        {
+          "targetId": "wonder-guardians",
+          "state": "historical",
+          "detail": "Guardian.",
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s"
+        }
+      ]
     },
     {
       "slug": "fantst",
@@ -4326,7 +4960,8 @@ export const data = {
         "exploit-arc",
         "spoke",
         "jamato-p",
-        "roshambogames"
+        "roshambogames",
+        "wonder-guardians"
       ],
       "relationships": [
         {
@@ -4355,7 +4990,23 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/6/67/Fantst_%28imprisoned%29.png/revision/latest/scale-to-width-down/139?cb=20251218001201",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "fantst-2-2048",
+          "title": "The Guardian group",
+          "summary": "The report associates Fantst with the early Guardians, but the disputed reupload does not establish every individual action.",
+          "episodeId": "soYelcGVPac",
+          "season": "Season 1",
+          "relatedIds": [
+            "wonder-guardians"
+          ],
+          "source": "https://www.youtube.com/watch?v=XyK-6IF3M50&t=2048s",
+          "timestampStart": 2048,
+          "evidenceType": "disputed-reupload-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
     },
     {
       "slug": "tyrad",
@@ -4368,7 +5019,9 @@ export const data = {
       "relatedIds": [
         "empire-arc",
         "wemmbu",
-        "spoke"
+        "spoke",
+        "vault-security",
+        "spoke-prison-vault"
       ],
       "relationships": [
         {
@@ -4381,6 +5034,32 @@ export const data = {
       ],
       "appearanceIds": [
         "s4Qm81fKfyk"
+      ],
+      "history": [
+        {
+          "researchKey": "tyrad-3-1800",
+          "title": "Reported first death",
+          "summary": "The report identifies Tyrad as killed by Wemmbu and calls it the first player death. Exact death message and global status remain unverified.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "wemmbu",
+            "vault-security",
+            "spoke-prison-vault"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1800s",
+          "timestampStart": 1800,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "affiliations": [
+        {
+          "targetId": "vault-security",
+          "state": "historical",
+          "detail": "Guard.",
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1137s"
+        }
       ]
     },
     {
@@ -4413,9 +5092,10 @@ export const data = {
       "name": "_________",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "aliases": [
-        "(underscore)"
+        "(underscore)",
+        "Commander Underscore",
+        "The Commander"
       ],
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/(underscore)",
@@ -4432,7 +5112,94 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/2/29/NULL.png/revision/latest/scale-to-width-down/139?cb=20260311144744",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "description": "Commander Underscore, second-in-command of NULL in Spoke's End Empire. He manages the army's technology, is captured during the market ambush and later rescued.",
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=115s",
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=115s"
+      },
+      "history": [
+        {
+          "researchKey": "underscore-166-811",
+          "title": "Infiltration and capture",
+          "summary": "The Commander coordinates portal testing and builds the waterless stasis chamber. The market ambush separates him from the group.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "null",
+            "the-perimeter",
+            "waterless-stasis-chamber",
+            "nether-market"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=811s",
+          "timestampStart": 811,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "underscore-166-12601",
+          "title": "Rescue and return",
+          "summary": "Spoke's group finds him imprisoned in the House of Clown. He helps rescue Spoke and advises him on their next move.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "house-of-clown",
+            "newtopia"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12601s",
+          "timestampStart": 12601,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "spoke",
+        "null",
+        "the-perimeter",
+        "waterless-stasis-chamber",
+        "nether-market",
+        "slicee",
+        "house-of-clown",
+        "newtopia"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "latestAppearanceId": "FZcTjE_PdBU",
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "commander",
+          "state": "historical",
+          "detail": "Coordinates NULL technology and follows Spoke's orders.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=811s"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "null",
+          "state": "historical",
+          "detail": "Commander during episode 166.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=115s"
+        }
+      ],
+      "equipment": [
+        {
+          "targetId": "waterless-stasis-chamber",
+          "state": "Constructed",
+          "detail": "Built the recall system.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=2025s"
+        },
+        {
+          "targetId": "wither-cannon",
+          "state": "Operated",
+          "detail": "Used in Neverworm's defense.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=311s"
+        }
+      ]
     },
     {
       "slug": "lomedy",
@@ -6124,17 +6891,77 @@ export const data = {
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
       },
-      "description": "Slice, identified in the report as the leader of the Netherworm settlement and Spoke's ally. The existing roster links this character to _slicee; the exact on-screen spelling still needs visual confirmation.",
-      "evidenceNote": "Identity matched to the existing Slice roster article; transcript spelling is not a visually verified username.",
+      "description": "Slice, king of the Worms and Spoke's ally. He refuses to abandon Neverworm and joins the Nether expedition. The corrected report identifies his actor as SSJGhosty.",
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
       "appearanceIds": [
         "FZcTjE_PdBU"
       ],
       "latestAppearanceId": "FZcTjE_PdBU",
       "citations": {
-        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s"
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
+        "summary": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
+        "portrayal": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s"
       },
       "relatedIds": [
-        "dimensional-war-spoke"
+        "dimensional-war-spoke",
+        "worms",
+        "spoke",
+        "netherworm",
+        "underscore"
+      ],
+      "aliases": [
+        "Slice"
+      ],
+      "portrayedBy": "SSJGhosty",
+      "history": [
+        {
+          "researchKey": "slicee-166-342",
+          "title": "Refusing evacuation",
+          "summary": "Slice refuses to relocate the Worms, exchanges maces with Spoke and joins the expedition. He helps the survivors through the trials.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "worms",
+            "spoke",
+            "netherworm"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=342s",
+          "timestampStart": 342,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "slicee-166-13990",
+          "title": "Rescuing Spoke",
+          "summary": "Slice participates in the Happy Ghast rescue and returns to Neverworm.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "underscore",
+            "netherworm"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=13990s",
+          "timestampStart": 13990,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "state": "historical",
+          "detail": "Defends the Worms and joins the Nether expedition.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=342s"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "worms",
+          "state": "historical",
+          "detail": "King of the Worms.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s"
+        }
       ]
     },
     {
@@ -6998,7 +7825,6 @@ export const data = {
       "name": "TorrinTheTitan",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/TorrinTheTitan",
         "group": "Supporting Antagonists",
@@ -7008,7 +7834,64 @@ export const data = {
         "url": "https://static.wikia.nocookie.net/unstable-universe-mc/images/3/37/TorrinTheTitan.png/revision/latest/scale-to-width-down/139?cb=20261102121536",
         "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
         "permission": "unverified"
-      }
+      },
+      "description": "A Nether Kingdom commander who offers Spoke an alliance against Parrot's resistance. Spoke rejects it.",
+      "aliases": [
+        "Torrin",
+        "Triple T",
+        "Torch Guy"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=490s",
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=490s"
+      },
+      "history": [
+        {
+          "researchKey": "torrinthetitan-166-490",
+          "title": "The rejected alliance",
+          "summary": "Torrin proposes uniting the End and Nether against Parrot. Spoke refuses.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "clownpierce",
+            "nether-kingdom",
+            "parrot"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=490s",
+          "timestampStart": 490,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "spoke",
+        "clownpierce",
+        "nether-kingdom",
+        "parrot"
+      ],
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "latestAppearanceId": "FZcTjE_PdBU",
+      "relationships": [
+        {
+          "targetId": "spoke",
+          "type": "opponent",
+          "state": "historical",
+          "detail": "Offers an alliance on behalf of the Nether; Spoke refuses.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=490s"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "nether-kingdom",
+          "state": "historical",
+          "detail": "Nether commander.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=490s"
+        }
+      ]
     },
     {
       "slug": "truoriginal",
@@ -7410,7 +8293,6 @@ export const data = {
       "name": "Only_A_Squid",
       "kind": "Character",
       "source": "https://unstable-universe-mc.fandom.com/wiki/All_Members",
-      "directoryOnly": true,
       "roster": {
         "article": "https://unstable-universe-mc.fandom.com/wiki/Only_A_Squid",
         "credits": [
@@ -7420,7 +8302,46 @@ export const data = {
             "kind": "listed"
           }
         ]
-      }
+      },
+      "description": "A guard at Spoke's remote vault who confronts Wemmbu during his escape.",
+      "aliases": [],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "citations": {
+        "summary": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=2000s",
+        "latestAppearance": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=2000s"
+      },
+      "history": [
+        {
+          "researchKey": "only-a-squid-3-2000",
+          "title": "Confronting Wemmbu",
+          "summary": "The guard encounters Wemmbu during his escape; the report describes Wemmbu clearing mining fatigue with milk.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "wemmbu",
+            "vault-security"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=2000s",
+          "timestampStart": 2000,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relatedIds": [
+        "wemmbu",
+        "vault-security"
+      ],
+      "appearanceIds": [
+        "s4Qm81fKfyk"
+      ],
+      "latestAppearanceId": "s4Qm81fKfyk",
+      "affiliations": [
+        {
+          "targetId": "vault-security",
+          "state": "historical",
+          "detail": "Guard.",
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=2000s"
+        }
+      ]
     },
     {
       "slug": "sharooh",
@@ -8206,7 +9127,10 @@ export const data = {
         "spoke",
         "soul-canyon",
         "nether-defense-machine",
-        "dimensional-war-spoke"
+        "dimensional-war-spoke",
+        "grim-canyon-rod",
+        "ten",
+        "vortex"
       ],
       "appearanceIds": [
         "FZcTjE_PdBU"
@@ -8219,23 +9143,112 @@ export const data = {
       "latestAppearanceId": "FZcTjE_PdBU",
       "citations": {
         "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s"
-      }
+      },
+      "history": [
+        {
+          "researchKey": "grim-nether-titan-166-12052",
+          "title": "The banished engineer",
+          "summary": "Grim recounts building the Nether defenses before ClownPierce betrayed and banished him. He gives Spoke the device needed to disable the defenses.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "clownpierce",
+            "spoke",
+            "grim-canyon-rod",
+            "nether-defense-machine"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s",
+          "timestampStart": 12052,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "grim-nether-titan-166-13127",
+          "title": "Confronting ClownPierce",
+          "summary": "Grim intervenes at the Vortex and learns Ten replaced him. He escapes ahead of the collapse.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "clownpierce",
+            "ten",
+            "vortex"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=13127s",
+          "timestampStart": 13127,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "clownpierce",
+          "type": "ally",
+          "state": "former",
+          "detail": "Built his defenses before being betrayed.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s"
+        },
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "state": "temporary",
+          "detail": "Provides the device to destroy the Nether defenses.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12202s"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "nether-kingdom",
+          "state": "former",
+          "detail": "Former engineer.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12052s"
+        }
+      ],
+      "equipment": [
+        {
+          "targetId": "grim-canyon-rod",
+          "state": "Transferred",
+          "detail": "Gave it to Spoke.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12202s"
+        }
+      ]
     },
     {
       "slug": "netherworm",
-      "name": "Netherworm",
+      "name": "Neverworm",
       "kind": "Location",
-      "description": "Slice's Overworld settlement, defended by Spoke and repaired by NULL after the battle. The transcript also renders its name as Neverworm.",
+      "description": "The Worms' Overworld settlement led by Slice, defended by Spoke and repaired by NULL.",
       "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
       "relatedIds": [
         "slicee",
         "spoke",
-        "null"
+        "null",
+        "worms"
       ],
       "appearanceIds": [
         "FZcTjE_PdBU"
       ],
-      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked.",
+      "aliases": [
+        "Netherworm",
+        "The Worms' City"
+      ],
+      "history": [
+        {
+          "researchKey": "netherworm-166-14276",
+          "title": "The repaired settlement",
+          "summary": "NULL restores the Worms' city after the attack and collateral damage.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "worms",
+            "null",
+            "slicee"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=14276s",
+          "timestampStart": 14276,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
     },
     {
       "slug": "the-perimeter",
@@ -8275,12 +9288,30 @@ export const data = {
       "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=4461s",
       "relatedIds": [
         "grim-nether-titan",
-        "house-of-clown"
+        "house-of-clown",
+        "vortex"
       ],
       "appearanceIds": [
         "FZcTjE_PdBU"
       ],
-      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked.",
+      "history": [
+        {
+          "researchKey": "soul-canyon-166-13931",
+          "title": "Collapse of the complex",
+          "summary": "Grim's former domain and the defensive complex suffer extensive destruction.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "grim-nether-titan",
+            "house-of-clown",
+            "vortex"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=13931s",
+          "timestampStart": 13931,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
     },
     {
       "slug": "house-of-clown",
@@ -8322,12 +9353,31 @@ export const data = {
       "relatedIds": [
         "grim-nether-titan",
         "clownpierce",
-        "vortex"
+        "vortex",
+        "grim-canyon-rod",
+        "spoke"
       ],
       "appearanceIds": [
         "FZcTjE_PdBU"
       ],
-      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked."
+      "evidenceNote": "Episode-derived account from a user-confirmed Gemini transcript report; visual details and exact spellings have not been independently checked.",
+      "history": [
+        {
+          "researchKey": "nether-defense-machine-166-13892",
+          "title": "The system is disabled",
+          "summary": "Spoke activates Grim's device in the Vortex, destroying the defense system.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "grim-canyon-rod",
+            "spoke",
+            "vortex"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=13892s",
+          "timestampStart": 13892,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
     },
     {
       "slug": "dimensional-war-spoke",
@@ -8349,15 +9399,16 @@ export const data = {
       "history": [
         {
           "eventId": "end-nether-166-1",
-          "title": "Netherworm and the ultimatum",
-          "summary": "Spoke returns to protect Slice's settlement from the Nether army. NULL reinforces the defense, and the Wither Cannon damages the settlement as the attackers retreat. Slice refuses relocation to the End. He and Spoke exchange maces. A Nether emissary offers to unite against Parrot's resistance; Spoke refuses. The first attempt to enter the Nether fails when its defenses kill advancing soldiers.",
+          "title": "Neverworm and the ultimatum",
+          "summary": "Spoke returns to protect Slice's settlement from the Nether army. NULL reinforces the defense, and the Wither Cannon damages the settlement as the attackers retreat. Slice refuses relocation to the End. He and Spoke exchange maces. TorrinTheTitan offers to unite against Parrot's resistance; Spoke refuses. The first attempt to enter the Nether fails when its defenses kill advancing soldiers.",
           "season": "Season 2+",
           "episodeId": "FZcTjE_PdBU",
           "relatedIds": [
             "spoke",
             "slicee",
             "null",
-            "nether-kingdom"
+            "nether-kingdom",
+            "torrinthetitan"
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=0s",
           "verifiedAt": "2026-12-12",
@@ -8368,14 +9419,15 @@ export const data = {
         {
           "eventId": "end-nether-166-2",
           "title": "The Perimeter and the faulty portal",
-          "summary": "At the End's remote technology base, the Commander tests the Nether's defenses using prisoners. Several forms of protection fail. NULL searches for a defective portal and locates one that permits initial entry. Spoke assembles a small infiltration team with Slice, the Commander and soldiers.",
+          "summary": "At the End's remote technology base, Commander Underscore tests the Nether's defenses using prisoners. Several forms of protection fail. NULL searches for a defective portal and locates one that permits initial entry. Spoke assembles a small infiltration team with Slice, Commander Underscore and soldiers.",
           "season": "Season 2+",
           "episodeId": "FZcTjE_PdBU",
           "relatedIds": [
             "spoke",
             "slicee",
             "null",
-            "the-perimeter"
+            "the-perimeter",
+            "underscore"
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=811s",
           "verifiedAt": "2026-12-12",
@@ -8421,13 +9473,14 @@ export const data = {
         {
           "eventId": "end-nether-166-5",
           "title": "A reluctant guide",
-          "summary": "Spoke and Slice shelter in a bastion and encounter the former Monarch again. She agrees to guide them toward the Nether's weapon. They reach the Soul Canyon and see the defended structure overhead.",
+          "summary": "Spoke and Slice shelter in a bastion and encounter Th4ra again. She agrees to guide them toward the Nether's weapon. They reach the Soul Canyon and see the defended structure overhead.",
           "season": "Season 2+",
           "episodeId": "FZcTjE_PdBU",
           "relatedIds": [
             "spoke",
             "slicee",
-            "soul-canyon"
+            "soul-canyon",
+            "th4ra"
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3740s",
           "verifiedAt": "2026-12-12",
@@ -8456,14 +9509,15 @@ export const data = {
         {
           "eventId": "end-nether-166-7",
           "title": "The failed retreat",
-          "summary": "The group crosses dangerous gaps and encounters hostile defenders. The former Monarch disappears briefly and is found near a portal. Their proposed escape fails, leaving them to continue toward the House of Clown.",
+          "summary": "The group crosses dangerous gaps and encounters hostile defenders. Th4ra disappears briefly and is found near a portal. Their proposed escape fails, leaving them to continue toward the House of Clown.",
           "season": "Season 2+",
           "episodeId": "FZcTjE_PdBU",
           "relatedIds": [
             "spoke",
             "slicee",
             "soul-canyon",
-            "house-of-clown"
+            "house-of-clown",
+            "th4ra"
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=6960s",
           "verifiedAt": "2026-12-12",
@@ -8511,7 +9565,7 @@ export const data = {
         {
           "eventId": "end-nether-166-10",
           "title": "The Vortex collapses",
-          "summary": "Spoke's group rescues the Commander in the House of Clown. ClownPierce confronts them in the Vortex; Grim joins the fight, and Clown reveals that Ten has replaced him. Clown retreats as the fortress's destruction approaches. Spoke activates Grim's device and is rescued aboard a Happy Ghast as the defense system collapses.",
+          "summary": "Spoke's group rescues Commander Underscore in the House of Clown. ClownPierce confronts them in the Vortex; Grim joins the fight, and Clown reveals that Ten has replaced him. Clown retreats as the fortress's destruction approaches. Spoke activates Grim's device and is rescued aboard a Happy Ghast as the defense system collapses.",
           "season": "Season 2+",
           "episodeId": "FZcTjE_PdBU",
           "relatedIds": [
@@ -8521,7 +9575,8 @@ export const data = {
             "clownpierce",
             "house-of-clown",
             "vortex",
-            "nether-defense-machine"
+            "nether-defense-machine",
+            "underscore"
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12321s",
           "verifiedAt": "2026-12-12",
@@ -8532,20 +9587,781 @@ export const data = {
         {
           "eventId": "end-nether-166-11",
           "title": "The next target",
-          "summary": "The former Monarch declines an invitation to the End and leaves. Spoke, Slice and the Commander return to the repaired Netherworm settlement. With Ten now associated with ClownPierce, Spoke orders the pearl cannons aimed at Utopia; the episode leaves the target's precise significance unresolved.",
+          "summary": "Th4ra declines an invitation to the End and leaves. Spoke, Slice and Commander Underscore return to the repaired Neverworm settlement. With Ten now associated with ClownPierce, Spoke orders the pearl cannons aimed at Newtopia; the episode leaves the target's precise significance unresolved.",
           "season": "Season 2+",
           "episodeId": "FZcTjE_PdBU",
           "relatedIds": [
             "spoke",
             "slicee",
             "ten",
-            "netherworm"
+            "netherworm",
+            "th4ra",
+            "underscore",
+            "newtopia"
           ],
           "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=14061s",
           "verifiedAt": "2026-12-12",
           "evidenceType": "user-confirmed-transcript-report",
           "timestampStart": 14061,
           "timestampEnd": 14394
+        }
+      ]
+    },
+    {
+      "slug": "master-builders",
+      "name": "Master Builders",
+      "kind": "Faction",
+      "description": "Squiddo's group commissioned by Spoke to construct the five Wonders, concealing his experiments.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=529s",
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "therealsquiddo",
+        "spoke",
+        "wonders"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "wonder-guardians",
+      "name": "Wonder Guardians",
+      "kind": "Faction",
+      "description": "Guards hired to protect the Wonders, including Wemmbu, Roshambo, JumperWho and Derapchu.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1596s",
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "spoke",
+        "wemmbu",
+        "roshambogames",
+        "jumperwho",
+        "derapchu",
+        "wonders"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "wonders",
+      "name": "The Five Wonders",
+      "kind": "Location",
+      "description": "Five monuments built as cover for Spoke and JamatoP's hidden research. Their destruction connects the early creator perspectives.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=529s",
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "master-builders",
+        "wonder-guardians",
+        "exploit-arc",
+        "spoke",
+        "jamato-p",
+        "wemmbu"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "wonders-1-3001",
+          "title": "The first strike",
+          "summary": "The exploit conflict culminates in a cannon strike; subsequent destruction overlaps different perspectives.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "jamato-p",
+            "wemmbu",
+            "exploit-arc"
+          ],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=3001s",
+          "timestampStart": 3001,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "orbital-strike-cannon",
+      "name": "Orbital Strike Cannon",
+      "kind": "Artifact",
+      "description": "Long-range redstone technology used by multiple characters in the early conflict; individual designs differ.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=1740s",
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "spoke",
+        "wemmbu",
+        "parrot",
+        "wonders"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "all-protections-armor",
+      "name": "All-Protections Armor",
+      "kind": "Item",
+      "description": "Armor combining normally incompatible protection enchantments, central to discovery of the returning exploits.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s",
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "spoke",
+        "jamato-p",
+        "exploit-arc"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "world-tearer",
+      "name": "World Tearer",
+      "kind": "Artifact",
+      "description": "Device described in JamatoP's early research into normally unobtainable blocks.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=0s",
+      "appearanceIds": [
+        "wG9dbWNsems"
+      ],
+      "relatedIds": [
+        "jamato-p",
+        "spoke"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "spoke-prison-vault",
+      "name": "Spoke's Illegal Vault",
+      "kind": "Location",
+      "description": "A remote fortress serving as both vault and prison; Wemmbu's raid exposes its containment systems.",
+      "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1036s",
+      "appearanceIds": [
+        "s4Qm81fKfyk"
+      ],
+      "relatedIds": [
+        "spoke",
+        "wemmbu",
+        "tyrad",
+        "only-a-squid",
+        "empire-arc",
+        "vault-security"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "spoke-prison-vault-3-2216",
+          "title": "A prison disguised as a vault",
+          "summary": "Wemmbu discovers its containment purpose and escapes the reported minecart chamber and other defenses.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "wemmbu",
+            "spoke",
+            "vault-security"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=2216s",
+          "timestampStart": 2216,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "vault-security",
+      "name": "Spoke's Vault Security",
+      "kind": "Faction",
+      "description": "The guards hired to defend Spoke's prison-vault.",
+      "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1137s",
+      "appearanceIds": [
+        "s4Qm81fKfyk"
+      ],
+      "relatedIds": [
+        "spoke",
+        "tyrad",
+        "only-a-squid",
+        "spoke-prison-vault"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "roshambo-vault-network",
+      "name": "Roshambo's Vault Network",
+      "kind": "Location",
+      "description": "Distributed caches of duplicated resources targeted by Spoke and Mapicc.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=0s",
+      "appearanceIds": [
+        "E5jfdzB6RnY"
+      ],
+      "relatedIds": [
+        "roshambogames",
+        "spoke",
+        "mapicc"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "roshambo-vault-network-4-5571",
+          "title": "The hidden stockpile",
+          "summary": "Spoke and Mapicc locate the enormous stash in the walls of the original vault.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "spoke",
+            "mapicc",
+            "roshambogames"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=5571s",
+          "timestampStart": 5571,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "jungle-sky-vault",
+      "name": "Jungle Sky Vault",
+      "kind": "Location",
+      "description": "A cache defended by PlanetLord and Leow0ok against Spoke and Mapicc.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=2721s",
+      "appearanceIds": [
+        "E5jfdzB6RnY"
+      ],
+      "relatedIds": [
+        "planetlord",
+        "leow0ok",
+        "mapicc",
+        "spoke"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "jepexx-emerald-city",
+      "name": "Jepexx's Emerald City",
+      "kind": "Location",
+      "description": "Jepexx's trading settlement investigated during the anti-dupe campaign.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=1901s",
+      "appearanceIds": [
+        "E5jfdzB6RnY"
+      ],
+      "relatedIds": [
+        "jepexx",
+        "spoke",
+        "mapicc"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "squiddo-wooden-castle",
+      "name": "Squiddo's Wooden Castle",
+      "kind": "Location",
+      "description": "A labor-intensive wooden build burned during the anti-dupe raids.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=561s",
+      "appearanceIds": [
+        "E5jfdzB6RnY"
+      ],
+      "relatedIds": [
+        "therealsquiddo",
+        "spoke",
+        "mapicc"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "greg-mob",
+      "name": "Greg",
+      "kind": "Character",
+      "description": "Named weaponless skeleton reported during the early exploit experiments.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2138s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "spoke",
+        "jamato-p"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "greg-mob-1-2138",
+          "title": "Reported identification",
+          "summary": "Identified in the contributor report; exact appearance and series debut require visual review.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2138s",
+          "timestampStart": 2138,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "rodrick-mob",
+      "name": "Rodrick",
+      "kind": "Character",
+      "description": "Named weaponless piglin reported during the early exploit experiments.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2138s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "spoke",
+        "jamato-p"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "rodrick-mob-1-2138",
+          "title": "Reported identification",
+          "summary": "Identified in the contributor report; exact appearance and series debut require visual review.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2138s",
+          "timestampStart": 2138,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "manny-mob",
+      "name": "Manny",
+      "kind": "Character",
+      "description": "Named weaponless wither skeleton reported during the early exploit experiments.",
+      "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2138s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "spoke",
+        "jamato-p"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "manny-mob-1-2138",
+          "title": "Reported identification",
+          "summary": "Identified in the contributor report; exact appearance and series debut require visual review.",
+          "episodeId": "wG9dbWNsems",
+          "season": "Season 1",
+          "relatedIds": [],
+          "source": "https://www.youtube.com/watch?v=wG9dbWNsems&t=2138s",
+          "timestampStart": 2138,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "george-junior-guardian",
+      "name": "George Junior the Elder Guardian",
+      "kind": "Character",
+      "description": "An elder guardian named in the episode-four report. Not automatically the same entity as Spoke's later fish-bucket item.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=65s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "spoke"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "george-junior-guardian-4-65",
+          "title": "Reported identification",
+          "summary": "Identified in the contributor report; exact appearance and series debut require visual review.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=65s",
+          "timestampStart": 65,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "capri",
+      "name": "Capri",
+      "kind": "Character",
+      "description": "Parrot's pet parrot, listed in the consolidated episode-four findings.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=0s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "parrot"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "capri-4-0",
+          "title": "Reported identification",
+          "summary": "Identified in the contributor report; exact appearance and series debut require visual review.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=0s",
+          "timestampStart": 0,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "relationships": [
+        {
+          "targetId": "parrot",
+          "type": "companion",
+          "state": "unspecified",
+          "detail": "Reported as Parrot's pet in consolidated findings.",
+          "episodeId": "E5jfdzB6RnY",
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=0s"
+        }
+      ]
+    },
+    {
+      "slug": "th4ra",
+      "name": "Th4ra",
+      "kind": "Character",
+      "description": "Former Monarch ruler previously known as minth4ra. She betrays Spoke's squad at the market but later guides and assists the survivors.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3015s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "spoke",
+        "slicee",
+        "monarch-civilization",
+        "nether-market",
+        "grim-nether-titan",
+        "vortex"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "aliases": [
+        "minth4ra",
+        "Devil Girl"
+      ],
+      "history": [
+        {
+          "researchKey": "th4ra-166-3015",
+          "title": "Prisoner and betrayer",
+          "summary": "The former Monarch bargains for release, alerts the Nether soldiers, and is later forced to guide Spoke and Slice.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "monarch-civilization",
+            "nether-market"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3015s",
+          "timestampStart": 3015,
+          "evidenceType": "contributor-transcript-report"
+        },
+        {
+          "researchKey": "th4ra-166-8780",
+          "title": "An uneasy alliance",
+          "summary": "Th4ra survives the trials and helps the group escape. She declines Spoke's invitation to the End and leaves independently.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "slicee",
+            "grim-nether-titan",
+            "vortex"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=8780s",
+          "timestampStart": 8780,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "latestAppearanceId": "FZcTjE_PdBU",
+      "citations": {
+        "latestAppearance": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3015s"
+      },
+      "relationships": [
+        {
+          "targetId": "slicee",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Previously exploited Slice's people as a Monarch.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3015s"
+        },
+        {
+          "targetId": "spoke",
+          "type": "enemy",
+          "state": "former",
+          "detail": "Betrays his squad at the market.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3270s"
+        },
+        {
+          "targetId": "spoke",
+          "type": "ally",
+          "state": "temporary",
+          "detail": "Cooperates during the trials and escape.",
+          "episodeId": "FZcTjE_PdBU",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=8780s"
+        }
+      ],
+      "affiliations": [
+        {
+          "targetId": "monarch-civilization",
+          "state": "former",
+          "detail": "Former ruler.",
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3015s"
+        }
+      ]
+    },
+    {
+      "slug": "monarch-civilization",
+      "name": "Monarch Civilization",
+      "kind": "Faction",
+      "description": "Former power associated with Th4ra and the exploitation of Slice's people, recalled during the Nether expedition.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=3055s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "th4ra",
+        "slicee",
+        "worms"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "worms",
+      "name": "The Worms",
+      "kind": "Faction",
+      "description": "Slice's civilization, allied with Spoke and defended by NULL against the Nether invasion.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=92s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "slicee",
+        "netherworm",
+        "null"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "newtopia",
+      "name": "Newtopia",
+      "kind": "Location",
+      "description": "Overworld stronghold associated with Parrot's resistance, named as the next target of Spoke's pearl cannons.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=14365s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "spoke",
+        "parrot",
+        "dimensional-war-spoke",
+        "dimensional-war-parrot",
+        "pearl-orbitals"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "newtopia-166-14365",
+          "title": "The next target",
+          "summary": "Spoke orders the pearl cannons aimed at Newtopia, according to the corrected report. The attack itself has not occurred in this episode.",
+          "episodeId": "FZcTjE_PdBU",
+          "season": "Season 2+",
+          "relatedIds": [
+            "spoke",
+            "parrot",
+            "pearl-orbitals"
+          ],
+          "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=14365s",
+          "timestampStart": 14365,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ]
+    },
+    {
+      "slug": "pearl-orbitals",
+      "name": "Pearl Orbitals",
+      "kind": "Artifact",
+      "description": "Teleportation machinery used by the End Empire to deploy NULL forces.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=811s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "null",
+        "spoke",
+        "the-perimeter"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "wither-cannon",
+      "name": "Wither Cannon",
+      "kind": "Artifact",
+      "description": "Destructive in-game machinery operated by NULL during the defense of Neverworm.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=311s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "null",
+        "spoke",
+        "underscore",
+        "netherworm"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "waterless-stasis-chamber",
+      "name": "Waterless Nether Stasis Chamber",
+      "kind": "Artifact",
+      "description": "Pearl recall system constructed by the Commander for the Nether infiltration, subsequently compromised.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=2025s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "underscore",
+        "spoke"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "grim-canyon-rod",
+      "name": "Grim's Canyon-Carving Rod",
+      "kind": "Item",
+      "description": "Device Grim gives Spoke to destroy the Nether defense system from the Vortex.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=12202s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "grim-nether-titan",
+        "spoke",
+        "vortex"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "slice-jr-totem",
+      "name": "Slice Jr.",
+      "kind": "Item",
+      "description": "Named totem given to Spoke by Slice and consumed during the Titan encounter.",
+      "source": "https://www.youtube.com/watch?v=FZcTjE_PdBU&t=11435s",
+      "appearanceIds": [
+        "FZcTjE_PdBU"
+      ],
+      "relatedIds": [
+        "slicee",
+        "spoke"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete."
+    },
+    {
+      "slug": "realreeon",
+      "name": "RealReeon",
+      "kind": "Character",
+      "description": "Reported vault guard; exact in-game spelling awaits visual review.",
+      "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s",
+      "appearanceIds": [
+        "s4Qm81fKfyk"
+      ],
+      "relatedIds": [
+        "vault-security",
+        "spoke-prison-vault",
+        "wemmbu",
+        "sharkilz"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "history": [
+        {
+          "researchKey": "realreeon-3-1362",
+          "title": "Defending the prison",
+          "summary": "Reeon patrols the vault and confronts Wemmbu during the intrusion.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "sharkilz",
+            "wemmbu",
+            "vault-security"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s",
+          "timestampStart": 1362,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "latestAppearanceId": "s4Qm81fKfyk",
+      "citations": {
+        "latestAppearance": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s"
+      },
+      "affiliations": [
+        {
+          "targetId": "vault-security",
+          "state": "historical",
+          "detail": "Reported guard.",
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s"
+        }
+      ]
+    },
+    {
+      "slug": "sharkilz",
+      "name": "Sharkilz",
+      "kind": "Character",
+      "description": "Reported vault guard named Sharkilz_ in the episode-three analysis.",
+      "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s",
+      "appearanceIds": [
+        "s4Qm81fKfyk"
+      ],
+      "relatedIds": [
+        "vault-security",
+        "spoke-prison-vault",
+        "wemmbu",
+        "realreeon"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "aliases": [
+        "Sharkilz_"
+      ],
+      "history": [
+        {
+          "researchKey": "sharkilz-3-1362",
+          "title": "Defending the prison",
+          "summary": "Sharkilz participates in the pursuit and the fighting within the prison.",
+          "episodeId": "s4Qm81fKfyk",
+          "season": "Season 1",
+          "relatedIds": [
+            "realreeon",
+            "wemmbu",
+            "vault-security"
+          ],
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s",
+          "timestampStart": 1362,
+          "evidenceType": "contributor-transcript-report"
+        }
+      ],
+      "latestAppearanceId": "s4Qm81fKfyk",
+      "citations": {
+        "latestAppearance": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s"
+      },
+      "affiliations": [
+        {
+          "targetId": "vault-security",
+          "state": "historical",
+          "detail": "Reported guard.",
+          "source": "https://www.youtube.com/watch?v=s4Qm81fKfyk&t=1362s"
+        }
+      ]
+    },
+    {
+      "slug": "merffinn",
+      "name": "Merffinn",
+      "kind": "Character",
+      "description": "Reported PrinceZam Empire guard called Merfinn in the episode-four analysis; exact spelling remains uncertain.",
+      "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=561s",
+      "appearanceIds": [],
+      "relatedIds": [
+        "zam-empire",
+        "spoke",
+        "mapicc"
+      ],
+      "evidenceNote": "Includes contributor-supplied transcript research and reported wiki cross-checks. Full article and independent visual verification may remain incomplete.",
+      "aliases": [
+        "Merfinn"
+      ],
+      "history": [
+        {
+          "researchKey": "merffinn-4-561",
+          "title": "Empire guard",
+          "summary": "The report associates the guard with the Empire during the raids; exact identity needs checking.",
+          "episodeId": "E5jfdzB6RnY",
+          "season": "Season 1",
+          "relatedIds": [
+            "zam-empire",
+            "spoke"
+          ],
+          "source": "https://www.youtube.com/watch?v=E5jfdzB6RnY&t=561s",
+          "timestampStart": 561,
+          "evidenceType": "contributor-transcript-report"
         }
       ]
     }
@@ -9475,7 +11291,10 @@ export const data = {
             "spoke",
             "parrot",
             "tyrad",
-            "jamato-p"
+            "jamato-p",
+            "realreeon",
+            "sharkilz",
+            "only-a-squid"
           ],
           "wikiEpisodeNumber": 3,
           "articleVerifiedAt": "2026-12-12",
@@ -9483,7 +11302,9 @@ export const data = {
           "summarySource": "https://unstable-universe-mc.fandom.com/wiki/Breaking_Into_Minecraft%27s_Most_Illegal_Vault",
           "relatedIds": [
             "exploit-arc",
-            "empire-arc"
+            "empire-arc",
+            "spoke-prison-vault",
+            "vault-security"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -10440,7 +12261,10 @@ export const data = {
             "spoke",
             "slicee",
             "clownpierce",
-            "grim-nether-titan"
+            "grim-nether-titan",
+            "underscore",
+            "torrinthetitan",
+            "th4ra"
           ],
           "relatedIds": [
             "far-lands",
@@ -10454,19 +12278,27 @@ export const data = {
             "nether-defense-machine",
             "null",
             "nether-kingdom",
-            "ten"
+            "ten",
+            "worms",
+            "pearl-orbitals",
+            "wither-cannon",
+            "waterless-stasis-chamber",
+            "grim-canyon-rod",
+            "slice-jr-totem",
+            "newtopia",
+            "monarch-civilization"
           ],
           "wikiEpisodeNumber": 166,
           "previousStorySourceId": "qvR50Jh7OmU",
           "premise": "Spoke’s description frames the episode around the End losing its technological advantage when the Nether reveals a new weapon. The wiki entry has not yet documented the battle’s full plot.",
-          "summary": "Spoke defends Slice's settlement and rejects a Nether alliance against the Overworld. When the Nether's new defenses block invasion, he leads a small team inside. Betrayal and a failed escape separate them from NULL. With Slice and a former Monarch, he survives the Titan's trials, learns of Grim's betrayal by ClownPierce and obtains a way to destroy the defense system. After rescuing the Commander and confronting ClownPierce, the group escapes the collapse. The episode ends with Spoke targeting Utopia.",
+          "summary": "Spoke defends Slice's settlement and rejects a Nether alliance against the Overworld. When the Nether's new defenses block invasion, he leads a small team inside. Betrayal and a failed escape separate them from NULL. With Slice and Th4ra, he survives the Titan's trials, learns of Grim's betrayal by ClownPierce and obtains a way to destroy the defense system. After rescuing Commander Underscore and confronting ClownPierce, the group escapes the collapse. The episode ends with Spoke targeting Newtopia.",
           "summarySource": "https://www.youtube.com/watch?v=FZcTjE_PdBU",
           "research": {
             "type": "user-confirmed-transcript-report",
             "duration": "3:59:54",
             "reviewedAt": "2026-12-12",
             "chapterId": "dimensional-war-spoke",
-            "disclosure": "Research based on a Gemini report of the full spoken transcript and metadata, confirmed by the contributor. Direct video frames, chat, nametags and inventory were not independently inspected. Timestamps are report-derived and may need correction.",
+            "disclosure": "Research based on a Gemini report of the full spoken transcript and metadata, confirmed by the contributor. Direct video frames, chat, nametags and inventory were not independently inspected. Timestamps are report-derived and may need correction. A subsequent report cross-referenced wiki identities and corrected caption errors; these remain contributor-derived findings, not independent frame verification.",
             "mentions": [
               {
                 "slug": "parrot",
@@ -10477,24 +12309,19 @@ export const data = {
                 "slug": "ten",
                 "time": "03:39:15",
                 "detail": "Named by ClownPierce as Grim's replacement; not a confirmed physical appearance in this report."
+              },
+              {
+                "slug": "galsin",
+                "time": "01:13:10",
+                "detail": "Prior ally mentioned in the corrected report."
+              },
+              {
+                "slug": "04kl3af",
+                "time": "01:13:10",
+                "detail": "Prior ally mentioned in the corrected report."
               }
             ],
             "unresolved": [
-              [
-                "Commander",
-                "00:01:55",
-                "Exact identity not established; do not merge with the underscore profile without visual evidence."
-              ],
-              [
-                "Torin / Torrent",
-                "00:08:10",
-                "Nether emissary; possible TorrinTheTitan match, not confirmed."
-              ],
-              [
-                "Former Monarch / Devil Girl",
-                "00:50:15",
-                "Caption variants Thor, Thora, Dara and Zara. Do not merge with any known profile yet."
-              ],
               [
                 "Market trader (Luma?)",
                 "00:47:24",
@@ -10521,11 +12348,6 @@ export const data = {
                 "Three riddle prisoners; exact usernames unverified."
               ],
               [
-                "Gausson / Oak Leaf",
-                "01:13:10",
-                "Mentioned names; spelling unverified."
-              ],
-              [
                 "Fish Fry",
                 "01:03:31",
                 "Mentioned companion of Slice; spelling unverified."
@@ -10534,11 +12356,6 @@ export const data = {
                 "Michael",
                 "03:58:35",
                 "Possible caption artifact."
-              ],
-              [
-                "Utopia",
-                "03:59:25",
-                "Named target; relationship to existing locations remains unresolved."
               ]
             ],
             "details": [
@@ -10565,6 +12382,22 @@ export const data = {
               [
                 "03:57:42",
                 "The former Monarch expresses ambitions before leaving; her future intentions remain speculative."
+              ],
+              [
+                "00:49:55",
+                "The corrected report identifies Commander Underscore (_________)."
+              ],
+              [
+                "00:50:15",
+                "The corrected report identifies Th4ra, formerly minth4ra."
+              ],
+              [
+                "00:08:10",
+                "The emissary is identified as TorrinTheTitan."
+              ],
+              [
+                "03:59:25",
+                "The target is Newtopia."
               ]
             ]
           }
@@ -11095,7 +12928,11 @@ export const data = {
           "summarySource": "https://unstable-universe-mc.fandom.com/wiki/How_I_Stole_10,356,000_Duped_Items",
           "relatedIds": [
             "exploit-arc",
-            "empire-arc"
+            "empire-arc",
+            "roshambo-vault-network",
+            "jungle-sky-vault",
+            "jepexx-emerald-city",
+            "squiddo-wooden-castle"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",
@@ -11224,7 +13061,13 @@ export const data = {
           "summarySource": "https://unstable-universe-mc.fandom.com/wiki/How_to_Destroy_the_Unstable_SMP",
           "relatedIds": [
             "exploit-arc",
-            "empire-arc"
+            "empire-arc",
+            "master-builders",
+            "wonder-guardians",
+            "wonders",
+            "orbital-strike-cannon",
+            "all-protections-armor",
+            "world-tearer"
           ],
           "uploadNotes": {
             "checkedAt": "2026-12-12",

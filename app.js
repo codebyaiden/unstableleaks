@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.22';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.22';
+import { data } from './data.js?v=2.0.23';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.23';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -813,7 +813,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const facts=[w.pronouns?['Pronouns',e(w.pronouns),'identity']:null,w.portrayedBy?['Portrayed by',e(w.portrayedBy),'portrayal']:null,w.debut?['First appearance',debut?episodeLink(debut):e(w.debut),'debut']:null,latest&&latest.id!==debut?.id?['Latest documented appearance',episodeLink(latest)+(special?.id===latest.id?' · '+e(w.latestSpecialAppearance.label):''),'latestAppearance']:null,special&&special.id!==latest?.id?['Special appearance',episodeLink(special)+' · '+e(w.latestSpecialAppearance.label),'latestAppearance']:null,w.knownFor?.length?['Known for',e([...new Set(w.knownFor.filter(n=>!aff.some(r=>wikiKey(r.name)===wikiKey(n))))].join(' · ')),'summary']:null].filter(x=>x&&x[1]);
     const factsHtml=facts.length?'<dl class="profile-facts">'+facts.map(([k,v,s])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd>'+citeFact(w,s)+'</div>').join('')+'</dl>':'';
     const related=[...new Map((w.relatedIds||[]).map(id=>findWiki(id)).filter(x=>x&&x.slug!==w.slug).map(x=>[x.slug,x])).values()],members=w.kind==='Faction'?D.wiki.filter(x=>x.kind==='Character'&&refs(x).some(r=>r.targetId===w.slug)):[];
-    return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+e(w.description)+'</p>'+citeFact(w,'summary')+'</section>':'')+factsHtml+
+    return (w.description?'<section class="profile-intro"><h2>Overview</h2><p>'+e(w.description)+'</p>'+citeFact(w,'summary')+(w.evidenceNote?'<p class="small muted">'+e(w.evidenceNote)+'</p>':'')+'</section>':'')+factsHtml+
     rosterNotes(w)+linkedChapters(w)+
     (aff.length?'<section class="profile-block"><h2>Affiliations</h2>'+affiliationList(other)+(former.length?'<details><summary>Former or disbanded groups '+former.length+' '+icon('down')+'</summary>'+affiliationList(former)+'</details>':'')+citeFact(w,'affiliations')+'</section>':'')+
     (w.banHistory?'<section class="profile-block"><h2>Account or ban history</h2><p>'+e(w.banHistory.label)+'</p>'+profileSource(w.banHistory.source)+'</section>':'')+
@@ -838,7 +838,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         '<h3>'+e(r.title||'Story event')+'</h3>'+ (Number.isFinite(r.timestampStart)?profileSource(r.source,new Date(r.timestampStart*1000).toISOString().slice(11,19)):'')+(r.summary?'<p>'+e(r.summary)+'</p>':'')+
         (eps.length?'<ul class="history-links history-episodes" aria-label="Episode perspectives">'+eps.map(v=>'<li>'+episodeLink(v)+'</li>').join('')+'</ul>':'')+
         (links.length?'<ul class="history-links" aria-label="Related entries">'+links.map(w=>'<li><a href="/wiki/'+e(w.slug)+'">'+e(w.name)+'</a></li>').join('')+'</ul>':'')+
-        profileSource(r.source)+'</li>';
+        profileSource(r.source)+(r.additionalSources?.length?r.additionalSources.map(s=>profileSource(s,'Additional evidence')).join(' '):'')+'</li>';
     }).join('')+'</ol>';
   }
   function updateProfile(animate=false){

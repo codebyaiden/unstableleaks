@@ -85,7 +85,10 @@ test('episode 166 uses transcript-derived research without promoting mentions to
   assert(ep.summary&&ep.research.type==='user-confirmed-transcript-report');
   assert(!ep.characters.includes('ten')&&!ep.characters.includes('parrot'));
   assert.equal(bySlug.get(ep.research.chapterId).history.length,11);
-  assert(ep.research.unresolved.length>=10);
+  assert(ep.research.unresolved.length>=5);
+  for(const slug of ['underscore','torrinthetitan','th4ra'])assert(ep.characters.includes(slug));
+  assert(ep.summary.includes('Newtopia'));
+  assert.equal(bySlug.get('netherworm').name,'Neverworm');
   assert(ep.premise&&ep.articleVerifiedAt);
 });
 
@@ -147,3 +150,5 @@ test('minor roles and named pets resolve in the episode archive without inferred
   assert.equal(bySlug.get('mapicc').history[0].episodeId,'E5jfdzB6RnY');
   assert(bySlug.get('exploit-arc').history.find(e=>e.eventId==='ash-farm-betrayal').relatedIds.includes('garlic-hamster'));
 });
+
+test('report findings extend wiki entity histories while preserving episode identities',()=>{for(const slug of ['spoke','wemmbu','parrot','underscore','th4ra','grim-nether-titan','tyrad','wonders'])assert(bySlug.get(slug).history.length,slug);assert(!byId.has('XyK-6IF3M50'));assert(!byId.get('FZcTjE_PdBU').characters.includes('ten'));assert(!bySlug.get('tyrad').status);});
