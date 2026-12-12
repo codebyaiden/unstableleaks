@@ -20,7 +20,10 @@ try{
   if(width===393){
    const metrics=()=>page.locator('.hero-line').evaluate(el=>({font:getComputedStyle(el).fontSize,height:el.getBoundingClientRect().height,top:el.getBoundingClientRect().top,body:document.documentElement.scrollWidth,viewport:innerWidth,fit:el.scrollWidth<=el.clientWidth+1}));
    const baseline=await metrics();
+   const animationStart=Date.now();
    await page.emulateMedia({reducedMotion:'no-preference'});
+   await page.waitForFunction(()=>document.querySelector('#hero-topic')?.textContent!=='Unstable Universe',{},{timeout:2400});
+   assert(Date.now()-animationStart<2400,'first phrase should start erasing promptly');
    for(const [topic,color] of [['Forge','rgb(237, 188, 135)'],['World Destroyer','rgb(242, 160, 147)'],['Invisible Mafia','rgb(255, 255, 255)'],['NULL','rgb(9, 9, 11)'],['whole story','rgb(233, 211, 160)']]){
     await page.waitForFunction(t=>document.querySelector('#hero-topic')?.textContent===t,topic,{timeout:12000});
     const m=await metrics();assert.equal(m.font,baseline.font);assert.equal(m.height,baseline.height);assert.equal(m.top,baseline.top);assert(m.fit&&m.body<=m.viewport+1,'animated hero must fit mobile');

@@ -16,3 +16,6 @@ Scope: source-level audit of home, leaks, predictions, uploads, episode index an
 
 ## Follow-up v2.0.43
 Refined dock, header scroll motion, route entry, uncertainty badges and redundant section-link arrows per owner feedback. Test real Safari translucency and notch motion; automated checks are not a substitute for visual inspection.
+
+## Performance pass v2.0.45
+Avoid repeated header style writes after scroll progress settles; only update changed typewriter text, observe the headline itself rather than the entire hero, reuse one compact view formatter, and read episode filter controls once per filtering pass. Removed moving SVG drop-shadow filter. Native dock blur is bounded to one small surface, with static highlights and solid fallback. No runtime dependencies added. Browser tests validate geometry and timing, but physical-device FPS, energy use and glass appearance still require measurement; no performance percentage claimed.

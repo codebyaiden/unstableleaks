@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.44';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.44';
+import { data } from './data.js?v=2.0.45';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.45';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -313,7 +313,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     icon('arrow') +
     '</a>';
   const viewCount=v=>Object.hasOwn(viewCounts,v.id)?viewCounts[v.id]:null;
-  const viewText=n=>new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(n)+' views';
+  const compactViews=new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1});
+  const viewText=n=>compactViews.format(n)+' views';
   const viewLabel=v=>'<span class="episode-views" data-view-id="'+e(v.id)+'"'+(viewCount(v)===null?' hidden':' title="'+e(viewCount(v).toLocaleString('en')+' views')+'"')+'>'+ (viewCount(v)===null?'':e(viewText(viewCount(v))))+'</span>';
   const popularityAvailable=()=>Object.keys(viewCounts).length>0;
   async function loadViews(){
@@ -376,13 +377,16 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     if (reset) episodeLimit = 12;
     const q = $('#episode-search')?.value.trim() || '',
       f = $('#episode-creator')?.value || 'All',
-      order = $('#episode-order')?.value || 'new';
+      order = $('#episode-order')?.value || 'new',
+      type = $('#episode-type')?.value || 'all',
+      year = $('#episode-year')?.value || '',
+      owner = route.split('/')[2];
     const list = episodeCollection()
       .filter(
         (v) =>
           (f === 'All' || v.uploader === f) &&
-          (!$('#episode-type') || $('#episode-type').value === 'all' || ($('#episode-type').value === 'own') === (v.uploader === route.split('/')[2])) &&
-          (!$('#episode-year')?.value || v.date?.startsWith($('#episode-year').value)) &&
+          (type === 'all' || (type === 'own') === (v.uploader === owner)) &&
+          (!year || v.date?.startsWith(year)) &&
           episodeMatches(v, q),
       )
       .sort((a,b)=>{
@@ -624,6 +628,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     {prefix:' the',topic:'whole story',glyph:'story',color:'#e9d3a0'},
   ];
   const heroGlyph=name=>'<svg viewBox="0 0 16 16" class="hero-glyph" aria-hidden="true" focusable="false" shape-rendering="crispEdges">'+heroGlyphs[name]+'</svg>';
+  const heroTiming={initialHold:950,hold:2300,erase:16,type:40,gap:100};
   let heroTimer=0,heroObserver=null;
   function stopHero(){clearTimeout(heroTimer);heroObserver?.disconnect();heroObserver=null;}
   function home() {
@@ -660,10 +665,11 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     let i=0,pos=heroPhrases[0].topic.length,erasing=true,painted=-1;
     const paint=()=>{
       const p=heroPhrases[i],count=Math.max(0,pos-p.prefix.length);
-      prefix.textContent=p.prefix.slice(0,pos);
-      topic.textContent=p.topic.slice(0,count);
+      const lead=p.prefix.slice(0,pos),word=p.topic.slice(0,count);
+      if(prefix.textContent!==lead)prefix.textContent=lead;
+      if(topic.textContent!==word)topic.textContent=word;
       if(painted!==i){line.style.setProperty('--topic-color',p.color);line.dataset.glyph=p.glyph;glyph.innerHTML=heroGlyph(p.glyph);painted=i;}
-      glyph.hidden=count===0;
+      if(glyph.hidden!==(count===0))glyph.hidden=count===0;
     };
     paint();
     if(reduced.matches||document.hidden)return;
@@ -671,23 +677,25 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(!prefix.isConnected||reduced.matches||document.hidden||route!=='/')return;
       const p=heroPhrases[i],length=p.prefix.length+p.topic.length;
       if(erasing){
-        if(pos>0){pos--;paint();heroTimer=setTimeout(tick,24);}
-        else{i=(i+1)%heroPhrases.length;erasing=false;paint();heroTimer=setTimeout(tick,180);}
-      }else if(pos<length){pos++;paint();heroTimer=setTimeout(tick,48);}
-      else{erasing=true;heroTimer=setTimeout(tick,3200);}
+        if(pos>0){pos--;paint();heroTimer=setTimeout(tick,heroTiming.erase);}
+        else{i=(i+1)%heroPhrases.length;erasing=false;paint();heroTimer=setTimeout(tick,heroTiming.gap);}
+      }else if(pos<length){pos++;paint();heroTimer=setTimeout(tick,heroTiming.type);}
+      else{erasing=true;heroTimer=setTimeout(tick,heroTiming.hold);}
     };
-    heroTimer=setTimeout(tick,3200);
+    heroTimer=setTimeout(tick,heroTiming.initialHold);
   }
   function mountHero(){
     stopHero();
     const hero=$('.hero');if(!hero)return;
     if(typeof IntersectionObserver==='function'){
-      heroObserver=new IntersectionObserver(entries=>{if(!hero.isConnected)return;if(entries[0]?.isIntersecting)startHero();else clearTimeout(heroTimer);},{threshold:0.05});
-      heroObserver.observe(hero);
+      const headline=$('.hero h1',hero);
+      if(!headline)return;
+      heroObserver=new IntersectionObserver(entries=>{if(!headline.isConnected)return;if(entries[0]?.isIntersecting)startHero();else clearTimeout(heroTimer);},{threshold:0.05});
+      heroObserver.observe(headline);
     }else startHero();
   }
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stopHero();else if(route==='/')mountHero();});
-  reduced.addEventListener('change',()=>{if(route==='/'){startHero();mountHero();}});
+  reduced.addEventListener('change',()=>{if(route==='/'){if(reduced.matches)startHero();mountHero();}});
   function archive() {
     return page(
       heading('Leaks', 'Reports, clearly labeled examples and community theories.') +
@@ -1319,7 +1327,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   // One geometry source for the notch and the real icon-bearing selection.
   // Avoid registered CSS properties and independently moving pseudo-elements.
   const dock=$('#mobile-nav'),dockBody=$('.dock-body',dock),dockMarker=$('.dock-selection',dock);
-  const dockMaskBase=$('.dock-mask-base',dock),dockNotch=$('.dock-notch',dock),dockShell=$('.dock-shell',dock);
+  const dockMask=$('#dock-cutout',dock),dockMaskBase=$('.dock-mask-base',dock),dockNotch=$('.dock-notch',dock),dockShell=$('.dock-shell',dock);
   let dockX=null,dockTarget=null,dockFrame=0,dockWidth=0,dockHeight=0,dockGlyph='';
   function paintDock(x){
     dockX=x;
@@ -1342,7 +1350,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const resized=width!==dockWidth||height!==dockHeight;
     if(resized){
       dockWidth=width;dockHeight=height;dockBody.setAttribute('viewBox','0 0 '+width+' '+height);
-      for(const rect of [dockMaskBase,dockShell]){rect.setAttribute('width',width);rect.setAttribute('height',height);}
+      for(const rect of [dockMask,dockMaskBase,dockShell]){rect.setAttribute('width',width);rect.setAttribute('height',height);}
       dockShell.setAttribute('rx',height/2);
     }
     const target=items[active].offsetLeft+items[active].offsetWidth/2;
@@ -1393,11 +1401,14 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   }
   const mobileLayout=matchMedia('(max-width:900px)');
   let compactHeader=false,scrollFrame=0;
+  let lastHeaderProgress='';
+  const header=$('#header');
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
     const p=mobileLayout.matches?Math.max(0,Math.min(1,(scrollY-8)/212)):0;
     const progress=p*p*(3-2*p);
-    $('#header').style.setProperty('--header-progress',progress.toFixed(4));
+    const progressValue=progress.toFixed(4);
+    if(progressValue!==lastHeaderProgress){header.style.setProperty('--header-progress',progressValue);lastHeaderProgress=progressValue;}
     const compact=mobileLayout.matches&&(compactHeader?scrollY>135:scrollY>185);
     if(compact===compactHeader)return;
     compactHeader=compact;
