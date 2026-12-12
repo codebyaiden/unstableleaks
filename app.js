@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.40';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.40';
+import { data } from './data.js?v=2.0.41';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.41';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -190,7 +190,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     if (!w.status || hideStatus(w)) return '';
     const s = w.status.toLowerCase(),
       type = s.includes('banned')
-        ? 'banned'
+        ? 'ban'
         : s.includes('dead') || s.includes('deceased')
           ? 'dead'
           : s === 'alive'
@@ -202,7 +202,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       '<span class="character-status status-' +
       type +
       '">' +
-      icon({ alive: 'alive', banned: 'ban', dead: 'skull', unknown: 'alert', other: 'alert' }[type]) +
+      icon({ alive: 'alive', ban: 'ban', dead: 'skull', unknown: 'alert', other: 'alert' }[type]) +
       e(w.status) +
       '</span>'
     );
@@ -330,10 +330,11 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(order){for(const opt of order.options)if(['popular','unpopular'].includes(opt.value))opt.disabled=!popularityAvailable();refreshSelect(order);if(['popular','unpopular'].includes(order.value))updateEpisodes(false,true);}
     }catch{/* unavailable statistics must never become zero views */}
   }
+  const episodeCreatorArt=v=>{const src=creatorAvatar({slug:v.uploader},D.channels);return src?'<img class="episode-creator-avatar" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="'+e(src)+'">':'';};
   const videoCard = (v) =>
     '<a class="episode-card" href="/episodes/'+e(v.id)+'">'+videoThumb(v)+
     '<div class="episode-copy"><strong>'+e(titleOf(v))+'</strong><div class="episode-byline">'+
-    '<span>'+e(D.channels[v.uploader]?.name||'Episode')+' · '+(v.date?date(v.date):'Undated')+'</span>'+viewLabel(v)+'</div></div></a>';
+    '<span class="episode-creator-meta">'+episodeCreatorArt(v)+'<span>'+e(D.channels[v.uploader]?.name||'Episode')+' · '+(v.date?date(v.date):'Undated')+'</span></span>'+viewLabel(v)+'</div></div></a>';
   const uploadHistory = (c) => episodeBrowser(false);
   function episodeBrowser(filters = false) {
     return (
@@ -953,7 +954,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const w=D.wiki.find(x=>route==='/wiki/'+x.slug),panel=$('#profile-panel');if(!w||!panel)return;
     closeDropdown(false,true);
     if(profileTab==='Overview')panel.innerHTML=overview(w);
-    else if(profileTab==='History')panel.innerHTML=(w.biography&&w.biography!==w.description?'<div class="profile-intro"><p>'+e(w.biography)+'</p>'+citeFact(w,'biography')+'</div>':'')+historyEntries(w)+(w.slug==='story-chronology'?linkedChapters(w):'');
+    else if(profileTab==='History')panel.innerHTML=(w.biography&&w.biography!==w.description?'<div class="profile-intro"><p>'+loreProse(w.biography,w)+'</p>'+citeFact(w,'biography')+'</div>':'')+historyEntries(w)+(w.slug==='story-chronology'?linkedChapters(w):'');
     else if(profileTab==='Relationships')panel.innerHTML=relationCards(w);
     else if(profileTab==='Research'){panel.innerHTML='<section class="archive-research"><h2>Episode research</h2><p class="muted small">Reported references, not confirmed physical appearances or present-day status.</p><div data-archive-entity="'+e(w.slug)+'" role="status">Loading research…</div></section>';loadArchivePanel(panel.querySelector('[data-archive-entity]'));}
     else if(profileTab==='Equipment')panel.innerHTML=equipment(w)+trimDisplay(w);
@@ -1305,6 +1306,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     document.querySelector('.skip').inert = open;
     for(const b of [menuButton,moreButton]){b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':b===moreButton?'More pages':'Open menu');}
     moreButton.innerHTML=icon(open?'close':'more')+'<span>More</span>';
+    syncMobileNav();
     if (open) {
       (
         [...menu.querySelectorAll('a')].find(
@@ -1312,6 +1314,11 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         ) || [...menu.querySelectorAll('a')].find((a) => a.getClientRects().length)
       )?.focus({ preventScroll: true });
     } else if (restore) (menuTrigger.getClientRects().length?menuTrigger:moreButton.getClientRects().length?moreButton:menuButton).focus({preventScroll:true});
+  }
+  function syncMobileNav(){
+    const index=mobilePrimary.findIndex(([p])=>p==='/'?route==='/':route===p||route.startsWith(p+'/'));
+    const dock=$('#mobile-nav');dock.style.setProperty('--nav-index',String(menuOpen||index<0?4:index));
+    moreButton.classList.toggle('section-current',index<0);
   }
   let chromeReady = false;
   function chrome() {
@@ -1323,7 +1330,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         if (current(a.getAttribute('href'))) a.setAttribute('aria-current', 'page');
         else a.removeAttribute('aria-current');
       }
-      moreButton.classList.toggle('section-current',!mobilePrimary.some(([p])=>current(p)));
+      syncMobileNav();
       return;
     }
     $('#desktop-nav').innerHTML = nav
@@ -1332,7 +1339,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       .join('');
     $('#mobile-nav').insertAdjacentHTML('afterbegin',mobilePrimary.map(([p,n,i])=>'<a href="'+p+'"'+attr(p)+'>'+icon(i)+'<span>'+n+'</span></a>').join(''));
     moreButton.innerHTML=icon('more')+'<span>More</span>';
-    moreButton.classList.toggle('section-current',!mobilePrimary.some(([p])=>current(p)));
+    syncMobileNav();
     menu.innerHTML=[['/search','Search'],...nav].filter(([p])=>p!='/discord'||D.config.discordUrl).map(([p,n])=>{
       const primary=mobilePrimary.some(([path])=>path===p),desktop=nav.slice(1,6).some(([path])=>path===p)||p==='/search';
       return '<a href="'+p+'"'+attr(p)+' class="'+(primary?'mobile-primary-link ':'')+(desktop?'main-menu-link':'')+'">'+icon(navIcons[p])+'<span>'+n+'</span></a>';
@@ -1349,9 +1356,21 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     $('#search-icon').innerHTML = icon('search');
     chromeReady = true;
   }
+  const mobileLayout=matchMedia('(max-width:900px)');
+  let compactHeader=false,scrollFrame=0;
   function onScroll() {
     document.body.classList.toggle('home-top', route === '/' && scrollY < 40);
+    const compact=mobileLayout.matches&&(compactHeader?scrollY>24:scrollY>64);
+    if(compact===compactHeader)return;
+    compactHeader=compact;
+    document.body.classList.toggle('header-compact',compact);
+    // Search remains reachable from More, including when the top search is collapsed.
+    const search=$('#search-icon');
+    if(compact&&document.activeElement===search)$('#header .brand').focus({preventScroll:true});
+    search.tabIndex=compact?-1:0;
   }
+  function scheduleScroll(){if(!scrollFrame)scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;onScroll();});}
+  mobileLayout.addEventListener('change',onScroll);
 
   // Preserve native select values, IDs and change events; enhance presentation only.
   let openSelect=null,closingPopup=null,selectSequence=0;
@@ -1368,7 +1387,11 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     setTimeout(()=>{popup.remove();if(closingPopup===popup)closingPopup=null;},190);
   }
   function filterAvatar(select,option){
-    if(!option||!['episode-creator','creator-filter'].includes(select.id))return null;
+    if(!option)return null;
+    if(!['episode-creator','creator-filter'].includes(select.id)||option.value==='All'){
+      const key=({'episode-order':({new:'clock',old:'clock',popular:'eye',unpopular:'eye'})[option.value],'episode-year':'clock','episode-type':'film','leak-order':'clock','wiki-sort':'list','wiki-status':'shield','wiki-role':'people','wiki-subtype':'book','wiki-season':'clock','verification':'shield','episode-creator':'people','creator-filter':'people'})[select.id];
+      if(!key)return null;const art=document.createElement('span');art.className='filter-glyph';art.innerHTML=icon(key);art.setAttribute('aria-hidden','true');return art;
+    }
     const slug=select.id==='creator-filter'?D.creators.find(c=>c[0]===option.value)?.[1]:option.value;
     const src=creatorAvatar({slug},D.channels);if(!src)return null;
     const img=document.createElement('img');img.className='filter-avatar';img.src=src;img.alt='';img.width=22;img.height=22;img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.remove(),{once:true});return img;
@@ -1376,7 +1399,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function refreshSelect(select){
     const trigger=select.parentElement?.querySelector('.select-trigger');
     if(!trigger)return;
-    const value=trigger.querySelector('.select-value');value.replaceChildren();const selected=select.selectedOptions[0],art=filterAvatar(select,selected);if(art)value.append(art);value.append(document.createTextNode(selected?.textContent||'Choose an option'));
+    const value=trigger.querySelector('.select-value');value.replaceChildren();const selected=select.selectedOptions[0],art=filterAvatar(select,selected);if(art)value.append(art);const label=document.createElement('span');label.className='select-text';label.textContent=selected?.textContent||'Choose an option';value.append(label);
     trigger.disabled=select.disabled;
   }
   function enhanceSelects(){
@@ -1411,7 +1434,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     if(!options.length)return;
     const nodes=options.map(option=>{
       const row=document.createElement('button');row.type='button';row.tabIndex=-1;row.className='select-option';row.setAttribute('role','option');row.setAttribute('aria-selected',String(option.selected));
-      const art=filterAvatar(select,option);if(art)row.append(art);const label=document.createElement('span');label.textContent=option.textContent;row.append(label);
+      const art=filterAvatar(select,option);if(art)row.append(art);const label=document.createElement('span');label.className='select-option-label';label.textContent=option.textContent;row.append(label);
       const check=document.createElement('span');check.className='select-check';check.innerHTML=icon('check');check.setAttribute('aria-hidden','true');row.append(check);
       row.addEventListener('click',()=>{
         const changed=select.value!==option.value;
@@ -1557,6 +1580,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       try { id = decodeURIComponent(id); } catch {}
       document.getElementById(id)?.scrollIntoView();
     } else window.scrollTo({ top: 0, behavior: 'instant' });
+    onScroll();
     if (route === '/search' && !s && historyMode !== 'replace' && matchMedia('(pointer: fine)').matches)
       $('#global-search')?.focus({ preventScroll: true });
   }
@@ -1610,6 +1634,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         !a.getAttribute('href').startsWith('//')
       ) {
         ev.preventDefault();
+        if(a.closest('#mobile-nav')&&url.pathname===route&&!url.search&&!url.hash){window.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'});return;}
         navigate(url);
       }
     }
@@ -1852,7 +1877,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     resizeFrame = requestAnimationFrame(() => {if(menuOpen&&!menuTrigger.getClientRects().length)setMenu(false,false);syncSegments(false);});
   }, { passive: true });
   history.scrollRestoration = 'manual';
-  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('scroll', scheduleScroll, { passive: true });
   window.addEventListener('popstate', () =>
     navigate(location.href, { historyMode: 'none', fromHistory: true }),
   );

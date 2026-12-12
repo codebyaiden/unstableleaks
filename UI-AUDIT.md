@@ -1,0 +1,15 @@
+# Interface audit — v2.0.41
+
+Scope: source-level audit of home, leaks, predictions, uploads, episode index and dossiers, wiki directory and profiles, search, saved/settings, and shared controls. Live site could not be loaded by the web reader. Existing browser tests cover four viewport sizes; this change extends them. No claim of full visual QA or lore verification.
+
+## Changes
+- Header: sticky transparent mobile header, centered smaller wordmark after scrolling, top search fades out with a menu fallback. Constant header footprint and threshold hysteresis avoid layout jumps. Profile tabs and anchor scrolling account for the header.
+- Bottom navigation: inset dock with safe-area clearance, restrained moving active surface and small active accent; four primary links plus More retained. Reselecting the same route scrolls to the top without creating history entries. More remains accessible and closes with Escape.
+- Episode cards: small source creator avatars, readable three-line mobile titles without empty reserved space, compact metadata separators.
+- Filters: useful monochrome option glyphs, creator photos retained, long selection labels truncate cleanly; only chevron rotates.
+- Wiki: corrected banned-status icon key, contextual links in History biographies.
+- Preserve existing 16px search input (already avoids iOS zoom), valley artwork, all hero phrases/glyphs, research records, spoiler behavior, canonical URLs, statistics and example labels.
+
+## Next visual QA
+- Check real iOS Safari address-bar and keyboard behavior, notch and landscape safe areas, dock contrast on thumbnails, long names, and rapid route changes.
+- Check image coverage and broken external images, all profile tabs and episode research disclosures, and mobile filter density. Verify predictions remain labeled local-only and upload estimates are not portrayed as announcements. Do not introduce new icon packs or overhaul data as part of polish.

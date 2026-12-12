@@ -44,19 +44,21 @@ try{
    assert.deepEqual(await nav.locator('a').allTextContents(),['Home','Leaks','Episodes','Wiki']);
    assert.equal(await nav.locator('[aria-current=page]').textContent(),'Episodes');
    await page.evaluate(()=>window.scrollTo(0,800));
-   assert((await page.locator('#header').boundingBox()).y<0,'header should scroll away');
+   await page.waitForFunction(()=>document.body.classList.contains('header-compact'));
+   const header=await page.locator('#header').boundingBox(),brand=await page.locator('#header .brand').boundingBox();assert(header.y>=-1&&header.y<=1,'header stays at top');assert(Math.abs(brand.x+brand.width/2-width/2)<2,'brand is centered');assert.equal(await page.locator('#search-icon').isVisible(),false);assert.equal(await page.locator('#search-icon').getAttribute('tabindex'),'-1');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--nav-index')),'2');
    const b=await nav.boundingBox();assert(b.y+b.height<=height+1&&b.y>=0,'bottom nav fits viewport');
   }
   await trigger.click();
   await page.waitForFunction(()=>document.body.classList.contains('menu-open'));
   assert.equal(await trigger.getAttribute('aria-expanded'),'true');
   const m=await menu.boundingBox();assert(m.x>=0&&m.y>=0&&m.x+m.width<=width+1&&m.y+m.height<=height+1,'menu must fit viewport');
-  if(mobile){assert.equal(await menu.getByRole('link',{name:'Episodes',exact:true}).isVisible(),false);assert(await menu.getByRole('link',{name:'Uploads',exact:true}).isVisible());}
+  if(mobile){assert.equal(await menu.getByRole('link',{name:'Episodes',exact:true}).isVisible(),false);assert(await menu.getByRole('link',{name:'Uploads',exact:true}).isVisible());assert(await menu.getByRole('link',{name:'Search',exact:true}).isVisible());}
   await page.keyboard.press('Tab');
   assert(await page.evaluate(()=>document.activeElement.closest('#menu')||document.activeElement.id==='mobile-more'||document.activeElement.id==='menu-button').then(Boolean));
   await page.keyboard.press('Escape');
   assert.equal(await trigger.getAttribute('aria-expanded'),'false');
   assert(await trigger.evaluate(el=>el===document.activeElement));
+  if(mobile){await nav.getByRole('link',{name:'Episodes',exact:true}).click();await page.waitForFunction(()=>scrollY<25&&!document.body.classList.contains('header-compact'));assert(await page.locator('#search-icon').isVisible());}
   await trigger.click();
   await menu.getByRole('link',{name:'Settings',exact:true}).click();
   await page.waitForURL('**/settings');
