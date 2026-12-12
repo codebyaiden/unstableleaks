@@ -22,3 +22,6 @@ Avoid repeated header style writes after scroll progress settles; only update ch
 
 ## v2.0.46 polish
 Adjusted headline cadence and copy, non-layout-affecting caret, reduced dock dimensions and blur, improved mobile hero/button spacing. No new runtime dependencies. Real iPhone appearance remains unverified.
+
+## v2.0.47
+Owner's Safari screenshot showed the glass filling the cutout. Replaced layered masks with one clipped backdrop, deeper curved notch and raised, restrained selection. Browser tests now check actual notch hit geometry in addition to marker alignment. Physical Safari appearance remains to be verified.

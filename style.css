@@ -1978,17 +1978,15 @@ svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrin
   .page-heading h1{font-size:clamp(28px,8vw,42px)}
   .hero{min-height:calc(100svh - var(--bottom) - var(--mobile-header));min-height:calc(100dvh - var(--bottom) - var(--mobile-header));padding:24px var(--edge) 52px}
   #mobile-nav{z-index:12;display:flex;align-items:stretch;isolation:isolate;inset-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));margin-inline:auto;width:auto;max-width:354px;bottom:var(--dock-offset);height:var(--dock-height);padding:0 8px;background:none;border:0;border-radius:999px;box-shadow:none;overflow:visible}
-  #mobile-nav .dock-body{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:-2;stroke:none}
-  .dock-body .dock-shell{fill:#25262a;fill-opacity:.98}
-  #mobile-nav .dock-glass{display:none;position:absolute;inset:0;border-radius:999px;pointer-events:none;z-index:-3}
+  #mobile-nav .dock-glass{display:block;position:absolute;inset:0;border-radius:999px;pointer-events:none;z-index:-1;background:#242528;box-shadow:inset 0 1px 1px #ffffff20}
   @supports ((-webkit-backdrop-filter:blur(8px)) or (backdrop-filter:blur(8px))){
-    #mobile-nav .dock-glass{display:block;background:#14151a50;-webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%);-webkit-mask:url(#dock-cutout);mask:url(#dock-cutout);box-shadow:inset 0 1px 1px #ffffff25,inset 0 -1px 1px #ffffff0d}
-    .dock-body .dock-shell{fill:#202126;fill-opacity:.40}
+    #mobile-nav .dock-glass{background:linear-gradient(180deg,#ffffff09,transparent 50%),#17181cc4;-webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%);box-shadow:inset 0 1px 1px #ffffff28,inset 0 -1px 1px #ffffff0b}
   }
-  #mobile-nav .dock-selection{position:absolute;left:0;top:0;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(155deg,#484a50 0%,#303238 48%,#27282d 100%);border:1px solid #ffffff23;box-shadow:inset 0 1px 1px #ffffff1a,0 2px 5px #0003;color:var(--accent);pointer-events:none;z-index:2;transform:translate3d(0,-3px,0)}
+  #mobile-nav .dock-selection{position:absolute;left:0;top:0;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(155deg,#3a3c40,#282a2e);border:1px solid #ffffff18;box-shadow:0 2px 5px #0003;color:var(--accent);pointer-events:none;z-index:2;transform:translate3d(0,-12px,0)}
   #mobile-nav a,#mobile-nav #mobile-more{display:flex;flex:1 1 0;min-width:0;min-height:44px;align-items:center;justify-content:center;color:#b4b5be;position:relative;padding:0;border-radius:999px;transition:color 150ms var(--ease);-webkit-tap-highlight-color:transparent}
    #mobile-nav .ui-icon,#mobile-nav a[aria-current] .ui-icon{width:22px;height:22px;stroke-width:1.9;transition:opacity 120ms ease,color 150ms var(--ease)}
   #mobile-nav .dock-active>.ui-icon{opacity:0}
+  #mobile-nav .dock-active::before{content:'';position:absolute;top:-14px;left:0;right:0;height:24px}
   #mobile-nav .dock-selection .ui-icon{opacity:1;stroke-width:1.9}
   #mobile-nav a:active:not(.dock-active) .ui-icon,#mobile-more:active:not(.dock-active) .ui-icon{color:var(--text)}
   #mobile-nav a:focus-visible,#mobile-more:focus-visible{outline-offset:-3px}
@@ -2048,8 +2046,8 @@ svg.ui-icon{stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrin
 @media(prefers-reduced-motion:reduce){#mobile-nav,#mobile-nav .ui-icon{transition:none!important}}
 
 /* A single bounded backdrop, with solid fallbacks for transparency-sensitive users. */
-@media(prefers-reduced-transparency:reduce){#mobile-nav .dock-glass{display:none}.dock-body .dock-shell{fill-opacity:1}#mobile-nav .dock-selection{background:#34363a}.header-compact #header::before{background:#101112;backdrop-filter:none;-webkit-backdrop-filter:none}}
-@media(forced-colors:active){#mobile-nav .dock-glass{display:none}.dock-body .dock-shell{fill:Canvas;fill-opacity:1}#mobile-nav .dock-selection{background:Canvas;border-color:ButtonText;color:ButtonText}}
+@media(prefers-reduced-transparency:reduce){#mobile-nav .dock-glass{background:#242528;backdrop-filter:none;-webkit-backdrop-filter:none}#mobile-nav .dock-selection{background:#34363a}.header-compact #header::before{background:#101112;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(forced-colors:active){#mobile-nav .dock-glass{background:Canvas;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:inset 0 0 0 1px ButtonText}#mobile-nav .dock-selection{background:Canvas;border-color:ButtonText;color:ButtonText}}
 
 /* A small caret follows the live text, with no effect on its measured width. */
 .hero #hero-prefix,.hero #hero-topic{position:relative}

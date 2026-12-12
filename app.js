@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.46';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.46';
+import { data } from './data.js?v=2.0.47';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.47';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -1326,16 +1326,24 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       )?.focus({ preventScroll: true });
     } else if (restore) (menuTrigger.getClientRects().length?menuTrigger:moreButton.getClientRects().length?moreButton:menuButton).focus({preventScroll:true});
   }
-  // One geometry source for the notch and the real icon-bearing selection.
-  // Avoid registered CSS properties and independently moving pseudo-elements.
-  const dock=$('#mobile-nav'),dockBody=$('.dock-body',dock),dockMarker=$('.dock-selection',dock);
-  const dockMask=$('#dock-cutout',dock),dockMaskBase=$('.dock-mask-base',dock),dockNotch=$('.dock-notch',dock),dockShell=$('.dock-shell',dock);
+  // Single clipped backdrop: the glass cannot paint across the actual notch.
+  const dock=$('#mobile-nav'),dockGlass=$('.dock-glass',dock),dockMarker=$('.dock-selection',dock);
+  const dockCutout=CSS.supports('clip-path','path("M 0 0 L 10 0 L 10 10 Z")');
   let dockX=null,dockTarget=null,dockFrame=0,dockWidth=0,dockHeight=0,dockGlyph='';
   function paintDock(x){
     dockX=x;
-    const y=15,r=21;
-    dockNotch.setAttribute('d','M '+(x-30)+' -2 H '+(x+30)+' C '+(x+25)+' 0 '+(x+r)+' 6 '+(x+r)+' '+y+' A '+r+' '+r+' 0 0 1 '+(x-r)+' '+y+' C '+(x-r)+' 6 '+(x-25)+' 0 '+(x-30)+' -2 Z');
-    dockMarker.style.transform='translate3d('+(x-18)+'px, -3px, 0)';
+    const w=dockWidth,h=dockHeight,r=h/2,half=27,depth=29;
+    // Compress only the upper shoulder next to the pill ends, not the button or gap.
+    const l=Math.min(r,Math.max(1,x-half)),q=Math.min(r,Math.max(1,w-x-half));
+    const path=[
+      'M',0,r,'C',0,r*.4477,l*.4477,0,l,0,'H',x-half,
+      'C',x-20,0,x-23,depth,x,depth,
+      'C',x+23,depth,x+20,0,x+half,0,
+      'H',w-q,'C',w-q*.4477,0,w,r*.4477,w,r,
+      'A',r,r,0,0,1,w-r,h,'H',r,'A',r,r,0,0,1,0,r,'Z'
+    ].join(' ');
+    if(dockCutout)dockGlass.style.clipPath='path("'+path+'")';
+    dockMarker.style.transform='translate3d('+(x-18)+'px, '+(dockCutout?-12:r-18)+'px, 0)';
     dockMarker.dataset.center=String(x);
   }
   function syncMobileNav(instant=false){
@@ -1350,17 +1358,13 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     const width=dock.clientWidth,height=dock.clientHeight;
     if(!width||!height){cancelAnimationFrame(dockFrame);dockFrame=0;dockX=null;dockTarget=null;return;}
     const resized=width!==dockWidth||height!==dockHeight;
-    if(resized){
-      dockWidth=width;dockHeight=height;dockBody.setAttribute('viewBox','0 0 '+width+' '+height);
-      for(const rect of [dockMask,dockMaskBase,dockShell]){rect.setAttribute('width',width);rect.setAttribute('height',height);}
-      dockShell.setAttribute('rx',height/2);
-    }
+    if(resized){dockWidth=width;dockHeight=height;}
     const target=items[active].offsetLeft+items[active].offsetWidth/2;
     if(!instant&&!resized&&target===dockTarget&&!reduced.matches)return;
     cancelAnimationFrame(dockFrame);dockFrame=0;dockTarget=target;
     if(instant||resized||dockX===null||reduced.matches||Math.abs(target-dockX)<.5){paintDock(target);return;}
     const from=dockX,start=performance.now();
-    const tick=now=>{const t=Math.max(0,Math.min(1,(now-start)/300)),p=1-Math.pow(1-t,3);paintDock(from+(target-from)*p);if(t<1)dockFrame=requestAnimationFrame(tick);else{dockFrame=0;paintDock(target);}};
+    const tick=now=>{const t=Math.max(0,Math.min(1,(now-start)/290)),p=1-Math.pow(1-t,3);paintDock(from+(target-from)*p);if(t<1)dockFrame=requestAnimationFrame(tick);else{dockFrame=0;paintDock(target);}};
     dockFrame=requestAnimationFrame(tick);
   }
   if(typeof ResizeObserver==='function')new ResizeObserver(()=>syncMobileNav(true)).observe(dock);

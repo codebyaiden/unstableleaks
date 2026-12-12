@@ -17,15 +17,17 @@ try{
    assert.equal(Math.round((await marker.boundingBox()).width),36);
    assert.equal(Math.round((await nav.boundingBox()).height),48);
    const geometry=()=>nav.evaluate(el=>{
-    const marker=el.querySelector('.dock-selection'),icon=marker.querySelector('svg'),active=el.querySelector('.dock-active'),n=el.getBoundingClientRect(),m=marker.getBoundingClientRect(),i=icon.getBoundingClientRect(),a=active.getBoundingClientRect(),path=el.querySelector('.dock-notch').getAttribute('d'),x=Number(marker.dataset.center);
-    return {marker:m.x+m.width/2,icon:i.x+i.width/2,iconY:i.y+i.height/2,markerY:m.y+m.height/2,target:a.x+a.width/2,notch:Number(path.split(' ')[1])+30+n.left,x:x+n.left,activeOpacity:getComputedStyle(active.querySelector('svg')).opacity,activeCount:el.querySelectorAll('.dock-active').length};
+    const marker=el.querySelector('.dock-selection'),icon=marker.querySelector('svg'),active=el.querySelector('.dock-active'),n=el.getBoundingClientRect(),m=marker.getBoundingClientRect(),i=icon.getBoundingClientRect(),a=active.getBoundingClientRect(),glass=el.querySelector('.dock-glass'),path=getComputedStyle(glass).clipPath,x=Number(marker.dataset.center);
+    return {marker:m.x+m.width/2,icon:i.x+i.width/2,iconY:i.y+i.height/2,markerY:m.y+m.height/2,target:a.x+a.width/2,clip:path,x:x+n.left,raised:m.y-n.y,activeOpacity:getComputedStyle(active.querySelector('svg')).opacity,activeCount:el.querySelectorAll('.dock-active').length};
    });
-   const assertAligned=g=>{assert(Math.abs(g.marker-g.icon)<1,'circle and glyph centers');assert(Math.abs(g.iconY-g.markerY)<1,'vertical centers');assert(Math.abs(g.notch-g.marker)<1,'notch follows circle on same frame');assert.equal(g.activeCount,1);};
+   const assertAligned=g=>{assert(Math.abs(g.marker-g.icon)<1,'circle and glyph centers');assert(Math.abs(g.iconY-g.markerY)<1,'vertical centers');assert(Math.abs(g.x-g.marker)<1,'notch and circle use the same center');assert(g.clip.startsWith('path('),'actual clipped glass surface');assert(Math.abs(g.raised+12)<1,'selected circle is raised');assert.equal(g.activeCount,1);};
    for(const [name,glyph] of [['Leaks','leaks'],['Episodes','film'],['Wiki','book'],['Home','home']]){
     await nav.getByRole('link',{name,exact:true}).click();
     for(let i=0;i<4;i++){await page.waitForTimeout(40);assertAligned(await geometry());}
     await page.waitForFunction(()=>{const n=document.querySelector('#mobile-nav'),m=n.querySelector('.dock-selection').getBoundingClientRect(),a=n.querySelector('.dock-active').getBoundingClientRect();return Math.abs(m.x+m.width/2-a.x-a.width/2)<1;});
     const g=await geometry();assertAligned(g);assert(Math.abs(g.marker-g.target)<1);assert.equal(g.activeOpacity,'0');assert.equal(await marker.getAttribute('data-glyph'),glyph);
+    // Test rendered hit geometry, not only the JS coordinates: the gap below the circle must be outside the glass.
+    assert(await nav.evaluate(el=>{const glass=el.querySelector('.dock-glass'),m=el.querySelector('.dock-selection'),b=el.getBoundingClientRect(),x=m.getBoundingClientRect().x+18,links=[...el.querySelectorAll('a,button')];const old=links.map(l=>l.style.pointerEvents);el.style.pointerEvents='none';for(const l of links)l.style.pointerEvents='none';glass.style.pointerEvents='auto';const gap=document.elementFromPoint(x,b.y+26)!==glass,body=document.elementFromPoint(x,b.y+39)===glass;glass.style.pointerEvents='';el.style.pointerEvents='';links.forEach((l,i)=>l.style.pointerEvents=old[i]);return gap&&body;}),'glass must have a real notch and intact bottom surface');
    }
    // Interrupt a moving selection, then make sure it lands on the latest route.
    await nav.getByRole('link',{name:'Wiki',exact:true}).click();
