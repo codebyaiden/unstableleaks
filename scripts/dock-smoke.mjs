@@ -13,10 +13,12 @@ try{
    await page.goto('http://127.0.0.1:4173/');
    const nav=page.locator('#mobile-nav'),marker=nav.locator('.dock-selection');
    await nav.getByRole('link',{name:'Home',exact:true}).waitFor();
-   assert(await nav.locator('.dock-glass').evaluate(el=>{const s=getComputedStyle(el);return s.display==='block'&&(s.backdropFilter||s.webkitBackdropFilter||'').includes('blur(12px)');}),'native glass should be active');
+   assert(await nav.locator('.dock-glass').evaluate(el=>{const s=getComputedStyle(el);return s.display==='block'&&(s.backdropFilter||s.webkitBackdropFilter||'').includes('blur(10px)');}),'native glass should be active');
+   assert.equal(Math.round((await marker.boundingBox()).width),36);
+   assert.equal(Math.round((await nav.boundingBox()).height),48);
    const geometry=()=>nav.evaluate(el=>{
     const marker=el.querySelector('.dock-selection'),icon=marker.querySelector('svg'),active=el.querySelector('.dock-active'),n=el.getBoundingClientRect(),m=marker.getBoundingClientRect(),i=icon.getBoundingClientRect(),a=active.getBoundingClientRect(),path=el.querySelector('.dock-notch').getAttribute('d'),x=Number(marker.dataset.center);
-    return {marker:m.x+m.width/2,icon:i.x+i.width/2,iconY:i.y+i.height/2,markerY:m.y+m.height/2,target:a.x+a.width/2,notch:Number(path.split(' ')[1])+32+n.left,x:x+n.left,activeOpacity:getComputedStyle(active.querySelector('svg')).opacity,activeCount:el.querySelectorAll('.dock-active').length};
+    return {marker:m.x+m.width/2,icon:i.x+i.width/2,iconY:i.y+i.height/2,markerY:m.y+m.height/2,target:a.x+a.width/2,notch:Number(path.split(' ')[1])+30+n.left,x:x+n.left,activeOpacity:getComputedStyle(active.querySelector('svg')).opacity,activeCount:el.querySelectorAll('.dock-active').length};
    });
    const assertAligned=g=>{assert(Math.abs(g.marker-g.icon)<1,'circle and glyph centers');assert(Math.abs(g.iconY-g.markerY)<1,'vertical centers');assert(Math.abs(g.notch-g.marker)<1,'notch follows circle on same frame');assert.equal(g.activeCount,1);};
    for(const [name,glyph] of [['Leaks','leaks'],['Episodes','film'],['Wiki','book'],['Home','home']]){

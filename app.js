@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.45';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.45';
+import { data } from './data.js?v=2.0.46';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement, loreSegments, wikiSubcategory, accountBody, isProtagonist } from './model.js?v=2.0.46';
 const icons = {
   "search": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.2 15.2 4.3 4.3\"/>",
   "arrow": "<path d=\"M4.5 12h14.5m-5.5-5.5L19 12l-5.5 5.5\"/>",
@@ -628,9 +628,9 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     {prefix:' the',topic:'whole story',glyph:'story',color:'#e9d3a0'},
   ];
   const heroGlyph=name=>'<svg viewBox="0 0 16 16" class="hero-glyph" aria-hidden="true" focusable="false" shape-rendering="crispEdges">'+heroGlyphs[name]+'</svg>';
-  const heroTiming={initialHold:950,hold:2300,erase:16,type:40,gap:100};
+  const heroTiming={initialHold:1700,hold:1850,erase:18,type:42,gap:120};
   let heroTimer=0,heroObserver=null;
-  function stopHero(){clearTimeout(heroTimer);heroObserver?.disconnect();heroObserver=null;}
+  function stopHero(){clearTimeout(heroTimer);heroObserver?.disconnect();heroObserver=null;$('.hero h1')?.classList.remove('hero-running');}
   function home() {
     const reports = D.leaks.filter(isReport),
       featured = reports.length ? reports : D.leaks.filter(isExample),
@@ -639,7 +639,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         D.config.heroImage && !D.config.heroImage.includes('placeholder')
           ? ` style="--hero-image:url('${e(D.config.heroImage)}')"`
           : '';
-    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe"><span class="hero-lead" aria-hidden="true">Know<span id="hero-prefix"></span></span><span class="hero-line" aria-hidden="true" style="--topic-color:${heroPhrases[0].color}"><span id="hero-topic-icon" class="hero-topic-icon">${heroGlyph(heroPhrases[0].glyph)}</span><span class="hero-topic" id="hero-topic">Unstable Universe</span></span></h1><p>Explore the characters, factions, history and episodes of Unstable Universe, from the beginning.</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'leaks', 'primary')}${button('/wiki', 'Explore the wiki', 'book', 'secondary')}</div></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : first.status==='Unconfirmed'?'uncertainty-pill':''}">${e(!isExample(first)&&first.status==='Unconfirmed'?'Not Confirmed':verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
+    return `<section class="hero"${bg}><div class="hero-inner"><h1 aria-label="Know Unstable Universe" data-caret="topic"><span class="hero-lead" aria-hidden="true">Know<span id="hero-prefix"></span></span><span class="hero-line" aria-hidden="true" style="--topic-color:${heroPhrases[0].color}"><span id="hero-topic-icon" class="hero-topic-icon">${heroGlyph(heroPhrases[0].glyph)}</span><span class="hero-topic" id="hero-topic">Unstable Universe</span></span></h1><p>Leaks, theories and upload updates from across Unstable Universe.</p><div class="hero-actions">${button('/leaks', 'Explore leaks', 'leaks', 'primary')}${button('/wiki', 'Explore the wiki', 'book', 'secondary')}</div></div><a class="hero-down" href="#discoveries" aria-label="Scroll to latest leaks">${icon('down')}</a></section><div class="wrap home-content" id="discoveries">${first ? section(reports.length ? 'Latest leaks' : 'Example leaks', '/leaks', `<div class="feature-layout"><a class="feature-main" href="${leakPath(first)}"><div class="feature-copy"><div class="meta"><span class="${isExample(first) ? 'example-label' : first.status==='Unconfirmed'?'uncertainty-pill':''}">${e(!isExample(first)&&first.status==='Unconfirmed'?'Not Confirmed':verification(first))}</span><span>${e(first.creator)}</span></div><h3>${e(titleOf(first))}</h3><p>${e(first.summary)}</p><span class="feature-link inline">${isExample(first) ? 'View example' : 'Read leak'} ${icon('arrow')}</span></div></a><div>${leakList(featured.slice(1, 4))}</div></div>`) : ''}${section(
       'Protagonists',
       '/wiki',
       '<div class="cast">' +
@@ -661,7 +661,8 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     clearTimeout(heroTimer);
     const prefix=$('#hero-prefix'),topic=$('#hero-topic'),glyph=$('#hero-topic-icon');
     if(!prefix||!topic||!glyph)return;
-    const line=topic.parentElement;
+    const line=topic.parentElement,headline=line.parentElement;
+    headline.classList.add('hero-running');
     let i=0,pos=heroPhrases[0].topic.length,erasing=true,painted=-1;
     const paint=()=>{
       const p=heroPhrases[i],count=Math.max(0,pos-p.prefix.length);
@@ -670,9 +671,10 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(topic.textContent!==word)topic.textContent=word;
       if(painted!==i){line.style.setProperty('--topic-color',p.color);line.dataset.glyph=p.glyph;glyph.innerHTML=heroGlyph(p.glyph);painted=i;}
       if(glyph.hidden!==(count===0))glyph.hidden=count===0;
+      const caret=count>0?'topic':'prefix';if(headline.dataset.caret!==caret)headline.dataset.caret=caret;
     };
     paint();
-    if(reduced.matches||document.hidden)return;
+    if(reduced.matches||document.hidden){headline.classList.remove('hero-running');return;}
     const tick=()=>{
       if(!prefix.isConnected||reduced.matches||document.hidden||route!=='/')return;
       const p=heroPhrases[i],length=p.prefix.length+p.topic.length;
@@ -690,7 +692,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     if(typeof IntersectionObserver==='function'){
       const headline=$('.hero h1',hero);
       if(!headline)return;
-      heroObserver=new IntersectionObserver(entries=>{if(!headline.isConnected)return;if(entries[0]?.isIntersecting)startHero();else clearTimeout(heroTimer);},{threshold:0.05});
+      heroObserver=new IntersectionObserver(entries=>{if(!headline.isConnected)return;if(entries[0]?.isIntersecting)startHero();else{clearTimeout(heroTimer);headline.classList.remove('hero-running');}},{threshold:0.05});
       heroObserver.observe(headline);
     }else startHero();
   }
@@ -1331,9 +1333,9 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   let dockX=null,dockTarget=null,dockFrame=0,dockWidth=0,dockHeight=0,dockGlyph='';
   function paintDock(x){
     dockX=x;
-    const y=13,r=23;
-    dockNotch.setAttribute('d','M '+(x-32)+' -2 H '+(x+32)+' C '+(x+27)+' 0 '+(x+r)+' 6 '+(x+r)+' '+y+' A '+r+' '+r+' 0 0 1 '+(x-r)+' '+y+' C '+(x-r)+' 6 '+(x-27)+' 0 '+(x-32)+' -2 Z');
-    dockMarker.style.transform='translate3d('+(x-20)+'px, -7px, 0)';
+    const y=15,r=21;
+    dockNotch.setAttribute('d','M '+(x-30)+' -2 H '+(x+30)+' C '+(x+25)+' 0 '+(x+r)+' 6 '+(x+r)+' '+y+' A '+r+' '+r+' 0 0 1 '+(x-r)+' '+y+' C '+(x-r)+' 6 '+(x-25)+' 0 '+(x-30)+' -2 Z');
+    dockMarker.style.transform='translate3d('+(x-18)+'px, -3px, 0)';
     dockMarker.dataset.center=String(x);
   }
   function syncMobileNav(instant=false){
