@@ -1656,3 +1656,5 @@ body:has(dialog[open]) {
 .mark .wiki-avatar{width:100%;max-width:40px}
 .wiki-avatar img[hidden]{display:none}
 .wiki-avatar:has(img:not(.ready)) img:not(.ready){visibility:hidden}
+
+.profile-art-reference{margin-top:6px;font-size:.8rem}

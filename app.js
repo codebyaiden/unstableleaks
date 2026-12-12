@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.17';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden } from './model.js?v=2.0.17';
+import { data } from './data.js?v=2.0.18';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden } from './model.js?v=2.0.18';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -868,7 +868,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     return page('<article class="profile-page" data-kind="'+e(w.kind)+'" style="--wiki-tone:'+e(wikiColor(w))+';'+theme(c)+'"><div class="profile-top"><a class="backlink" href="/wiki">'+icon('back')+' Wiki</a>'+(w.kind==='Character'&&w.status?reveal():'')+'</div>'+
       '<div class="profile-hero profile-banner"><div class="profile-identity"><div class="portrait">'+wikiPortrait(w,{hero:true})+'</div><div class="profile-name"><h1>'+e(w.name)+'</h1>'+
       (w.ign&&w.ign!==w.name?'<span class="profile-ign">'+e(w.ign)+'</span>':'')+(aliases.length?'<span class="profile-alias">'+e(aliases.join(' · '))+'</span>':'')+
-      '<div class="profile-meta">'+statusMark(w)+'<span>'+e(role)+'</span></div>'+(w.condition?'<span class="condition">'+e(w.condition)+'</span>':'')+
+      '<div class="profile-meta">'+statusMark(w)+'<span>'+e(role)+'</span></div>'+(w.condition?'<span class="condition">'+e(w.condition)+'</span>':'')+(w.kind==='Character'&&w.imageReference&&!approvedMedia(w.portrait)?'<div class="profile-art-reference">'+profileSource(w.imageReference.url,'View character artwork')+'</div>':'')+
       '</div></div></div>'+
       '<div class="profile-info"><div class="profile-tab-sticky"><div class="profile-tabs" role="group" aria-label="Profile sections">'+tabs.map(t=>'<button data-profile-tab="'+e(t)+'" aria-pressed="'+(profileTab===t)+'">'+e(t)+'</button>').join('')+'</div></div><div id="profile-panel" aria-live="polite"></div></div></article>');
   }

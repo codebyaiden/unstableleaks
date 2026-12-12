@@ -20,3 +20,13 @@ test('spoiler mode hides only character status and leaves story and roster conte
  assert(!app.includes('guard()'));
  assert(app.includes("rows.filter((w) => w.kind === 'Character' && !D.creators.some"));
 });
+
+test('character artwork references match the published source inventory and are not approved portraits',()=>{
+ const media=JSON.parse(readFileSync(new URL('../WIKI-MEDIA.json',import.meta.url),'utf8')).media;
+ for(const w of data.wiki.filter(w=>w.imageReference)){
+  const match=media.find(m=>m.id===w.slug&&m.url===w.imageReference.url&&m.type==='directory image');
+  assert(match,w.slug);assert.equal(w.imageReference.permission,match.permission);
+  assert.match(w.imageReference.url,/^https:\/\/static\.wikia\.nocookie\.net\/unstable-universe-mc\/images\//);
+ }
+ assert(data.wiki.filter(w=>w.imageReference).length>=149);
+});
