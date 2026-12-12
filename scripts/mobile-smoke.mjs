@@ -15,6 +15,8 @@ try{
   await page.locator('#hero-topic').waitFor();
   assert.equal(await page.locator('#hero-topic').textContent(),'Unstable Universe');
   assert((await page.locator('.hero').evaluate(el=>getComputedStyle(el).backgroundImage)).includes('valley.svg'));
+  assert.equal(await page.locator('.hero-actions .primary').textContent(),'Explore leaks');
+  assert.equal(await page.locator('.section-head a svg').count(),0);
   if(width===393){
    const metrics=()=>page.locator('.hero-line').evaluate(el=>({font:getComputedStyle(el).fontSize,height:el.getBoundingClientRect().height,top:el.getBoundingClientRect().top,body:document.documentElement.scrollWidth,viewport:innerWidth,fit:el.scrollWidth<=el.clientWidth+1}));
    const baseline=await metrics();
@@ -42,10 +44,12 @@ try{
   assert.equal(await nav.isVisible(),mobile);
   if(mobile){
    assert.deepEqual(await nav.locator('a').allTextContents(),['Home','Leaks','Episodes','Wiki']);
+   assert.deepEqual(await nav.locator('a').evaluateAll(els=>els.map(e=>e.getAttribute('aria-label'))),['Home','Leaks','Episodes','Wiki']);
+   assert.equal(await nav.locator('a.dock-active').count(),1);
    assert.equal(await nav.locator('[aria-current=page]').textContent(),'Episodes');
    await page.evaluate(()=>window.scrollTo(0,800));
    await page.waitForFunction(()=>document.body.classList.contains('header-compact'));
-   const header=await page.locator('#header').boundingBox(),brand=await page.locator('#header .brand').boundingBox();assert(header.y>=-1&&header.y<=1,'header stays at top');assert(Math.abs(brand.x+brand.width/2-width/2)<2,'brand is centered');assert.equal(await page.locator('#search-icon').isVisible(),false);assert.equal(await page.locator('#search-icon').getAttribute('tabindex'),'-1');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--nav-index')),'2');
+   const header=await page.locator('#header').boundingBox(),brand=await page.locator('#header .brand').boundingBox();assert(header.y>=-1&&header.y<=1,'header stays at top');assert(Math.abs(brand.x+brand.width/2-width/2)<2,'brand is centered');assert.equal(await page.locator('#search-icon').isVisible(),false);assert.equal(await page.locator('#search-icon').getAttribute('tabindex'),'-1');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--nav-index')),'2');assert.equal(await nav.evaluate(el=>el.style.getPropertyValue('--dock-spot')),'50%');assert.equal(await nav.locator('a.dock-active').getAttribute('aria-label'),'Episodes');
    const b=await nav.boundingBox();assert(b.y+b.height<=height+1&&b.y>=0,'bottom nav fits viewport');
   }
   await trigger.click();
@@ -64,6 +68,11 @@ try{
   await page.waitForURL('**/settings');
   assert.equal(await trigger.getAttribute('aria-expanded'),'false');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
+  await page.goto('http://127.0.0.1:4173/predictions');
+  await page.locator('.poll .uncertainty-pill').first().waitFor();
+  assert.equal(await page.locator('.poll .uncertainty-pill').first().textContent(),'Not Confirmed');
+  await page.goto('http://127.0.0.1:4173/uploads');await page.locator('.estimate').first().waitFor();
+  assert(await page.locator('.estimate .uncertainty-pill').count()>0);
   assert.deepEqual(errors,[]);
   console.log('Navigation passed '+width+'x'+height);
   await context.close();

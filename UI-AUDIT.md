@@ -13,3 +13,6 @@ Scope: source-level audit of home, leaks, predictions, uploads, episode index an
 ## Next visual QA
 - Check real iOS Safari address-bar and keyboard behavior, notch and landscape safe areas, dock contrast on thumbnails, long names, and rapid route changes.
 - Check image coverage and broken external images, all profile tabs and episode research disclosures, and mobile filter density. Verify predictions remain labeled local-only and upload estimates are not portrayed as announcements. Do not introduce new icon packs or overhaul data as part of polish.
+
+## Follow-up v2.0.43
+Refined dock, header scroll motion, route entry, uncertainty badges and redundant section-link arrows per owner feedback. Test real Safari translucency and notch motion; automated checks are not a substitute for visual inspection.
