@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.28';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.28';
+import { data } from './data.js?v=2.0.29';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.29';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -317,7 +317,7 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
       if(!Number.isFinite(age)||age< -86400000||age>30*86400000||!snapshot.views)return;
       viewCounts=Object.fromEntries(Object.entries(snapshot.views).filter(([id,n])=>episodeById.has(id)&&Number.isSafeInteger(n)&&n>=0));
       for(const node of main.querySelectorAll('[data-view-id]')){const n=viewCounts[node.dataset.viewId];node.hidden=n===undefined;node.textContent=n===undefined?'':viewText(n);if(n!==undefined)node.title=n.toLocaleString('en')+' views';}
-      discoveredUploads=(Array.isArray(snapshot.uploads)?snapshot.uploads:[]).filter(v=>v&&/^[\\w-]{11}$/.test(v.id)&&!episodeById.has(v.id)&&D.channels[v.creator]?.handle&&typeof v.title==='string'&&Number.isFinite(Date.parse(v.publishedAt)));
+      discoveredUploads=(Array.isArray(snapshot.uploads)?snapshot.uploads:[]).filter(v=>v&&/^[\w-]{11}$/.test(v.id)&&!episodeById.has(v.id)&&D.channels[v.creator]?.handle&&typeof v.title==='string'&&Number.isFinite(Date.parse(v.publishedAt)));
       const pending=main.querySelector('[data-discovered-uploads]');
       if(pending)pending.innerHTML=discoveredUploadRows(pending.dataset.discoveredUploads);
       const order=$('#episode-order');
@@ -684,7 +684,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
   function discoveredUploadRows(slug){
     const rows=discoveredUploads.filter(v=>!slug||v.creator===slug);
     if(!rows.length)return '';
-    return section('New channel uploads','', '<p class="muted small">Detected on YouTube. Series membership has not been confirmed.</p>'+rows.map(v=>'<a class="video-row" href="https://www.youtube.com/watch?v='+e(v.id)+'" target="_blank" rel="noopener noreferrer">'+videoThumb(v)+'<div class="grow"><strong>'+e(v.title)+'</strong><span class="meta">'+e(D.channels[v.creator].name)+' · '+e(date(v.publishedAt.slice(0,10)))+(Number.isSafeInteger(v.views)&&v.views>=0?' · '+e(viewText(v.views)):'')+(v.live?' · Live':'')+' · YouTube</span></div>'+icon('up')+'</a>').join(''));
+    return section('New channel uploads','', '<p class="muted small">Detected on YouTube. Series membership has not been confirmed.</p>'+rows.map(v=>'<a class="video-row" href="https://www.youtube.com/watch?v='+e(v.id)+'" target="_blank" rel="noopener noreferrer">'+videoThumb({...v,uploader:v.creator})+'<div class="grow"><strong>'+e(v.title)+'</strong><span class="meta">'+e(D.channels[v.creator].name)+' · '+e(date(v.publishedAt.slice(0,10)))+(Number.isSafeInteger(v.views)&&v.views>=0?' · '+e(viewText(v.views)):'')+(v.live?' · Live':'')+' · YouTube</span></div>'+icon('up')+'</a>').join(''));
   }
   function uploads(slug) {
     const cs = slug ? D.creators.filter((c) => c[1] === slug) : D.creators;

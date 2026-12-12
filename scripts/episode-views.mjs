@@ -49,7 +49,7 @@ export async function collectUploads(channels,key,request=fetch){
     const recent=await api('playlistItems',{part:'contentDetails',playlistId:playlist,maxResults:'25',fields:'items(contentDetails(videoId,videoPublishedAt))'});
     for(const row of recent){
       const id=row.contentDetails?.videoId, published=row.contentDetails?.videoPublishedAt;
-      if(!/^[\\w-]{11}$/.test(id||'')||known.has(id)||!Number.isFinite(Date.parse(published))||published.slice(0,10)<cutoff)continue;
+      if(!/^[\w-]{11}$/.test(id||'')||known.has(id)||!Number.isFinite(Date.parse(published))||published.slice(0,10)<cutoff)continue;
       candidates.set(id,{creator,channelId});
     }
   }
@@ -59,9 +59,9 @@ export async function collectUploads(channels,key,request=fetch){
     const items=await api('videos',{part:'snippet,contentDetails,statistics,status',id:batch.join(','),fields:'items(id,snippet(title,channelId,publishedAt,liveBroadcastContent),contentDetails(duration),statistics(viewCount),status(privacyStatus,uploadStatus))'});
     for(const v of items){
       const c=candidates.get(v.id),s=v.snippet;
-      if(!c||!batch.includes(v.id)||s?.channelId!==c.channelId||!s.title||!Number.isFinite(Date.parse(s.publishedAt))||v.status?.privacyStatus!=='public'||v.status?.uploadStatus!=='processed'||s.liveBroadcastContent==='upcoming')continue;
+      if(!c||!batch.includes(v.id)||s?.channelId!==c.channelId||!s.title||!Number.isFinite(Date.parse(s.publishedAt))||v.status?.privacyStatus!=='public'||(v.status?.uploadStatus&&v.status.uploadStatus!=='processed')||s.liveBroadcastContent==='upcoming')continue;
       const count=Number(v.statistics?.viewCount);
-      uploads.push({id:v.id,creator:c.creator,title:s.title,publishedAt:s.publishedAt,duration:v.contentDetails?.duration||null,live:s.liveBroadcastContent==='live',views:typeof v.statistics?.viewCount==='string'&&/^\\d+$/.test(v.statistics.viewCount)&&Number.isSafeInteger(count)?count:null});
+      uploads.push({id:v.id,creator:c.creator,title:s.title,publishedAt:s.publishedAt,duration:v.contentDetails?.duration||null,live:s.liveBroadcastContent==='live',views:typeof v.statistics?.viewCount==='string'&&/^\d+$/.test(v.statistics.viewCount)&&Number.isSafeInteger(count)?count:null});
     }
   }
   return uploads.sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||a.id.localeCompare(b.id));
