@@ -1,5 +1,5 @@
-import { data } from './data.js?v=2.0.19';
-import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.19';
+import { data } from './data.js?v=2.0.20';
+import { items, sprite, leakPath, getLeak, matches, percentages, uploadEstimate, wikiKey, wikiAliases, wikiIndex, relationRecord, groupRelations, profileEpisodes, approvedMedia, relationshipLabel, orderedRelationshipRecords, accountHead, lifeStatusHidden, creatorAvatar, menuPlacement } from './model.js?v=2.0.20';
 const icons = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
@@ -214,20 +214,11 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
     '</div><span class="entry-arrow">' +
     icon('arrow') +
     '</span></a>';
-  const estimate = (c) => uploadEstimate(c.videos);
-  const estimateText = (c) => {
-    const v = estimate(c);
-    if (!v) return '<strong>Not enough history</strong>';
-    const range = date(v.start) + (v.start === v.end ? '' : ' – ' + date(v.end));
-    return (
-      '<strong>' +
-      e(v.overdue ? 'Past expected window' : range) +
-      '</strong><span class="small muted">' +
-      (v.overdue ? e(range) + ' · ' : '') +
-      'Based on ' +
-      v.count +
-      ' recent episode gaps</span>'
-    );
+  const uploadRange=(v)=>{
+    if(!v)return 'Not enough history';
+    const from=new Date(v.start+'T00:00:00Z'),to=new Date(v.end+'T00:00:00Z');
+    if(!Number.isFinite(+from)||!Number.isFinite(+to))return 'Unavailable';
+    return from.getTime()===to.getTime()?calendar.format(from):calendar.formatRange?calendar.formatRange(from,to):calendar.format(from)+' – '+calendar.format(to);
   };
   const videoHref = (v) =>
     v.id
@@ -490,57 +481,22 @@ function boot(D, icons, leakPath, getLeak, matches, percentages, uploadEstimate)
         '" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p></div></div>',
     );
   }
-  function cadence(c) {
-    const dates = [...new Set(c.videos.map((v) => Date.parse(v.date)).filter((t) => t <= Date.now()))]
-      .sort((a, b) => b - a)
-      .slice(0, 9);
-    if (!dates.length) return '';
-    const gaps = dates
-      .slice(1)
-      .map((d, i) => (dates[i] - d) / 86400000)
-      .reverse();
-    return (
-      '<small>' +
-      Math.floor((Date.now() - dates[0]) / 86400000) +
-      ' days since upload</small>' +
-      (gaps.length
-        ? '<div class="cadence">' +
-          gaps
-            .map(
-              (g) =>
-                '<span style="--height:' +
-                Math.round((g / Math.max(...gaps)) * 32) +
-                'px">' +
-                g +
-                '</span>',
-            )
-            .join('') +
-          '</div><small>Days between uploads · oldest first</small>'
-        : '')
-    );
+  function cadence(c,now=Date.now()) {
+    const dates=[...new Set(c.videos.map(v=>Date.parse(v.date)).filter(t=>Number.isFinite(t)&&t<=now))].sort((a,b)=>b-a).slice(0,9);
+    const gaps=dates.slice(1).map((d,i)=>(dates[i]-d)/86400000).reverse();
+    if(!gaps.length)return '<p class="muted small">Not enough documented uploads to chart.</p>';
+    const max=Math.max(...gaps,1);
+    return '<div class="cadence" role="img" aria-label="Recent upload gaps in days, oldest first: '+e(gaps.join(', '))+'">'+gaps.map(g=>'<span aria-hidden="true" style="--height:'+Math.round(g/max*52)+'px"><span class="gap-value">'+g+'</span></span>').join('')+'</div><p class="cadence-caption">Days between uploads · oldest first</p>';
   }
-  const uploadCard = (c) => {
-    const info = D.channels[c[1]];
-    return (
-      '<article class="upload creator-card" style="' +
-      theme(info) +
-      '"><a class="creator-head" href="/uploads/' +
-      e(c[1]) +
-      '">' +
-      mark(c[0], c[2]) +
-      '<div class="grow"><strong class="row-title">' +
-      e(c[0]) +
-      '</strong><span class="meta">' +
-      info.videos.length +
-      ' episodes</span></div>' +
-      icon('arrow') +
-      '</a><div class="estimate"><span class="small">Estimated next upload</span>' +
-      estimateText(info) +
-      cadence(info) +
-      '</div><span class="small muted">Latest episode</span>' +
-      (info.videos[0] ? videoRow(info.videos[0]) : '') +
-      '</article>'
-    );
+  const uploadCard=(c)=>{
+    const info=D.channels[c[1]],now=Date.now(),forecast=uploadEstimate(info.videos,now);
+    const latest=info.videos.filter(v=>Number.isFinite(Date.parse(v.date))&&Date.parse(v.date)<=now).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date))[0];
+    const days=latest?Math.floor((now-Date.parse(latest.date))/86400000):null;
+    const age=days===null?'':days===0?'Uploaded today':days===1?'1 day ago':days+' days ago';
+    return '<article class="upload creator-card" style="'+theme(info)+'"><a class="creator-head" href="/uploads/'+e(c[1])+'">'+mark(c[0],c[2])+'<div class="grow"><strong class="row-title">'+e(c[0])+'</strong><span class="meta">'+info.videos.length+' indexed episodes</span></div>'+icon('arrow')+'</a>'+
+      '<div class="estimate"><span class="estimate-label">'+(forecast?.overdue?'Previous estimated window':'Estimated next upload')+'</span><strong>'+e(uploadRange(forecast))+'</strong><p class="estimate-caption">'+(forecast?(forecast.overdue?'Window passed · no confirmed date':'Based on recent upload history · not confirmed'):'More documented uploads are needed')+'</p></div>'+
+      (latest?'<div class="upload-latest"><div class="upload-latest-heading"><h3>Latest indexed episode</h3><span>'+e(age)+'</span></div>'+videoRow(latest)+'</div>':'')+
+      '<details class="upload-details" data-upload-key="'+e(c[1])+'"><summary><span>Upload history</span>'+icon('down')+'</summary><div class="upload-history-content">'+(forecast?'<p class="small muted">Estimate based on '+forecast.count+' recent gaps between episodes.</p>':'')+cadence(info,now)+'</div></details></article>';
   };
   function pollCard(p) {
     const v = votes[p.slug];
@@ -676,7 +632,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
         );
     return page(
       (slug ? '<a class="backlink" href="/uploads">' + icon('back') + ' Uploads</a>' : '') +
-        heading(slug ? cs[0][0] : 'Uploads', '') +
+        heading(slug ? cs[0][0] : 'Uploads', slug ? '' : 'Follow each creator’s upload history and estimated next episode.') +
         '<div class="upload-grid">' +
         cs.map(uploadCard).join('') +
         '</div><details class="estimate-method"><summary>How are upload estimates calculated? ' +
@@ -1038,7 +994,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
                   .join(''),
               )
             : '') +
-          (cs.length ? section('Uploads', '', cs.map(uploadCard).join('')) : '') +
+          (cs.length ? section('Uploads', '', '<div class="upload-grid">'+cs.map(uploadCard).join('')+'</div>') : '') +
           (es.length ? section('Events', '', timeline(es)) : '')
         : empty('No results', 'Try a shorter search or another name.');
     for (const n of el.querySelectorAll('.row-title,.episode-copy strong')) {
@@ -1427,6 +1383,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
       focus: document.activeElement?.closest('a')?.getAttribute('href'),
       profileScroll: $('#profile-panel') ? $('.profile-tabs')?.scrollLeft : undefined,
       expandedRelations: [...main.querySelectorAll('.relation-history[open]')].map(n=>n.dataset.relationKey),
+      expandedUploads: [...main.querySelectorAll('.upload-details[open]')].map(n=>n.dataset.uploadKey),
       fields: Object.fromEntries(
         [...main.querySelectorAll('input[id],select[id]')].map((n) => [n.id, n.value]),
       ),
@@ -1449,6 +1406,7 @@ ${similar.length ? section('Related discoveries', '', leakList(similar)) : ''}</
     }
     for(const details of main.querySelectorAll('.relation-history'))
       details.open=s.expandedRelations?.includes(details.dataset.relationKey)||false;
+    for(const details of main.querySelectorAll('.upload-details'))details.open=s.expandedUploads?.includes(details.dataset.uploadKey)||false;
     const link = [...main.querySelectorAll('a')].find((a) => a.getAttribute('href') === s.focus);
     link?.focus({ preventScroll: true });
     window.scrollTo({ top: s.y, behavior: 'instant' });
